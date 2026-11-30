@@ -8,6 +8,28 @@
 
 # 🕷️ PHANTOM TOOL VAULT
 
+<!-- ETERNAL-ARCHIVE:START -->
+## ⚡ ETERNAL ARCHIVE // November 2026
+
+[Ten-project collection](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md) · [Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
+
+| Project | Technical showcase |
+| --- | --- |
+| **DORKREIGN** · Toxic Index | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) |
+| **TOXICSTING** · Word Search | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) |
+| **DEADWIRE** · Toxic Signal | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) |
+| **DEADBYTE** · Digital Afterlife | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) |
+| **GHOSTSTORM** · Dead Air Protocol | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) |
+| **RAINBOW** · Terminal Add-on | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) |
+| **NEMESIS** · Security Lab | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) |
+| **BLACK-ICE** · Toxic Matrix | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) |
+| **VOIDSTING** · Scorpion | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) |
+| **BLACKSWARM** · Skull Swarm | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) |
+
+Documentation collection; executable backup verification is tracked separately.
+<!-- ETERNAL-ARCHIVE:END -->
+
+
 > **QUICK LAB DOORS:** [👻 Phantom Labs HQ](../README.md) · [🌱 Cultivation Room](CULTIVATION_ROOM.md) · [⚡ RosieRiot Overdrive](https://github.com/Hellfire13666/rosieriot-overdrive-2026) · [🔐 Phantom Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)  
 > **UPLOAD DOORS:** [📤 HQ / Cultivation](https://github.com/Hellfire13666/glitchbyte-phantom-labs/upload/main) · [📤 Overdrive](https://github.com/Hellfire13666/rosieriot-overdrive-2026/upload/main) · [📤 Vault](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/upload/main)
 
