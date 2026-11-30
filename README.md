@@ -83,6 +83,19 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 **🌹 [RIFTSEAL v1.0.0](docs/tool-showcases/RIFTSEAL.md):** two finished offline SHA-256 utilities, custom artwork and documented SIMPLE/MEDIUM/EXTRA Ubuntu commands. Release ZIP integrity and **16/16** offline tests verified; **dedicated GitHub source repo is still pending**. The downloadable source-only ZIP and checksum were delivered to the owner in ChatGPT. Next Cultivation Room goal after the break: RootSignal Cultivator.
 
+<!-- ETERNAL-ARCHIVE:START -->
+## ⚡ PHANTOM LABS // ETERNAL ARCHIVE
+
+**Ten project showcases · November 2026**
+
+☣️ DORKREIGN · 🦂 TOXICSTING · 🔴 DEADWIRE · 💀 DEADBYTE · 👻 GHOSTSTORM · 🌈 RAINBOW · 🛡️ NEMESIS · 🧊 BLACK ICE · ⚡ VOIDSTING · 🐝 BLACKSWARM
+
+[🕷️ Tool Vault spotlights](docs/TOOL_VAULT.md#-eternal-archive--november-2026) · [🔐 Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases) · [📚 Collection documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30)
+
+Project documentation is available; executable archive verification remains separate.
+
+<!-- ETERNAL-ARCHIVE:END -->
+
 ## 💗 Welcome to Phantom Labs HQ
 
 This is **RosieGlitchbyte's original Phantom Labs HQ**, the home base of GlitchByte Phantom Labs and the next evolution of our original workshop. The existing repository, its full Git history, Python tools, Go projects, security rules and source-available license are retained.
