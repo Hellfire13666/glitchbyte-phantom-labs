@@ -11,87 +11,91 @@
 <!-- ETERNAL-ARCHIVE:START -->
 ## ⚡ ETERNAL ARCHIVE // November 2026
 
-[Collection index](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md) · [Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
+**GLITCHBYTE PHANTOM LABS · Preserve the byte. Archive the legacy.**
 
-## ✦ Tool Spotlight: DORKREIGN // Toxic Index
+[📚 Collection index](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md) · [🔐 Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
 
-**Keyword research project and terminal presentation.**
+## ☣️ Tool Spotlight: DORKREIGN // TOXIC INDEX
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md)
+**Terminal keyword research · Search engine transition · Opt-in saving**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+Designed around the transition away from legacy Google search-library workflows, with a dedicated terminal interface and explicit control over saving results.
 
-## ✦ Tool Spotlight: TOXICSTING // Word Search
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md)
 
-**Topic and keyword discovery project; distinct from retired username prototypes.**
+## 🦂 Tool Spotlight: TOXICSTING // WORD SEARCH
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md)
+**Topic discovery · Keyword research · Terminal interface**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A dedicated word-oriented research utility in the Toxic Trilogy. Its project direction separates general topic discovery from username lookup.
 
-## ✦ Tool Spotlight: DEADWIRE // Toxic Signal
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md)
 
-**Public-source keyword research and terminal dashboard.**
+## 🔴 Tool Spotlight: DEADWIRE // TOXIC SIGNAL
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md)
+**Public information research · Crimson dashboard**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+The red-spectrum member of the Toxic Trilogy, designed to present keyword research in a distinct terminal dashboard.
 
-## ✦ Tool Spotlight: DEADBYTE // Digital Afterlife
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md)
 
-**Historical research, archive organization and local research preservation.**
+## 💀 Tool Spotlight: DEADBYTE // DIGITAL AFTERLIFE
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md)
+**Historical archives · Research preservation · Reaper Deck**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A historical research workstation spanning newspaper archives, weather records and evidence organization. Its local vault is intended to preserve research sessions for later review.
 
-## ✦ Tool Spotlight: GHOSTSTORM // Dead Air Protocol
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md)
 
-**Public geographic information and historical research interface.**
+## 👻 Tool Spotlight: GHOSTSTORM // DEAD AIR PROTOCOL
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md)
+**Geographic research · Historical records · Public information**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A companion to the SCARLETVOID interface, combining geographic information and archive research within a unified console.
 
-## ✦ Tool Spotlight: RAINBOW // Terminal Add-on
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md)
 
-**Terminal presentation and multisource reading utilities.**
+## 🌈 Tool Spotlight: RAINBOW // TERMINAL ADD-ON
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md)
+**Multisource reading · Color-coded terminal presentation**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A terminal research companion developed around readable source summaries and the GlitchByte rainbow presentation system.
 
-## ✦ Tool Spotlight: NEMESIS // Security Lab
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md)
 
-**Security assessment laboratory for authorized environments.**
+## 🛡️ Tool Spotlight: NEMESIS // SECURITY LAB
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md)
+**Isolated Python environment · Authorized assessment**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A dedicated security laboratory project maintained separately from the main workstation. Intended for owned or explicitly authorized environments.
 
-## ✦ Tool Spotlight: BLACK-ICE // Toxic Matrix
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md)
 
-**Offline demonstration and research review console.**
+## 🧊 Tool Spotlight: BLACK-ICE // TOXIC MATRIX
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md)
+**Offline console · Demonstration · Research review**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+An offline demonstration and review environment with a distinct terminal presentation, intended for local laboratory use rather than live scanning.
 
-## ✦ Tool Spotlight: VOIDSTING // Scorpion
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md)
 
-**Public-source research project.**
+## ⚡ Tool Spotlight: VOIDSTING // SCORPION
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md)
+**Public-source research · Standalone terminal project**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+An independently maintained research utility with its own terminal identity and version history.
 
-## ✦ Tool Spotlight: BLACKSWARM // Skull Swarm
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md)
 
-**Public-source research and reporting project.**
+## 🐝 Tool Spotlight: BLACKSWARM // SKULL SWARM
 
-[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md)
+**Research dashboard · Modular terminal interface**
 
-Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+A standalone research project developed through multiple cockpit revisions, with a distinctive signal-themed terminal presentation.
+
+[📖 Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) · [📦 Build record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md)
+
+> **Archive status:** These ten project documentation records are preserved. Executable release packages and their integrity checks have not yet been verified in this collection.
 
 <!-- ETERNAL-ARCHIVE:END -->
 
