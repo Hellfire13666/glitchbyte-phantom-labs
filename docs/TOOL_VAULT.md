@@ -11,22 +11,88 @@
 <!-- ETERNAL-ARCHIVE:START -->
 ## ⚡ ETERNAL ARCHIVE // November 2026
 
-[Ten-project collection](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md) · [Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
+[Collection index](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md) · [Backup HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
 
-| Project | Technical showcase |
-| --- | --- |
-| **DORKREIGN** · Toxic Index | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) |
-| **TOXICSTING** · Word Search | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) |
-| **DEADWIRE** · Toxic Signal | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) |
-| **DEADBYTE** · Digital Afterlife | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) |
-| **GHOSTSTORM** · Dead Air Protocol | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) |
-| **RAINBOW** · Terminal Add-on | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) |
-| **NEMESIS** · Security Lab | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) |
-| **BLACK-ICE** · Toxic Matrix | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) |
-| **VOIDSTING** · Scorpion | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) |
-| **BLACKSWARM** · Skull Swarm | [Documentation](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) |
+## ✦ Tool Spotlight: DORKREIGN // Toxic Index
 
-Documentation collection; executable backup verification is tracked separately.
+**Keyword research project and terminal presentation.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: TOXICSTING // Word Search
+
+**Topic and keyword discovery project; distinct from retired username prototypes.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: DEADWIRE // Toxic Signal
+
+**Public-source keyword research and terminal dashboard.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: DEADBYTE // Digital Afterlife
+
+**Historical research, archive organization and local research preservation.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: GHOSTSTORM // Dead Air Protocol
+
+**Public geographic information and historical research interface.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: RAINBOW // Terminal Add-on
+
+**Terminal presentation and multisource reading utilities.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: NEMESIS // Security Lab
+
+**Security assessment laboratory for authorized environments.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: BLACK-ICE // Toxic Matrix
+
+**Offline demonstration and research review console.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: VOIDSTING // Scorpion
+
+**Public-source research project.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
+## ✦ Tool Spotlight: BLACKSWARM // Skull Swarm
+
+**Public-source research and reporting project.**
+
+[Technical showcase](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) · [Build history and recovery record](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md)
+
+Release package and executable verification remain pending; this entry documents the project without claiming a verified installer.
+
 <!-- ETERNAL-ARCHIVE:END -->
 
 
