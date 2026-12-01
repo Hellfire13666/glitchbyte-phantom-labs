@@ -16,17 +16,19 @@ sudo apt update && sudo apt install -y git python3
 
 ### 📦 EASY FOUR
 
+Use the same four steps on a fresh system or when HQ already exists. Step 1 clones HQ if missing, or updates the existing checkout with a fast-forward-only pull. A different remote or failed update stops installation.
+
 ```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs/guest-install/rainbow
-sh install.sh
-rainbow
+(if [ -d "$HOME/glitchbyte-phantom-labs/.git" ]; then [ "$(git -C "$HOME/glitchbyte-phantom-labs" remote get-url origin)" = "https://github.com/Hellfire13666/glitchbyte-phantom-labs.git" ] && git -C "$HOME/glitchbyte-phantom-labs" pull --ff-only; else git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-phantom-labs"; fi) &&
+cd "$HOME/glitchbyte-phantom-labs/guest-install/rainbow" &&
+sh install.sh &&
+PATH="$HOME/.local/bin:$PATH" rainbow
 ```
 
 ### 📋 ONE PASTE INSTALL
 
 ```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/rainbow && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+(if [ -d "$HOME/glitchbyte-phantom-labs/.git" ]; then [ "$(git -C "$HOME/glitchbyte-phantom-labs" remote get-url origin)" = "https://github.com/Hellfire13666/glitchbyte-phantom-labs.git" ] && git -C "$HOME/glitchbyte-phantom-labs" pull --ff-only; else git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-phantom-labs"; fi) && (cd "$HOME/glitchbyte-phantom-labs/guest-install/rainbow" && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
 ```
 
 ### ⚡ START
@@ -34,6 +36,8 @@ git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd gl
 ```bash
 rainbow
 ```
+
+If a new terminal cannot find the launcher, run `export PATH="$HOME/.local/bin:$PATH"` and retry. The installer protects existing launchers; if one already exists, do not delete it to force installation. Keep the HQ checkout. If Git refuses an update, preserve local changes and resolve the Git error before retrying. The separate live research engine is not included. Fresh-system runtime testing is still pending.
 
 ### 🎮 HOW TO USE
 
