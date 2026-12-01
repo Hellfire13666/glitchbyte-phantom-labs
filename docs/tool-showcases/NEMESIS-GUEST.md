@@ -271,6 +271,153 @@ nemesis --no-color --lesson 1
 nemesis --help
 ```
 
+## 🧪 SIGNATURE SANDBOX // Isolated classroom edition
+
+Run the same twenty missions in a disposable Python virtual environment, without installing a launcher or touching an existing NEMESIS environment. This is an offline learning sandbox, not an operating-system security boundary. No third-party Python packages are required.
+
+Prerequisites if missing: `sudo apt install git python3 python3-venv`.
+
+### 📦 SANDBOX EASY FOUR
+
+```bash
+git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-nemesis-classroom" &&
+cd "$HOME/glitchbyte-nemesis-classroom/guest-install/nemesis" &&
+sh sandbox.sh --version &&
+sh sandbox.sh
+```
+
+### 📋 SANDBOX ONE PASTE
+
+```bash
+git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-nemesis-classroom" && (cd "$HOME/glitchbyte-nemesis-classroom/guest-install/nemesis" && sh sandbox.sh)
+```
+
+If the classroom checkout already exists, keep it and run its sandbox script directly. Do not clone over it.
+
+### 💎 Twenty sandbox recipes
+
+#### 01 // Mission 1
+
+```bash
+sh sandbox.sh --lesson 1
+```
+
+#### 02 // Mission 2
+
+```bash
+sh sandbox.sh --lesson 2
+```
+
+#### 03 // Mission 3
+
+```bash
+sh sandbox.sh --lesson 3
+```
+
+#### 04 // Mission 4
+
+```bash
+sh sandbox.sh --lesson 4
+```
+
+#### 05 // Mission 5
+
+```bash
+sh sandbox.sh --lesson 5
+```
+
+#### 06 // Mission 6
+
+```bash
+sh sandbox.sh --lesson 6
+```
+
+#### 07 // Mission 7
+
+```bash
+sh sandbox.sh --lesson 7
+```
+
+#### 08 // Mission 8
+
+```bash
+sh sandbox.sh --lesson 8
+```
+
+#### 09 // Mission 9
+
+```bash
+sh sandbox.sh --lesson 9
+```
+
+#### 10 // Mission 10
+
+```bash
+sh sandbox.sh --lesson 10
+```
+
+#### 11 // Mission 11
+
+```bash
+sh sandbox.sh --lesson 11
+```
+
+#### 12 // Mission 12
+
+```bash
+sh sandbox.sh --lesson 12
+```
+
+#### 13 // Mission 13
+
+```bash
+sh sandbox.sh --lesson 13
+```
+
+#### 14 // Mission 14
+
+```bash
+sh sandbox.sh --lesson 14
+```
+
+#### 15 // Mission 15
+
+```bash
+sh sandbox.sh --lesson 15
+```
+
+#### 16 // Mission 16
+
+```bash
+sh sandbox.sh --lesson 16
+```
+
+#### 17 // Mission 17
+
+```bash
+sh sandbox.sh --lesson 17
+```
+
+#### 18 // Mission 18
+
+```bash
+sh sandbox.sh --lesson 18
+```
+
+#### 19 // Mission 19
+
+```bash
+sh sandbox.sh --lesson 19
+```
+
+#### 20 // Mission 20
+
+```bash
+sh sandbox.sh --lesson 20
+```
+
+Run these from the classroom application directory. The temporary virtual environment is removed when the script exits; the checkout and original installations remain untouched. Runtime verification on a guest machine is pending.
+
 ## 🧰 Troubleshooting
 
 Keep the guest checkout. If an existing launcher is found, the installer stops rather than overwriting it. To preview this guest companion without replacing the original, run `python3 nemesis.py` from the guest application folder. For a missing PATH entry, run `export PATH="$HOME/.local/bin:$PATH"`. Runtime verification remains pending.
