@@ -22,13 +22,13 @@ def get(url, accept="application/json"):
     req=urllib.request.Request(url,headers={'Accept':accept,'User-Agent':'DomainInfo/2.0'})
     with urllib.request.urlopen(req,timeout=12) as r: return json.load(r)
 
-def domain_prism(domain, html_file=None, report=None):
+def domain_prism(domain, html_file=None, report=None, module='02'):
     """Public registration summary and local HTML source viewer."""
     from pathlib import Path
     from html.parser import HTMLParser
     from html import escape
     heading('╔'+'═'*108+'╗')
-    heading('║'+'MOD 02 // DOMAIN PRISM'.center(108)+'║')
+    heading('║'+('MOD 03 // VIOLET VIEWER' if module=='03' else 'MOD 02 // DOMAIN PRISM').center(108)+'║')
     heading('╠'+'═'*108+'╣')
     print(tint('║'+ 'PUBLIC REGISTRATION  ◆  HTML VIEWER  ◆  VIOLET REPORTS'.center(108)+'║',(175,255,35)))
     heading('╚'+'═'*108+'╝')
@@ -94,17 +94,46 @@ def domain_prism(domain, html_file=None, report=None):
 def main():
     from purple_venom_banner import render_banner
     p=argparse.ArgumentParser(description='Purple Venom guest: public registration and local HTML viewer')
-    p.add_argument('domain',nargs='?'); p.add_argument('--module',choices=['02'],default='02'); p.add_argument('--html-file'); p.add_argument('--report'); p.add_argument('--banner',action='store_true')
+    p.add_argument('domain',nargs='?'); p.add_argument('--module',choices=['02','03'],default=None); p.add_argument('--html-file'); p.add_argument('--report'); p.add_argument('--banner',action='store_true')
     a=p.parse_args()
     if a.banner:
         render_banner()
         return 0
-    if not a.domain:
+    interactive = not a.domain
+    if interactive:
         if not sys.stdin.isatty(): p.error('Enter a domain')
         render_banner()
-        a.domain=input('DOMAIN PRISM > ')
+        if a.module is None:
+            heading('◆ SELECT MODULE')
+            print('02 // DOMAIN PRISM')
+            print('03 // VIOLET VIEWER')
+            print('00 // EXIT')
+            choice=input('SELECT ▸ ').strip()
+            if choice in ('0','00'): return 0
+            if choice not in ('2','02','3','03'): p.error('Choose 02, 03 or 00')
+            a.module=choice.zfill(2)
+        a.domain=input('DOMAIN ▸ ').strip()
+        if a.domain=='00': return 0
+        if not a.html_file:
+            a.html_file=input('LOCAL HTML FILE (optional) ▸ ').strip() or None
+    a.module=a.module or '02'
     domain=a.domain.lower().strip().rstrip('.')
     if not re.fullmatch(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}',domain): p.error('Enter a valid domain name')
-    return domain_prism(domain,a.html_file,a.report)
+    if a.module=='03' and not a.report:
+        from datetime import datetime
+        from pathlib import Path
+        a.report=str(Path.cwd()/('PURPLE-VENOM-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.html'))
+    result=domain_prism(domain,a.html_file,a.report,a.module)
+    if result==0 and a.module=='03':
+        print('REPORT ▸ '+str(a.report))
+        if interactive and input('OPEN IN FIREFOX? [y/N] ▸ ').strip().lower() in ('y','yes'):
+            import shutil, subprocess
+            from pathlib import Path
+            browser=shutil.which('firefox')
+            if browser:
+                subprocess.Popen([browser,Path(a.report).resolve().as_uri()])
+            else:
+                note('INFO','Firefox not found. Open the report manually.')
+    return result
 if __name__=='__main__': sys.exit(main())
 
