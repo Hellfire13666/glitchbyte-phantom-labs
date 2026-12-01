@@ -422,6 +422,44 @@ Run these from the classroom application directory. The temporary virtual enviro
 
 Keep the guest checkout. If an existing launcher is found, the installer stops rather than overwriting it. To preview this guest companion without replacing the original, run `python3 nemesis.py` from the guest application folder. For a missing PATH entry, run `export PATH="$HOME/.local/bin:$PATH"`. Runtime verification remains pending.
 
+## 👑 ORIGINAL NEMESIS // Legacy laboratory reference
+
+**Original edition: 1.0.4 · Owner-confirmed sandbox help test: December 1, 2026.**
+
+The original NEMESIS is a separate security research application. The Signature guest companion above is an independent offline learning edition, not its replacement or a redistribution of its original engine.
+
+### 🛡️ Original sandbox reference recipes
+
+These two read-only commands assume the original executable is already installed and available in an activated, authorized laboratory environment. They do not initiate a scan.
+
+#### 01 // COMMAND CODEX
+
+```bash
+Nemesis --help
+```
+
+Displays the original command reference.
+
+#### 02 // ORIGINAL BANNER
+
+```bash
+Nemesis --banner
+```
+
+Displays the original application's banner and exits, according to its help text.
+
+The owner confirmed the original help command works. The banner command is documented by that help output but has not been independently executed here.
+
+### 💎 Edition comparison
+
+| Original NEMESIS | Signature guest |
+| --- | --- |
+| Original security research engine | Offline defensive learning companion |
+| Existing owner-managed virtual environment | Separate guest checkout and disposable classroom environment |
+| Original help and banner | Twenty educational missions and four bonus controls |
+
+The original executable is case-sensitive: `Nemesis`. The Signature guest launcher is `nemesis`. Keep the environments separate. The original application's installation and active research workflows are not distributed by this reference. No private environment details are published.
+
 ## 🛡️ Responsible learning
 
 Use fictional data and approved laboratory scope. Do not publish private paths, credentials, personal records or internal infrastructure. Educational purpose alone does not establish authorization.
