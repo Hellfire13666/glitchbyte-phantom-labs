@@ -10,6 +10,95 @@
 
 <!-- GLITCHBYTE-ART-COVER:END -->
 
+## ☣️ INSTALL THE PIXEL AUTOPSY STUDIO
+
+Inspect local screenshots, find duplicates and generate a visual report.
+
+> **GLITCHBYTE PHANTOM LABS // GUEST EDITION** · One-word launcher: `screamframe`
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3 python3-pil`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh screamframe
+export PATH="$HOME/.local/bin:$PATH"; screamframe --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh screamframe) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START // One-word launcher and help
+
+```bash
+screamframe --help
+```
+
+### 🌱 01 // Read the actual command options
+
+Prints supported options without processing images.
+
+```bash
+screamframe --help
+```
+
+### 🧬 02 // Run the synthetic image demonstration
+
+Creates and analyzes synthetic example images.
+
+```bash
+screamframe --demo
+```
+
+### ⚡ 03 // Choose a dedicated demo report folder
+
+Writes the demo reports to a dedicated folder.
+
+```bash
+screamframe --demo --out "$HOME/ScreamframeGuestReports"
+```
+
+### ☣️ 04 // Inspect your own Pictures directory
+
+Reads local images and creates HTML and JSON reports.
+
+```bash
+screamframe --folder "$HOME/Pictures" --out "$HOME/ScreamframeGuestReports"
+```
+
+### 💎 05 // Include local image previews
+
+Adds image previews to reports; keep these reports private.
+
+```bash
+screamframe --folder "$HOME/Pictures" --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 💾 Output and help
+
+Creates HTML and JSON reports; demo makes synthetic images. Use a folder you own; previews embed image pixels. Pillow is required. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
+
+### 🛠 Troubleshooting
+
+- Missing command: run `export PATH="$HOME/.local/bin:$PATH"` and retry.
+- Existing launcher: keep it intact; the installer intentionally refuses replacement.
+- Missing input folder: choose an existing folder you own. For image examples, create the input and output folders before running.
+- Missing reports: check the printed output paths and your chosen output folder.
+- Press Ctrl+C to stop a running terminal task.
+
+[Tool Vault](../TOOL_VAULT.md) · [Guest directory](../ETERNAL_GUEST_HEXCODEX.md)
+
+---
+
+## 📚 Original technical reference
+
 **New, independent GlitchByte Phantom Labs offline image-investigation workstation.**
 
 [Python 3 source](../../tools/screamframe-pixel-autopsy/screamframe_pixel_autopsy.py) · [Project README and tested Linux recipe](../../tools/screamframe-pixel-autopsy/README.md) · [Offline tests](../../tools/screamframe-pixel-autopsy/tests/test_screamframe_pixel_autopsy.py) · [Synthetic sample](../../tools/screamframe-pixel-autopsy/examples/screamframe_synthetic_fixture.json)
@@ -84,64 +173,3 @@ python3 "$SAVER" --o screamframe_help.txt -- python3 -u tools/screamframe-pixel-
 ```
 
 This non-network first test saves **help text**, not research results. Replace the `--help` after the separator with the real run arguments documented elsewhere on this page to save actual printed outcomes. Choose a new output filename each time, because it won't overwrite an existing file. **Legacy exports are unchanged**: the wrapper doesn't disable this tool's own HTML/JSON/CSV/report saving, supply browser interfaces, or produce a clean structured export. For interactive tools or graphics prefer their native options. Future builds implement native `-o` / `--o` when appropriate.
-
-## ☣️ GUEST HEXCODEX // SCREAMFRAME
-
-**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3 python3-pil`.
-
-### 📦 EASY FOUR (HQ shared-source equivalent)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs
-sh scripts/install-guest-local.sh screamframe
-export PATH="$HOME/.local/bin:$PATH"; screamframe --help
-```
-
-### 📋 One paste (fresh checkout)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh screamframe) && export PATH="$HOME/.local/bin:$PATH"
-```
-
-Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
-
-### ⚡ START
-
-```bash
-screamframe --help
-```
-
-### 🌱 Recipe 1
-
-```bash
-screamframe --help
-```
-
-### 🧬 Recipe 2
-
-```bash
-screamframe --demo
-```
-
-### ⚡ Recipe 3
-
-```bash
-screamframe --demo --out "$HOME/ScreamframeGuestReports"
-```
-
-### ☣️ Recipe 4
-
-```bash
-screamframe --folder "$HOME/Pictures" --out "$HOME/ScreamframeGuestReports"
-```
-
-### 💎 Recipe 5
-
-```bash
-screamframe --folder "$HOME/Pictures" --previews --out "$HOME/ScreamframeGuestReports"
-```
-
-### 💾 Output and help
-
-Creates HTML and JSON reports; demo makes synthetic images. Use a folder you own; previews embed image pixels. Pillow is required. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
