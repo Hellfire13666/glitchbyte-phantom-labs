@@ -14,19 +14,35 @@ The original application runs inside its own Python virtual environment. Its exi
 
 For an existing installation, replace the example directory with the location of your own environment. No activation is required.
 
-**Command reference**
+### 01 // COMMAND CODEX
 
 ```bash
 "$HOME/YOUR-NEMESIS-ENV/bin/Nemesis" --help
 ```
 
-**Original banner**
+### 02 // ORIGINAL BANNER
 
 ```bash
 "$HOME/YOUR-NEMESIS-ENV/bin/Nemesis" --banner
 ```
 
-The banner option is documented in the original help. These commands do not initiate a scan. This page does not install or redistribute the original engine.
+### 03 // TERMINAL RECEIPT
+
+```bash
+"$HOME/YOUR-NEMESIS-ENV/bin/Nemesis" --help | tee nemesis-reference.txt
+```
+
+Saves the original command menu to a local text file. An existing file with that name will be replaced.
+
+### 04 // VERSION CHECK
+
+```bash
+"$HOME/YOUR-NEMESIS-ENV/bin/python" -m pip show nemesis-scan
+```
+
+Displays installed package metadata, including its version.
+
+The banner option is documented in the original help. These recipes do not initiate a scan. This page does not install or redistribute the original engine.
 
 ---
 
@@ -48,7 +64,7 @@ PATH="$HOME/.local/bin:$PATH" nemesis
 ### 📋 ONE PASTE
 
 ```bash
-git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-guest-nemesis" && (cd "$HOME/glitchbyte-guest-nemesis/guest-install/nemesis" && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-guest-nemesis" && (cd "$HOME/glitchbyte-guest-nemesis/guest-install/nemesis" && sh install.sh) && PATH="$HOME/.local/bin:$PATH" nemesis
 ```
 
 ### ⚡ START
