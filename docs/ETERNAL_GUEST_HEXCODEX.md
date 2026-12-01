@@ -21,21 +21,20 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [NEMESIS](tool-showcases/NEMESIS-GUEST.md) | 20 + 4 bonus controls | Separate offline Signature guest installer published; runtime verification pending |
 | [BLACK-ICE](tool-showcases/BLACK-ICE-GUEST.md) | 20 | [Offline demo installer committed](../guest-install/blackice/install.sh) |
 | [VOIDSTING](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) | 20 offline exercises | Offline guest installer published; separate educational edition; runtime verification pending |
-| BLACKSWARM | Pending | Guest edition review pending |
-| [PHONETHORN](tool-showcases/PHONETHORN.md) | Pending | Existing standalone project; clean-install verification pending |
+| [BLACKSWARM](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM) | 20 | Guest instructions published; runtime verification pending |
+| [PHONETHORN](https://github.com/Hellfire13666/phonethorn-ghost-signal) | Pending | Existing standalone project; clean-install verification pending |
 | [SCREAMFRAME](tool-showcases/SCREAMFRAME.md) | 20 | [Installer committed](../guest-install/screamframe/install.sh) |
 | [GHOSTMARK](tool-showcases/GHOSTMARK.md) | 20 | [Installer committed](../guest-install/ghostmark/install.sh) |
 | [HEXWAKE](tool-showcases/HEXWAKE.md) | 20 | [Installer committed](../guest-install/hexwake/install.sh) |
 | [CIPHERBOX](tool-showcases/PHANTOM_CIPHERBOX.md) | 20 | [Installer committed](../guest-install/cipherbox/install.sh) |
 | [ART VAULT](tool-showcases/ART_VAULT_NEW_ONLY.md) | 20 | [Installer committed](../guest-install/artvault/install.sh) |
-
 | [DOMAININFO // PURPLE VENOM](tool-showcases/DOMAININFO-GUEST.md) | 20 | Module 02 guest installer published; original module tested by owner; guest runtime pending |
 
 ## Installation verification
 
 A committed installer is not equivalent to an independently verified clean-system installation. The new installer entry points require runtime tests. Windows guests use Ubuntu under WSL; native Windows support is not certified. Keep source checkouts when the installed launcher references them. Never overwrite an existing research vault or delete data to force installation.
 
-The nine HQ guest guides use dedicated, shallow main-branch checkouts to avoid interference with existing development branches. Keep each installed tool's checkout. TOXICSTING's installation and one-word launch were confirmed by the user on 2026-12-01; the other eight require runtime verification. Pending guides are not ready-to-install releases.
+HQ guest guides may use dedicated, shallow main-branch checkouts to avoid interference with existing development branches. Keep each installed tool's checkout. TOXICSTING's installation and one-word launch were confirmed by the user on 2026-12-01; other new packages require their own runtime verification. Pending guides are not ready-to-install releases.
 
 ## Existing vaults and standards
 
