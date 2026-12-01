@@ -20,11 +20,11 @@ sudo apt update && sudo apt install -y git python3
 
 ### 📦 EASY FOUR
 
-Use the same four steps on a fresh system or when HQ already exists. Step 1 clones HQ if missing, or updates the existing checkout with a fast-forward-only pull. A different remote or failed update stops installation.
+For a fresh installation, use a dedicated guest checkout. This never pulls into or switches branches in your existing HQ development folder. If this guest folder already exists, stop and preserve it; do not delete it to force a reinstall.
 
 ```bash
-(if [ -d "$HOME/glitchbyte-phantom-labs/.git" ]; then [ "$(git -C "$HOME/glitchbyte-phantom-labs" remote get-url origin)" = "https://github.com/Hellfire13666/glitchbyte-phantom-labs.git" ] && git -C "$HOME/glitchbyte-phantom-labs" pull --ff-only; else git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-phantom-labs"; fi) &&
-cd "$HOME/glitchbyte-phantom-labs/guest-install/deadwire" &&
+git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-guest-deadwire" &&
+cd "$HOME/glitchbyte-guest-deadwire/guest-install/deadwire" &&
 sh install.sh &&
 PATH="$HOME/.local/bin:$PATH" deadwire
 ```
@@ -32,7 +32,7 @@ PATH="$HOME/.local/bin:$PATH" deadwire
 ### 📋 ONE PASTE INSTALL
 
 ```bash
-(if [ -d "$HOME/glitchbyte-phantom-labs/.git" ]; then [ "$(git -C "$HOME/glitchbyte-phantom-labs" remote get-url origin)" = "https://github.com/Hellfire13666/glitchbyte-phantom-labs.git" ] && git -C "$HOME/glitchbyte-phantom-labs" pull --ff-only; else git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-phantom-labs"; fi) && (cd "$HOME/glitchbyte-phantom-labs/guest-install/deadwire" && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+git clone --branch main --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git "$HOME/glitchbyte-guest-deadwire" && (cd "$HOME/glitchbyte-guest-deadwire/guest-install/deadwire" && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
 ```
 
 ### ⚡ START
@@ -41,7 +41,7 @@ PATH="$HOME/.local/bin:$PATH" deadwire
 deadwire
 ```
 
-If a new terminal cannot find the launcher, run `export PATH="$HOME/.local/bin:$PATH"` and retry. The installer protects existing launchers; if one already exists, do not delete it to force installation. Keep the HQ checkout. If Git refuses an update, preserve local changes and resolve the Git error before retrying.  Fresh-system runtime testing is still pending.
+If a new terminal cannot find the launcher, run `export PATH="$HOME/.local/bin:$PATH"` and retry. Keep the guest checkout because some launchers reference its source. Existing launchers are protected. This is a separate checkout of HQ, not a standalone repository. Fresh-system runtime verification remains pending.
 
 ### 🎮 HOW TO USE
 
