@@ -36,6 +36,8 @@ artvault --help
 Create the input and output folders named in the recipe, then put a copy of a picture in the input folder. Run the conversion recipe below. Open the output folder to find the WebP copy. The original remains unchanged. The history remembers handled pictures, so do not delete it just to repeat a conversion.
 
 
+## 🌱 Beginner recipes
+
 ### 🌱 01 // Read conversion options
 
 Displays supported settings.
@@ -74,6 +76,162 @@ Uses a separate output and history so collections remain independent.
 
 ```bash
 artvault --source "$HOME/Pictures/GuestInput" --dest "$HOME/Pictures/GuestOutput2" --history "$HOME/artvault-guest-history2.json"
+```
+
+## 🌱 More beginner recipes
+
+### 🌱 06 // Convert sketches in a separate collection
+
+Create an independent sketches collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Sketches/input" "$HOME/ArtVaultGuest/Sketches/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Sketches/input" --dest "$HOME/ArtVaultGuest/Sketches/output" --history "$HOME/ArtVaultGuest/Sketches/history.json"
+```
+
+### 🌱 07 // Convert icons in a separate collection
+
+Create an independent icons collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Icons/input" "$HOME/ArtVaultGuest/Icons/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Icons/input" --dest "$HOME/ArtVaultGuest/Icons/output" --history "$HOME/ArtVaultGuest/Icons/history.json"
+```
+
+### 🌱 08 // Convert textures in a separate collection
+
+Create an independent textures collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Textures/input" "$HOME/ArtVaultGuest/Textures/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Textures/input" --dest "$HOME/ArtVaultGuest/Textures/output" --history "$HOME/ArtVaultGuest/Textures/history.json"
+```
+
+### 🌱 09 // Convert posters in a separate collection
+
+Create an independent posters collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Posters/input" "$HOME/ArtVaultGuest/Posters/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Posters/input" --dest "$HOME/ArtVaultGuest/Posters/output" --history "$HOME/ArtVaultGuest/Posters/history.json"
+```
+
+### 🌱 10 // Convert banners in a separate collection
+
+Create an independent banners collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Banners/input" "$HOME/ArtVaultGuest/Banners/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Banners/input" --dest "$HOME/ArtVaultGuest/Banners/output" --history "$HOME/ArtVaultGuest/Banners/history.json"
+```
+
+## 🧬 Intermediate recipes
+
+### 🧬 11 // Convert mockups in a separate collection
+
+Create an independent mockups collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Mockups/input" "$HOME/ArtVaultGuest/Mockups/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Mockups/input" --dest "$HOME/ArtVaultGuest/Mockups/output" --history "$HOME/ArtVaultGuest/Mockups/history.json"
+```
+
+### 🧬 12 // Convert photos in a separate collection
+
+Create an independent photos collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Photos/input" "$HOME/ArtVaultGuest/Photos/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Photos/input" --dest "$HOME/ArtVaultGuest/Photos/output" --history "$HOME/ArtVaultGuest/Photos/history.json"
+```
+
+### 🧬 13 // Convert collages in a separate collection
+
+Create an independent collages collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Collages/input" "$HOME/ArtVaultGuest/Collages/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Collages/input" --dest "$HOME/ArtVaultGuest/Collages/output" --history "$HOME/ArtVaultGuest/Collages/history.json"
+```
+
+### 🧬 14 // Convert backgrounds in a separate collection
+
+Create an independent backgrounds collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Backgrounds/input" "$HOME/ArtVaultGuest/Backgrounds/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Backgrounds/input" --dest "$HOME/ArtVaultGuest/Backgrounds/output" --history "$HOME/ArtVaultGuest/Backgrounds/history.json"
+```
+
+### 🧬 15 // Convert logos in a separate collection
+
+Create an independent logos collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Logos/input" "$HOME/ArtVaultGuest/Logos/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Logos/input" --dest "$HOME/ArtVaultGuest/Logos/output" --history "$HOME/ArtVaultGuest/Logos/history.json"
+```
+
+## 🔥 Advanced practice recipes
+
+### 🔥 16 // Convert patterns in a separate collection
+
+Create an independent patterns collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Patterns/input" "$HOME/ArtVaultGuest/Patterns/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Patterns/input" --dest "$HOME/ArtVaultGuest/Patterns/output" --history "$HOME/ArtVaultGuest/Patterns/history.json"
+```
+
+### 🔥 17 // Convert thumbnails in a separate collection
+
+Create an independent thumbnails collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Thumbnails/input" "$HOME/ArtVaultGuest/Thumbnails/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Thumbnails/input" --dest "$HOME/ArtVaultGuest/Thumbnails/output" --history "$HOME/ArtVaultGuest/Thumbnails/history.json"
+```
+
+### 🔥 18 // Convert illustrations in a separate collection
+
+Create an independent illustrations collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Illustrations/input" "$HOME/ArtVaultGuest/Illustrations/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Illustrations/input" --dest "$HOME/ArtVaultGuest/Illustrations/output" --history "$HOME/ArtVaultGuest/Illustrations/history.json"
+```
+
+### 🔥 19 // Convert stickers in a separate collection
+
+Create an independent stickers collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Stickers/input" "$HOME/ArtVaultGuest/Stickers/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Stickers/input" --dest "$HOME/ArtVaultGuest/Stickers/output" --history "$HOME/ArtVaultGuest/Stickers/history.json"
+```
+
+### 🔥 20 // Convert practice in a separate collection
+
+Create an independent practice collection. Copy an image into its input folder, run the converter line, and inspect output for WebP copies. Re-running retains its own history.
+
+```bash
+mkdir -p "$HOME/ArtVaultGuest/Practice/input" "$HOME/ArtVaultGuest/Practice/output"
+# Put a copy of your image in the input folder before running the next line.
+artvault --source "$HOME/ArtVaultGuest/Practice/input" --dest "$HOME/ArtVaultGuest/Practice/output" --history "$HOME/ArtVaultGuest/Practice/history.json"
 ```
 
 ### 💾 Output and help
