@@ -41,6 +41,11 @@ Existing checkout? Run the installer from its root, without cloning again. Exist
 screamframe --help
 ```
 
+### 🎮 HOW TO USE // First run
+
+Start with `screamframe --demo`. This creates sample pictures and checks them for duplicate or similar content. Next, run the Pictures-folder recipe below using a folder you own. Read the HTML and JSON paths printed in the terminal. Open the HTML report manually in your browser. Your original pictures are not changed.
+
+
 ### 🌱 01 // Read the actual command options
 
 Prints supported options without processing images.
