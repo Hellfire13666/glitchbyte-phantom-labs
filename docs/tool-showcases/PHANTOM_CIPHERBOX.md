@@ -148,3 +148,63 @@ python3 "$SAVER" -o phantom_cipherbox_help.txt -- python3 -u tools/phantom_ciphe
 
 This example saves **help text**, not working results. For actual output, substitute this tool's real run command and tested arguments from the setup recipe above for everything after the separator, and choose a new `.txt` filename. The runner saves terminal text only, not its native HTML/JSON/CSV; this tool's pre-existing report/export behavior is unchanged, so it may still write its original files. Terminal-interactive or Firefox-only behavior may require a native exporter. New projects get `-o`/`--o` implemented in their own CLI when practical.
 
+## ☣️ GUEST HEXCODEX // CIPHERBOX
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh cipherbox
+export PATH="$HOME/.local/bin:$PATH"; cipherbox --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh cipherbox) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START
+
+```bash
+cipherbox --help
+```
+
+### 🌱 Recipe 1
+
+```bash
+cipherbox --message 'Hello GlitchByte' --stages 2
+```
+
+### 🧬 Recipe 2
+
+```bash
+cipherbox --message 'The rose survived the static' --seed 404 --stages 3
+```
+
+### ⚡ Recipe 3
+
+```bash
+cipherbox --message 'Code and create' --seed 216 --stages 4
+```
+
+### ☣️ Recipe 4
+
+```bash
+cipherbox --message 'Purple signal' --seed 2026 --out "$HOME/CipherboxGuestReports"
+```
+
+### 💎 Recipe 5
+
+```bash
+cipherbox --message 'Hello 🌈' --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 💾 Output and help
+
+Creates JSON, Markdown, HTML and an answer key. Reversible puzzles, not encryption. Never encode secrets. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
