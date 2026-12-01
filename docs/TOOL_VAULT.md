@@ -10,7 +10,7 @@
 
 ## 🟣 DOMAININFO // PURPLE VENOM
 
-[Guest setup and twenty recipes](tool-showcases/DOMAININFO-GUEST.md) · [Guest source](../guest-install/domaininfo/). Public registration, local HTML source viewer and optional reports. Original Module 01 retained privately; guest Module 02 packaging awaits runtime verification.
+[Guest setup and twenty recipes](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM) · [Guest source](../guest-install/domaininfo/). Public registration, local HTML source viewer and optional reports. Original Module 01 retained privately; guest Module 02 packaging awaits runtime verification.
 
 
 <!-- ETERNAL-ARCHIVE:START -->
