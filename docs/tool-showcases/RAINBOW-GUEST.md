@@ -11,66 +11,158 @@
 Windows guests use Ubuntu in WSL. If needed, run `wsl --install -d Ubuntu` in administrator PowerShell, finish setup and open Ubuntu. Native Windows is untested.
 
 ```bash
-sudo apt update && sudo apt install -y python3 bash unzip
+sudo apt update && sudo apt install -y git python3
 ```
-
-Original archive: `SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip`. No public ZIP download is certified here.
 
 ### 📦 EASY FOUR
 
-From the directory containing the original ZIP:
-
 ```bash
-unzip -n SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip
-cd SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3
-alias rainbow='python3 "$PWD/rainbow.py"'
-rainbow --preview
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs/guest-install/rainbow
+sh install.sh
+rainbow
 ```
 
-The alias is for this Bash session only; keep the current directory unchanged when using it. The original build contains no permanent one-word installer.
-
-### One paste
+### 📋 ONE PASTE INSTALL
 
 ```bash
-unzip -n SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip && cd SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3 && python3 rainbow.py --preview
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/rainbow && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+### ⚡ START
+
+```bash
+rainbow
 ```
 
 ### 🎮 HOW TO USE
 
-Run the preview from the extracted folder. Choose a palette to change the colors. Replay an existing text report to view it without fetching new records or modifying it. A terminal that supports ANSI colors is required for the visual effect.
+Start with the offline preview. Select a palette or replay a text report. For the bundled example recipes, enter the installation folder first. The one-paste command preserves your current directory. Existing launchers are not overwritten. Keep the source checkout. If the command is not found, run `export PATH="$HOME/.local/bin:$PATH"`. The launcher defaults to preview when no arguments are supplied. The separate live engine is not included.
 
-## Five beginner recipes
+## 10 beginner recipes
 
-### 01 // Prism
+### 01 // Default preview
 
 ```bash
-python3 rainbow.py --preview
+rainbow
 ```
 
-### 02 // Aurora
+### 02 // Prism preview
 
 ```bash
-python3 rainbow.py --preview --palette aurora
+rainbow --preview --palette prism
 ```
 
-### 03 // Cobalt
+### 03 // Aurora preview
 
 ```bash
-python3 rainbow.py --preview --palette cobalt
+rainbow --preview --palette aurora
 ```
 
-### 04 // Plain text preview
+### 04 // Cobalt preview
 
 ```bash
-python3 rainbow.py --preview --no-color
+rainbow --preview --palette cobalt
 ```
 
-### 05 // Replay your own report
-
-Replace the filename with an existing text report you own.
+### 05 // Plain text preview
 
 ```bash
-python3 rainbow.py --replay "$HOME/Documents/example-output.txt" --palette cobalt
+rainbow --preview --no-color
+```
+
+### 06 // Help
+
+```bash
+rainbow --help
+```
+
+### 07 // Replay sample
+
+```bash
+rainbow --replay example-output.txt
+```
+
+### 08 // Prism replay
+
+```bash
+rainbow --replay example-output.txt --palette prism
+```
+
+### 09 // Aurora replay
+
+```bash
+rainbow --replay example-output.txt --palette aurora
+```
+
+### 10 // Cobalt replay
+
+```bash
+rainbow --replay example-output.txt --palette cobalt
+```
+
+## 5 intermediate recipes
+
+### 11 // Plain replay
+
+```bash
+rainbow --replay example-output.txt --no-color
+```
+
+### 12 // Plain aurora preview
+
+```bash
+rainbow --preview --palette aurora --no-color
+```
+
+### 13 // Plain cobalt preview
+
+```bash
+rainbow --preview --palette cobalt --no-color
+```
+
+### 14 // Disable color through environment
+
+```bash
+NO_COLOR=1 rainbow --preview
+```
+
+### 15 // Check launcher
+
+```bash
+command -v rainbow
+```
+
+## 5 advanced recipes
+
+### 16 // Count sample lines
+
+```bash
+rainbow --replay example-output.txt --no-color | wc -l
+```
+
+### 17 // Review sample headings
+
+```bash
+rainbow --replay example-output.txt --no-color | grep -F '[Example]'
+```
+
+### 18 // Review sample total
+
+```bash
+rainbow --replay example-output.txt --no-color | grep -F '[TOTAL]'
+```
+
+### 19 // Verify replay preserves sample
+
+```bash
+sha256sum example-output.txt; rainbow --replay example-output.txt --no-color; sha256sum example-output.txt
+```
+
+### 20 // Replay your own report
+
+```bash
+rainbow --replay "$HOME/Documents/example-output.txt" --palette cobalt
 ```
 
 ## 🧪 Actual isolated first-run test
