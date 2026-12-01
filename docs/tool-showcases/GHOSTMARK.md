@@ -146,3 +146,63 @@ python3 "$SAVER" -o ghostmark_help.txt -- python3 -u tools/ghostmark_integrity_a
 
 This example saves **help text**, not working results. For actual output, substitute this tool's real run command and tested arguments from the setup recipe above for everything after the separator, and choose a new `.txt` filename. The runner saves terminal text only, not its native HTML/JSON/CSV; this tool's pre-existing report/export behavior is unchanged, so it may still write its original files. Terminal-interactive or Firefox-only behavior may require a native exporter. New projects get `-o`/`--o` implemented in their own CLI when practical.
 
+## ☣️ GUEST HEXCODEX // GHOSTMARK
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh ghostmark
+export PATH="$HOME/.local/bin:$PATH"; ghostmark --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh ghostmark) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START
+
+```bash
+ghostmark --help
+```
+
+### 🌱 Recipe 1
+
+```bash
+ghostmark --help
+```
+
+### 🧬 Recipe 2
+
+```bash
+ghostmark --demo --no-browser
+```
+
+### ⚡ Recipe 3
+
+```bash
+ghostmark --demo --no-browser --out "$HOME/GhostmarkGuestReports"
+```
+
+### ☣️ Recipe 4
+
+```bash
+ghostmark --folder "$HOME/Documents" --no-browser --max-files 20
+```
+
+### 💎 Recipe 5
+
+```bash
+ghostmark --folder "$HOME/Documents" --no-browser --max-files 50 --max-mb 10
+```
+
+### 💾 Output and help
+
+Creates local HTML and JSON reports. Choose a folder you own; filenames and hashes can be sensitive. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
