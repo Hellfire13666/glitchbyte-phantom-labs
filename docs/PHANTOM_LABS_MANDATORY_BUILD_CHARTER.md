@@ -92,3 +92,7 @@ Each separate tool page should contain its **own**:
 ---
 
 **Principle:** *One real tool. One distinctive identity. One reliable set of examples. One discoverable page and dedicated repository when released. One verified recovery path. No overwritten originals, fake results or invented publication claims.*
+
+## ☣️ EASY FOUR // Mandatory guest installation format
+
+Every compatible, independently published standalone tool must provide a tested four-step guest installation block on its own README and setup guide: clone the actual public repository, enter its actual directory, run its provided `sh install.sh`, and start with its one-word launcher. Provide a separate one-paste equivalent and at least five beginner-friendly, individually copyable usage recipes with verified commands, expected behavior and saving instructions. Document prerequisites and whether Windows requires WSL, native PowerShell or a browser. For browser-only or incompatible tools, provide the simplest real equivalent rather than inventing an installer. Never advertise missing packages, untested compatibility or private repositories as guest-accessible. Preserve existing artwork, source and versioned archives.
