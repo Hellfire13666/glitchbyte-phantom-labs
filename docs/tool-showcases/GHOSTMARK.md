@@ -10,6 +10,95 @@
 
 <!-- GLITCHBYTE-ART-COVER:END -->
 
+## ☣️ INSTALL THE INTEGRITY ATLAS
+
+Compare local file fingerprints and identify identical files.
+
+> **GLITCHBYTE PHANTOM LABS // GUEST EDITION** · One-word launcher: `ghostmark`
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh ghostmark
+export PATH="$HOME/.local/bin:$PATH"; ghostmark --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh ghostmark) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START // One-word launcher and help
+
+```bash
+ghostmark --help
+```
+
+### 🌱 01 // Read command options
+
+Shows the supported options.
+
+```bash
+ghostmark --help
+```
+
+### 🧬 02 // Run a local duplicate demonstration
+
+Hashes synthetic files without opening a browser.
+
+```bash
+ghostmark --demo --no-browser
+```
+
+### ⚡ 03 // Choose a report folder
+
+Writes HTML and JSON to the selected folder.
+
+```bash
+ghostmark --demo --no-browser --out "$HOME/GhostmarkGuestReports"
+```
+
+### ☣️ 04 // Inspect up to twenty documents
+
+Hashes files in your own Documents folder.
+
+```bash
+ghostmark --folder "$HOME/Documents" --no-browser --max-files 20
+```
+
+### 💎 05 // Limit file size and scan fifty documents
+
+Skips files over ten MiB and limits the workload.
+
+```bash
+ghostmark --folder "$HOME/Documents" --no-browser --max-files 50 --max-mb 10
+```
+
+### 💾 Output and help
+
+Creates local HTML and JSON reports. Choose a folder you own; filenames and hashes can be sensitive. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
+
+### 🛠 Troubleshooting
+
+- Missing command: run `export PATH="$HOME/.local/bin:$PATH"` and retry.
+- Existing launcher: keep it intact; the installer intentionally refuses replacement.
+- Missing input folder: choose an existing folder you own. For image examples, create the input and output folders before running.
+- Missing reports: check the printed output paths and your chosen output folder.
+- Press Ctrl+C to stop a running terminal task.
+
+[Tool Vault](../TOOL_VAULT.md) · [Guest directory](../ETERNAL_GUEST_HEXCODEX.md)
+
+---
+
+## 📚 Original technical reference
+
 **⚡ NO-DOWNLOAD-ATTACHMENT QUICK START:** [Copy one terminal command, generate HTML and open Firefox](../COPY_PASTE_OPEN.md). No Git pull, merge or rebase. The command is hosted in our GitHub lab and uses its own safe home folder.
 
 **⚡ HOW TO TRIGGER THIS TOOL:** Clicking GitHub's source link only displays code. To **run the program and open Firefox**, [open the one-paste launcher instructions](../COPY_PASTE_OPEN.md#-how-visitors-actually-trigger-a-tool), copy the complete Bash command for this tool, paste it into an **Linux terminal**, and press **Enter**. Wait for the local `[REPORT]` HTML path. Firefox opens automatically if installed; otherwise open that saved HTML path manually. These are not one-click GitHub apps, and typing a tool name alone is not a shell command.
@@ -145,64 +234,3 @@ python3 "$SAVER" -o ghostmark_help.txt -- python3 -u tools/ghostmark_integrity_a
 ```
 
 This example saves **help text**, not working results. For actual output, substitute this tool's real run command and tested arguments from the setup recipe above for everything after the separator, and choose a new `.txt` filename. The runner saves terminal text only, not its native HTML/JSON/CSV; this tool's pre-existing report/export behavior is unchanged, so it may still write its original files. Terminal-interactive or Firefox-only behavior may require a native exporter. New projects get `-o`/`--o` implemented in their own CLI when practical.
-
-## ☣️ GUEST HEXCODEX // GHOSTMARK
-
-**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
-
-### 📦 EASY FOUR (HQ shared-source equivalent)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs
-sh scripts/install-guest-local.sh ghostmark
-export PATH="$HOME/.local/bin:$PATH"; ghostmark --help
-```
-
-### 📋 One paste (fresh checkout)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh ghostmark) && export PATH="$HOME/.local/bin:$PATH"
-```
-
-Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
-
-### ⚡ START
-
-```bash
-ghostmark --help
-```
-
-### 🌱 Recipe 1
-
-```bash
-ghostmark --help
-```
-
-### 🧬 Recipe 2
-
-```bash
-ghostmark --demo --no-browser
-```
-
-### ⚡ Recipe 3
-
-```bash
-ghostmark --demo --no-browser --out "$HOME/GhostmarkGuestReports"
-```
-
-### ☣️ Recipe 4
-
-```bash
-ghostmark --folder "$HOME/Documents" --no-browser --max-files 20
-```
-
-### 💎 Recipe 5
-
-```bash
-ghostmark --folder "$HOME/Documents" --no-browser --max-files 50 --max-mb 10
-```
-
-### 💾 Output and help
-
-Creates local HTML and JSON reports. Choose a folder you own; filenames and hashes can be sensitive. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
