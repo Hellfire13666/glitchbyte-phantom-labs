@@ -13,31 +13,33 @@ Read public web search results about ordinary educational topics.
 Use Ubuntu in WSL on Windows. If needed, install it from administrator PowerShell with `wsl --install -d Ubuntu`, complete setup and open Ubuntu. Native Windows execution has not been tested.
 
 ```bash
-sudo apt update && sudo apt install -y python3 bash unzip
+sudo apt update && sudo apt install -y git python3
 ```
 
-**Package:** `DEADWIRE-TOXIC-SIGNAL-v1.2.zip`. This guide uses the original owner-supplied ZIP; no public package download URL is certified here. Keep the extracted folder in place.
+**Guest edition:** v1.2 keyword-search edition. The original full local build is unchanged. This public edition uses Mwmbl and Bing RSS and does not include the optional IP lookup or multi-query expansion features.
 
-### 📦 EASY FOUR // from your local ZIP
+### 📦 EASY FOUR
 
 ```bash
-unzip -n "DEADWIRE-TOXIC-SIGNAL-v1.2.zip"
-cd "DEADWIRE-TOXIC-SIGNAL-v1.2"
-bash install.sh
-export PATH="$HOME/.local/bin:$PATH"; deadwire --help
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs/guest-install/deadwire
+sh install.sh
+deadwire
 ```
 
-### One paste (fresh installation, from the folder containing the ZIP)
+### 📋 ONE PASTE INSTALL
 
 ```bash
-unzip -n "DEADWIRE-TOXIC-SIGNAL-v1.2.zip" && (cd "DEADWIRE-TOXIC-SIGNAL-v1.2" && bash install.sh) && export PATH="$HOME/.local/bin:$PATH"
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/deadwire && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
 ```
 
-### ⚡ Start
+### ⚡ START
 
 ```bash
-deadwire --help
+deadwire
 ```
+
+Enter your research topic at the prompt. If the launcher is not found, run `export PATH="$HOME/.local/bin:$PATH"` and retry. Keep the source checkout. If already cloned, use the existing checkout instead of cloning again. Existing launchers are not overwritten.
 
 ### 🎮 HOW TO USE
 
@@ -201,7 +203,7 @@ Search for educational reading about renewable energy. Compare two relevant sour
 deadwire 'Renewable energy' --no-save --page-size 10
 ```
 
-## 🧪 Real first-run test
+## 🧪 Example help output (original edition)
 
 Selected actual output lines (temporary local paths omitted):
 
@@ -210,21 +212,20 @@ Pretty no-key web search using Mwmbl and Bing RSS. Existing installs unchanged.
 --no-save             Do not write research session files
 ```
 
-Original installer and launcher help exited successfully in an isolated Linux HOME. Live recipe results were not tested.
+The original installer was previously reported to pass an isolated Linux help check. The new guest edition and installer are committed but require independent runtime testing. Provider results vary.
 
 ## ☣ Before installing
 
-Use a fresh local installation with Python 3, Bash and unzip. Existing launchers must be preserved; inspect any existing extracted folder before reuse. Do not delete a research vault to force installation. No new Python packages are required for these documented commands.
+Use Git and Python 3. Existing launchers must be preserved. Do not delete a research vault to force installation. No new Python packages are required for these documented commands.
 
 ## 🛠 Troubleshooting
 
 - Command not found: run `export PATH="$HOME/.local/bin:$PATH"`.
-- ZIP missing: obtain the matching owner-approved original package; this page is not a package download.
 - Existing installation: preserve it. Do not overwrite it with this recipe.
 - Provider unavailable: live results depend on external services; failure or zero results is not proof that information does not exist.
 
 ## 🔐 Preservation
 
-SHA-256 of the inspected original ZIP: `048da3d84e1934be71c31bb66065a94ef02e2951cd4b803016726b3cc02b78f8`. Original package and source remain unchanged. WSL and public release availability are not certified.
+SHA-256 of the inspected original ZIP: `048da3d84e1934be71c31bb66065a94ef02e2951cd4b803016726b3cc02b78f8`. Original package and source remain unchanged. The new keyword-search source and installer are committed. Fresh-system runtime and WSL testing remain pending.
 
 [Tool Vault](../TOOL_VAULT.md) · [Guest HEXCODEX](../ETERNAL_GUEST_HEXCODEX.md)
