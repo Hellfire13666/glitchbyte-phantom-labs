@@ -460,6 +460,136 @@ The capital-N executable is available when its existing virtual environment is a
 
 The owner confirmed that the original executable's help works when invoked directly from its environment. Banner support is documented by its help text; banner execution and the activation sequence have not been independently tested here.
 
+### 💎 ORIGINAL SANDBOX // 20 direct-command recipes
+
+Set `NEMESIS_ENV` to your own existing virtual environment directory. The example below deliberately uses a generic placeholder, not an owner's private path. No activation or reinstall is needed.
+
+```bash
+export NEMESIS_ENV="$HOME/YOUR-NEMESIS-ENV"
+```
+
+These commands cover the original help and banner, environment verification and offline evidence practice. They do not perform live scans or change installed packages. Only the original help invocation has been owner-confirmed; the remaining commands are documented examples, not certified test results.
+
+#### 🔴 01 // ORIGINAL BANNER
+
+```bash
+"$NEMESIS_ENV/bin/Nemesis" --banner
+```
+
+#### 🔴 02 // COMMAND CODEX
+
+```bash
+"$NEMESIS_ENV/bin/Nemesis" --help
+```
+
+#### 🔴 03 // PYTHON VERSION
+
+```bash
+"$NEMESIS_ENV/bin/python" --version
+```
+
+#### 🔴 04 // PACKAGE DETAILS
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip show nemesis-scan
+```
+
+#### 🔴 05 // DEPENDENCY INTEGRITY
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip check
+```
+
+#### 🟣 06 // PACKAGE INVENTORY
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip list
+```
+
+#### 🟣 07 // PIP VERSION
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip --version
+```
+
+#### 🟣 08 // INSTALLED VERSIONS
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip freeze
+```
+
+#### 🟣 09 // SETUPTOOLS DETAILS
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip show setuptools
+```
+
+#### 🟣 10 // WHEEL DETAILS
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip show wheel
+```
+
+#### 🔵 11 // PACKAGING DETAILS
+
+```bash
+"$NEMESIS_ENV/bin/python" -m pip show packaging
+```
+
+#### 🔵 12 // PYTHON IMPLEMENTATION
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import platform; print(platform.python_implementation())'
+```
+
+#### 🔵 13 // PYTHON VERSION TUPLE
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import sys; print(sys.version_info[:3])'
+```
+
+#### 🔵 14 // VIRTUAL ENVIRONMENT CHECK
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import sys; print(sys.prefix != sys.base_prefix)'
+```
+
+#### 🔵 15 // PACKAGE VERSION ONLY
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'from importlib.metadata import version; print(version("nemesis-scan"))'
+```
+
+#### 🟢 16 // PACKAGE REQUIREMENTS
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'from importlib.metadata import requires; print(requires("nemesis-scan"))'
+```
+
+#### 🟢 17 // JSON LIBRARY CHECK
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import json; print(json.dumps({"status":"ready"}))'
+```
+
+#### 🟢 18 // CHECKSUM PRACTICE
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import hashlib; print(hashlib.sha256(b"fictional sample").hexdigest())'
+```
+
+#### 🟢 19 // UTC TIMESTAMP PRACTICE
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'from datetime import datetime, timezone; print(datetime.now(timezone.utc).isoformat())'
+```
+
+#### 🟢 20 // OFFLINE EVIDENCE EXAMPLE
+
+```bash
+"$NEMESIS_ENV/bin/python" -c 'import json; print(json.dumps({"source":"fictional classroom record","status":"unconfirmed"}, indent=2))'
+```
+
 ### 💎 Edition comparison
 
 | Original NEMESIS | Signature guest |
