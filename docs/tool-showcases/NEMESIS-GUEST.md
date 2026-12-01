@@ -430,25 +430,35 @@ The original NEMESIS is a separate security research application. The Signature 
 
 ### 🛡️ Original sandbox reference recipes
 
-These two read-only commands assume the original executable is already installed and available in an activated, authorized laboratory environment. They do not initiate a scan.
+For owners who already have the original NEMESIS installed in a Python virtual environment. Replace the example directory with your own existing environment's location. This does not install the original engine.
 
-#### 01 // COMMAND CODEX
+#### 01 // ACTIVATE YOUR EXISTING SANDBOX
+
+```bash
+source "$HOME/YOUR-NEMESIS-ENV/bin/activate"
+```
+
+#### 02 // COMMAND CODEX
 
 ```bash
 Nemesis --help
 ```
 
-Displays the original command reference.
-
-#### 02 // ORIGINAL BANNER
+#### 03 // ORIGINAL BANNER
 
 ```bash
 Nemesis --banner
 ```
 
-Displays the original application's banner and exits, according to its help text.
+#### 04 // LEAVE THE SANDBOX
 
-The owner confirmed the original help command works. The banner command is documented by that help output but has not been independently executed here.
+```bash
+deactivate
+```
+
+The capital-N executable is available when its existing virtual environment is activated. If the activation fails, stop and check the environment location. Do not reinstall or replace an existing environment to resolve a PATH error.
+
+The owner confirmed that the original executable's help works when invoked directly from its environment. Banner support is documented by its help text; banner execution and the activation sequence have not been independently tested here.
 
 ### 💎 Edition comparison
 
