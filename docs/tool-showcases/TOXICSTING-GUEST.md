@@ -16,17 +16,28 @@ Use Ubuntu in WSL on Windows. If needed, install it from administrator PowerShel
 sudo apt update && sudo apt install -y git python3
 ```
 
-### 📦 EASY FOUR // release status
+### 📦 EASY FOUR
 
-The GitHub installer entry point exists, but the accompanying application source has not been published. Fresh-system installation is not currently available. Do not run the installer until the complete release is available.
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs/guest-install/toxicsting
+sh install.sh
+toxicsting
+```
 
 ### 📋 ONE PASTE INSTALL
 
-Not available for this edition yet. No local archive is required for reading this guide.
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/toxicsting && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+```
 
 ### ⚡ START
 
-For existing working installations, the launcher is `toxicsting`. The recipes below are reference material for those installations only.
+```bash
+toxicsting
+```
+
+If the launcher is not found, run `export PATH="$HOME/.local/bin:$PATH"` and retry. Keep the source checkout in place. If already cloned, use the existing checkout rather than cloning again. Existing launchers are not overwritten.
 
 ### 🎮 HOW TO USE
 
@@ -204,17 +215,16 @@ Original installer and launcher help exited successfully in an isolated Linux HO
 
 ## ☣ Before installing
 
-Python 3 is required. A complete public source release is pending. Existing launchers must be preserved. Do not delete a research vault to force installation. No new Python packages are required for these documented commands.
+Git and Python 3 are required. Existing launchers must be preserved. Do not delete a research vault to force installation. No new Python packages are required for these documented commands.
 
 ## 🛠 Troubleshooting
 
 - Command not found: run `export PATH="$HOME/.local/bin:$PATH"`.
-- Fresh installation unavailable: the public application source is pending.
 - Existing installation: preserve it. Do not overwrite it with this recipe.
 - Provider unavailable: live results depend on external services; failure or zero results is not proof that information does not exist.
 
 ## 🔐 Preservation
 
-SHA-256 of the inspected original ZIP: `1b7469a50db040b574d0389bd45c773ea800d21c34a154e6d66dc8f4ad65b208`. Original package and source remain unchanged. WSL and public release availability are not certified.
+SHA-256 of the inspected original ZIP: `1b7469a50db040b574d0389bd45c773ea800d21c34a154e6d66dc8f4ad65b208`. Original package and source remain unchanged. The source and installer are now committed. Fresh-system runtime testing and WSL verification are pending.
 
 [Tool Vault](../TOOL_VAULT.md) · [Guest HEXCODEX](../ETERNAL_GUEST_HEXCODEX.md)
