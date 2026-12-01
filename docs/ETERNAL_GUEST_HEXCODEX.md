@@ -20,7 +20,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [RAINBOW](tool-showcases/RAINBOW-GUEST.md) | 20 | [Installer committed](../guest-install/rainbow/install.sh); preview and replay; separate live engine not included |
 | NEMESIS | Pending | Executable release unavailable in supplied recovery records |
 | [BLACK-ICE](tool-showcases/BLACK-ICE-GUEST.md) | 20 | [Offline demo installer committed](../guest-install/blackice/install.sh) |
-| [VOIDSTING](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) | 20 offline exercises | Educational companion published; no new guest installer |
+| [VOIDSTING](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) | 20 offline exercises | Offline guest installer published; separate educational edition; runtime verification pending |
 | BLACKSWARM | Pending | Guest edition review pending |
 | [PHONETHORN](tool-showcases/PHONETHORN.md) | Pending | Existing standalone project; clean-install verification pending |
 | [SCREAMFRAME](tool-showcases/SCREAMFRAME.md) | 20 | [Installer committed](../guest-install/screamframe/install.sh) |
