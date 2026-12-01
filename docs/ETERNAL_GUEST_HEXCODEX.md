@@ -14,12 +14,12 @@ The existing public source installer and one-word launcher are documented. Windo
 
 | Tool | Edition reference | Guest setup status |
 | --- | --- | --- |
-| ☣️ DORKREIGN | 0.6 | Original package recovery pending |
-| 🦂 TOXICSTING | 1.0 | Original word-search package recovery pending |
-| 🔴 DEADWIRE | 1.2 | Original package recovery pending |
+| ☣️ DORKREIGN | 0.6 | [Individual installation and five recipes](tool-showcases/DORKREIGN-GUEST.md); original local ZIP inspected; public package pending |
+| 🦂 TOXICSTING | 1.0 | [Individual installation and five recipes](tool-showcases/TOXICSTING-GUEST.md); original local ZIP inspected; public package pending |
+| 🔴 DEADWIRE | 1.2 | [Individual installation and five recipes](tool-showcases/DEADWIRE-GUEST.md); original local ZIP inspected; public package pending |
 | 💀 DEADBYTE | 3.18 | Public source guide available; exact edition ZIP pending |
 | 👻 GHOSTSTORM | 2.1 | Original package recovery pending |
-| 🌈 RAINBOW | 0.3 | Original package recovery pending |
+| 🌈 RAINBOW | 0.3 | [Individual installation and five recipes](tool-showcases/RAINBOW-GUEST.md); original local ZIP inspected; public package pending |
 | 🛡️ NEMESIS | 1.0.4 | Original package recovery pending |
 | 🧊 BLACK-ICE | 6 | Original offline console package recovery pending |
 | ⚡ VOIDSTING | 1.5.0 | [Existing source guide](https://github.com/Hellfire13666/VOIDSTING); edition and compatibility checks pending |
@@ -48,3 +48,8 @@ The five local utilities use the [shared guest launcher installer](../scripts/in
 For guests with limited storage, prefer a shallow clone (`git clone --depth 1`) when the actual tool installer does not require repository history. A shallow clone still downloads the current tracked files, so it is not a zero-storage install. Keep the checkout if a launcher references its source; do not delete it to save space. Avoid duplicate checkouts, unnecessary ZIP downloads and optional dependencies unless the selected tool needs them. Use the existing checkout for additional HQ local utilities. Windows guests can follow the documented Ubuntu/WSL route; WSL itself requires disk space. Native Windows support must be verified independently.
 
 The five local utility guides above provide a shared launcher installer. The DEADBYTE guide provides its own installer. Missing historical packages remain pending; a documentation link is not a verified executable release.
+
+
+## Original package inspection
+
+DORKREIGN, TOXICSTING, DEADWIRE and RAINBOW now have individual original-package walkthroughs with selected real offline test output. The first three original installers passed isolated Linux checks; RAINBOW preview passed. GHOSTSTORM duplicate archives match and are private recovery material. NEMESIS supplied archive contains records, not executable code. Public release availability is not implied.
