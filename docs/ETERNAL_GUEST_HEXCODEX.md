@@ -42,3 +42,9 @@ Each supported release requires its actual public repository URL, actual folder,
 | ART VAULT | `artvault` | [Install and five recipes](tool-showcases/ART_VAULT_NEW_ONLY.md) |
 
 The five local utilities use the [shared guest launcher installer](../scripts/install-guest-local.sh). Documentation and installer source are committed; fresh Linux/WSL runtime tests and release ZIP verification are pending. Keep the source checkout in place. The historical ten-tool archive is unchanged.
+
+## 🐧 LOW-STORAGE GUEST INSTALLATION
+
+For guests with limited storage, prefer a shallow clone (`git clone --depth 1`) when the actual tool installer does not require repository history. A shallow clone still downloads the current tracked files, so it is not a zero-storage install. Keep the checkout if a launcher references its source; do not delete it to save space. Avoid duplicate checkouts, unnecessary ZIP downloads and optional dependencies unless the selected tool needs them. Use the existing checkout for additional HQ local utilities. Windows guests can follow the documented Ubuntu/WSL route; WSL itself requires disk space. Native Windows support must be verified independently.
+
+The five local utility guides above provide a shared launcher installer. The DEADBYTE guide provides its own installer. Missing historical packages remain pending; a documentation link is not a verified executable release.
