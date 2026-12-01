@@ -28,7 +28,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [HEXWAKE](tool-showcases/HEXWAKE.md) | 20 | [Installer committed](../guest-install/hexwake/install.sh) |
 | [CIPHERBOX](tool-showcases/PHANTOM_CIPHERBOX.md) | 20 | [Installer committed](../guest-install/cipherbox/install.sh) |
 | [ART VAULT](tool-showcases/ART_VAULT_NEW_ONLY.md) | 20 | [Installer committed](../guest-install/artvault/install.sh) |
-| [DOMAININFO // PURPLE VENOM](tool-showcases/DOMAININFO-GUEST.md) | 20 | Module 02 guest installer published; original module tested by owner; guest runtime pending |
+| [DOMAININFO // PURPLE VENOM](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM) | 20 | Module 02 guest installer published; original module tested by owner; guest runtime pending |
 
 ## Installation verification
 
