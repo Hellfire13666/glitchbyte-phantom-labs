@@ -18,7 +18,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [DEADWIRE](tool-showcases/DEADWIRE-GUEST.md) | 20 | [Guest installer published](../guest-install/deadwire/install.sh); runtime verification pending |
 | [GHOSTSTORM](tool-showcases/GHOSTSTORM-GUEST.md) | 20 offline exercises | Educational companion published; standalone installer not verified |
 | [RAINBOW](tool-showcases/RAINBOW-GUEST.md) | 20 | [Installer committed](../guest-install/rainbow/install.sh); preview and replay; separate live engine not included |
-| NEMESIS | Pending | Executable release unavailable in supplied recovery records |
+| [NEMESIS](tool-showcases/NEMESIS-GUEST.md) | 20 + 4 bonus controls | Separate offline Signature guest installer published; runtime verification pending |
 | [BLACK-ICE](tool-showcases/BLACK-ICE-GUEST.md) | 20 | [Offline demo installer committed](../guest-install/blackice/install.sh) |
 | [VOIDSTING](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) | 20 offline exercises | Offline guest installer published; separate educational edition; runtime verification pending |
 | BLACKSWARM | Pending | Guest edition review pending |
