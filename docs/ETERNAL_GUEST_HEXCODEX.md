@@ -16,7 +16,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [DORKREIGN](tool-showcases/DORKREIGN-GUEST.md) | 20 | [Manual educational guest installer published](../guest-install/dorkreign/install.sh); separate edition; runtime verification pending |
 | [TOXICSTING](tool-showcases/TOXICSTING-GUEST.md) | 20 | Installer published; user verified EASY FOUR and one-word launch on Linux, 2026-12-01 |
 | [DEADWIRE](tool-showcases/DEADWIRE-GUEST.md) | 20 | [Guest installer published](../guest-install/deadwire/install.sh); runtime verification pending |
-| GHOSTSTORM | Pending | Private recovery material; not a guest release |
+| [GHOSTSTORM](tool-showcases/GHOSTSTORM-GUEST.md) | 20 offline exercises | Educational companion published; standalone installer not verified |
 | [RAINBOW](tool-showcases/RAINBOW-GUEST.md) | 20 | [Installer committed](../guest-install/rainbow/install.sh); preview and replay; separate live engine not included |
 | NEMESIS | Pending | Executable release unavailable in supplied recovery records |
 | [BLACK-ICE](tool-showcases/BLACK-ICE-GUEST.md) | 20 | [Offline demo installer committed](../guest-install/blackice/install.sh) |
