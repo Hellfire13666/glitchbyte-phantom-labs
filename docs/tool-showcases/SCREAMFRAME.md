@@ -46,6 +46,8 @@ screamframe --help
 Start with `screamframe --demo`. This creates sample pictures and checks them for duplicate or similar content. Next, run the Pictures-folder recipe below using a folder you own. Read the HTML and JSON paths printed in the terminal. Open the HTML report manually in your browser. Your original pictures are not changed.
 
 
+## 🌱 Beginner recipes
+
 ### 🌱 01 // Read the actual command options
 
 Prints supported options without processing images.
@@ -84,6 +86,132 @@ Adds image previews to reports; keep these reports private.
 
 ```bash
 screamframe --folder "$HOME/Pictures" --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+## 🌱 More beginner recipes
+
+### 🌱 06 // Demo 1
+
+Inspect synthetic images with distance 0 and a maximum of 4 images. Includes local thumbnails. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 0 --max-images 4 --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🌱 07 // Demo 2
+
+Inspect synthetic images with distance 1 and a maximum of 4 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 1 --max-images 4 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🌱 08 // Demo 3
+
+Inspect synthetic images with distance 2 and a maximum of 4 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 2 --max-images 4 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🌱 09 // Demo 4
+
+Inspect synthetic images with distance 3 and a maximum of 8 images. Includes local thumbnails. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 3 --max-images 8 --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🌱 10 // Demo 5
+
+Inspect synthetic images with distance 4 and a maximum of 8 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 4 --max-images 8 --out "$HOME/ScreamframeGuestReports"
+```
+
+## 🧬 Intermediate recipes
+
+### 🧬 11 // Similarity exercise 6
+
+Inspect synthetic images with distance 5 and a maximum of 8 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 5 --max-images 8 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🧬 12 // Similarity exercise 7
+
+Inspect synthetic images with distance 0 and a maximum of 12 images. Includes local thumbnails. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 0 --max-images 12 --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🧬 13 // Similarity exercise 8
+
+Inspect synthetic images with distance 1 and a maximum of 12 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 1 --max-images 12 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🧬 14 // Similarity exercise 9
+
+Inspect synthetic images with distance 2 and a maximum of 12 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 2 --max-images 12 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🧬 15 // Similarity exercise 10
+
+Inspect synthetic images with distance 3 and a maximum of 20 images. Includes local thumbnails. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 3 --max-images 20 --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+## 🔥 Advanced practice recipes
+
+### 🔥 16 // Bounded image exercise 11
+
+Inspect synthetic images with distance 4 and a maximum of 20 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 4 --max-images 20 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🔥 17 // Bounded image exercise 12
+
+Inspect synthetic images with distance 5 and a maximum of 20 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 5 --max-images 20 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🔥 18 // Bounded image exercise 13
+
+Inspect synthetic images with distance 0 and a maximum of 30 images. Includes local thumbnails. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 0 --max-images 30 --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🔥 19 // Bounded image exercise 14
+
+Inspect synthetic images with distance 1 and a maximum of 30 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 1 --max-images 30 --out "$HOME/ScreamframeGuestReports"
+```
+
+### 🔥 20 // Bounded image exercise 15
+
+Inspect synthetic images with distance 2 and a maximum of 30 images. No thumbnails requested. Compare the visual matches; similarity is not proof of identical content.
+
+```bash
+screamframe --demo --distance 2 --max-images 30 --out "$HOME/ScreamframeGuestReports"
 ```
 
 ### 💾 Output and help
