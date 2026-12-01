@@ -503,3 +503,11 @@ An independent offline screenshot intelligence workstation. Find exact copies (S
 > The Cultivation Room currently shares the headquarters repository upload door. Keep dated offline backups; never upload credentials or private reports into public GitHub repositories.
 
 <!-- GLITCHBYTE LAB NAV END -->
+
+## ☣️ GLITCHBYTE // GUEST HEXCODEX
+
+**EASY FOUR · ONE PASTE · ONE-WORD START · FIVE RECIPES**
+
+[🧬 Guest installation and recipe directory](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [📜 Mandatory Build Charter](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md)
+
+Every independently published tool must have a real guest-accessible installation guide, a simple launcher, five verified usage recipes, and clear Linux/Windows/WSL or browser compatibility. The Easy Four format is clone, enter folder, run the actual `install.sh`, then start with the tool's one-word command, where supported. Existing tools without a verified package or launcher remain pending; this navigation notice does not certify them as installed or released. Preserve prior releases and artwork.
