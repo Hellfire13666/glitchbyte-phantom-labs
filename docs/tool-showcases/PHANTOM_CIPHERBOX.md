@@ -10,6 +10,95 @@
 
 <!-- GLITCHBYTE-ART-COVER:END -->
 
+## ☣️ INSTALL THE OFFLINE PUZZLE STUDIO
+
+Create reversible coding puzzles from harmless sample messages.
+
+> **GLITCHBYTE PHANTOM LABS // GUEST EDITION** · One-word launcher: `cipherbox`
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh cipherbox
+export PATH="$HOME/.local/bin:$PATH"; cipherbox --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh cipherbox) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START // One-word launcher and help
+
+```bash
+cipherbox --help
+```
+
+### 🌱 01 // Two-stage beginner puzzle
+
+Creates a short two-stage puzzle.
+
+```bash
+cipherbox --message 'Hello GlitchByte' --stages 2
+```
+
+### 🧬 02 // Three-stage rose puzzle
+
+Creates a reproducible three-stage puzzle.
+
+```bash
+cipherbox --message 'The rose survived the static' --seed 404 --stages 3
+```
+
+### ⚡ 03 // Four-stage coding challenge
+
+Creates a longer four-stage challenge.
+
+```bash
+cipherbox --message 'Code and create' --seed 216 --stages 4
+```
+
+### ☣️ 04 // Export a purple signal puzzle
+
+Places puzzle files in the chosen output folder.
+
+```bash
+cipherbox --message 'Purple signal' --seed 2026 --out "$HOME/CipherboxGuestReports"
+```
+
+### 💎 05 // Encode Unicode and emoji
+
+Demonstrates UTF-8 and emoji handling.
+
+```bash
+cipherbox --message 'Hello 🌈' --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 💾 Output and help
+
+Creates JSON, Markdown, HTML and an answer key. Reversible puzzles, not encryption. Never encode secrets. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
+
+### 🛠 Troubleshooting
+
+- Missing command: run `export PATH="$HOME/.local/bin:$PATH"` and retry.
+- Existing launcher: keep it intact; the installer intentionally refuses replacement.
+- Missing input folder: choose an existing folder you own. For image examples, create the input and output folders before running.
+- Missing reports: check the printed output paths and your chosen output folder.
+- Press Ctrl+C to stop a running terminal task.
+
+[Tool Vault](../TOOL_VAULT.md) · [Guest directory](../ETERNAL_GUEST_HEXCODEX.md)
+
+---
+
+## 📚 Original technical reference
+
 **⚡ NO-DOWNLOAD-ATTACHMENT QUICK START:** [Copy one terminal command, generate HTML and open Firefox](../COPY_PASTE_OPEN.md). No Git pull, merge or rebase. The command is hosted in our GitHub lab and uses its own safe home folder.
 
 **⚡ HOW TO TRIGGER THIS TOOL:** Clicking GitHub's source link only displays code. To **run the program and open Firefox**, [open the one-paste launcher instructions](../COPY_PASTE_OPEN.md#-how-visitors-actually-trigger-a-tool), copy the complete Bash command for this tool, paste it into an **Linux terminal**, and press **Enter**. Wait for the local `[REPORT]` HTML path. Firefox opens automatically if installed; otherwise open that saved HTML path manually. These are not one-click GitHub apps, and typing a tool name alone is not a shell command.
@@ -147,64 +236,3 @@ python3 "$SAVER" -o phantom_cipherbox_help.txt -- python3 -u tools/phantom_ciphe
 ```
 
 This example saves **help text**, not working results. For actual output, substitute this tool's real run command and tested arguments from the setup recipe above for everything after the separator, and choose a new `.txt` filename. The runner saves terminal text only, not its native HTML/JSON/CSV; this tool's pre-existing report/export behavior is unchanged, so it may still write its original files. Terminal-interactive or Firefox-only behavior may require a native exporter. New projects get `-o`/`--o` implemented in their own CLI when practical.
-
-## ☣️ GUEST HEXCODEX // CIPHERBOX
-
-**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
-
-### 📦 EASY FOUR (HQ shared-source equivalent)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs
-sh scripts/install-guest-local.sh cipherbox
-export PATH="$HOME/.local/bin:$PATH"; cipherbox --help
-```
-
-### 📋 One paste (fresh checkout)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh cipherbox) && export PATH="$HOME/.local/bin:$PATH"
-```
-
-Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
-
-### ⚡ START
-
-```bash
-cipherbox --help
-```
-
-### 🌱 Recipe 1
-
-```bash
-cipherbox --message 'Hello GlitchByte' --stages 2
-```
-
-### 🧬 Recipe 2
-
-```bash
-cipherbox --message 'The rose survived the static' --seed 404 --stages 3
-```
-
-### ⚡ Recipe 3
-
-```bash
-cipherbox --message 'Code and create' --seed 216 --stages 4
-```
-
-### ☣️ Recipe 4
-
-```bash
-cipherbox --message 'Purple signal' --seed 2026 --out "$HOME/CipherboxGuestReports"
-```
-
-### 💎 Recipe 5
-
-```bash
-cipherbox --message 'Hello 🌈' --stages 3 --out "$HOME/CipherboxGuestReports"
-```
-
-### 💾 Output and help
-
-Creates JSON, Markdown, HTML and an answer key. Reversible puzzles, not encryption. Never encode secrets. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
