@@ -30,3 +30,15 @@ The existing public source installer and one-word launcher are documented. Windo
 Each supported release requires its actual public repository URL, actual folder, real installer, one-word launcher, one-paste equivalent, five verified recipes, dependencies, save behavior, compatibility, version and checksum. Missing components are not download links. Existing versions and artwork remain protected.
 
 [Mandatory Build Charter](PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md) · [Publication Standard](BUILD_PUBLICATION_STANDARD.md) · [Tool Vault](TOOL_VAULT.md) · [Eternal Archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md)
+
+## 💎 Additional local guest utilities
+
+| Tool | Start command | Guest guide |
+| --- | --- | --- |
+| SCREAMFRAME | `screamframe` | [Install and five recipes](tool-showcases/SCREAMFRAME.md) |
+| GHOSTMARK | `ghostmark` | [Install and five recipes](tool-showcases/GHOSTMARK.md) |
+| HEXWAKE | `hexwake` | [Install and five recipes](tool-showcases/HEXWAKE.md) |
+| PHANTOM CIPHERBOX | `cipherbox` | [Install and five recipes](tool-showcases/PHANTOM_CIPHERBOX.md) |
+| ART VAULT | `artvault` | [Install and five recipes](tool-showcases/ART_VAULT_NEW_ONLY.md) |
+
+The five local utilities use the [shared guest launcher installer](../scripts/install-guest-local.sh). Documentation and installer source are committed; fresh Linux/WSL runtime tests and release ZIP verification are pending. Keep the source checkout in place. The historical ten-tool archive is unchanged.
