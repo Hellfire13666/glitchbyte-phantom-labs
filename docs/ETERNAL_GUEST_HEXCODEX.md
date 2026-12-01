@@ -14,8 +14,8 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | --- | ---: | --- |
 | [DEADBYTE](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE) | 20 | Original public installer; protected template |
 | [DORKREIGN](tool-showcases/DORKREIGN-GUEST.md) | 5 | Public installer pending |
-| [TOXICSTING](tool-showcases/TOXICSTING-GUEST.md) | 20 | Public installer pending |
-| [DEADWIRE](tool-showcases/DEADWIRE-GUEST.md) | 20 | Public installer pending |
+| [TOXICSTING](tool-showcases/TOXICSTING-GUEST.md) | 20 | Installer published; user verified EASY FOUR and one-word launch on Linux, 2026-12-01 |
+| [DEADWIRE](tool-showcases/DEADWIRE-GUEST.md) | 20 | [Guest installer published](../guest-install/deadwire/install.sh); runtime verification pending |
 | GHOSTSTORM | Pending | Private recovery material; not a guest release |
 | [RAINBOW](tool-showcases/RAINBOW-GUEST.md) | 20 | [Installer committed](../guest-install/rainbow/install.sh); preview and replay; separate live engine not included |
 | NEMESIS | Pending | Executable release unavailable in supplied recovery records |
@@ -33,7 +33,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 
 A committed installer is not equivalent to an independently verified clean-system installation. The new installer entry points require runtime tests. Windows guests use Ubuntu under WSL; native Windows support is not certified. Keep source checkouts when the installed launcher references them. Never overwrite an existing research vault or delete data to force installation.
 
-Use one existing HQ checkout for additional HQ utilities rather than duplicating the repository. A shallow clone may reduce storage use but still downloads tracked files. Pending guides are not ready-to-install releases.
+The nine HQ guest guides use dedicated, shallow main-branch checkouts to avoid interference with existing development branches. Keep each installed tool's checkout. TOXICSTING's installation and one-word launch were confirmed by the user on 2026-12-01; the other eight require runtime verification. Pending guides are not ready-to-install releases.
 
 ## Existing vaults and standards
 
