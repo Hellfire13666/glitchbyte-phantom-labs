@@ -28,7 +28,7 @@ def domain_prism(domain, html_file=None, report=None, module='02'):
     from html.parser import HTMLParser
     from html import escape
     heading('╔'+'═'*108+'╗')
-    heading('║'+('MOD 03 // VIOLET VIEWER' if module=='03' else 'MOD 02 // DOMAIN PRISM').center(108)+'║')
+    heading('║'+({'01':'MOD 01 // PRIVACY PRISM','02':'MOD 02 // DOMAIN PRISM','03':'MOD 03 // VIOLET VIEWER'}[module]).center(108)+'║')
     heading('╠'+'═'*108+'╣')
     print(tint('║'+ 'PUBLIC REGISTRATION  ◆  HTML VIEWER  ◆  VIOLET REPORTS'.center(108)+'║',(175,255,35)))
     heading('╚'+'═'*108+'╝')
@@ -46,6 +46,10 @@ def domain_prism(domain, html_file=None, report=None, module='02'):
         summary.append(('RDAP', 'Unavailable'))
     for key, value in summary:
         print('  '+clean(key)+': '+clean(value))
+    if module=='01':
+        heading('[PRIVACY EDUCATION]')
+        for message in ('Review your registrar account privacy settings and renewal dates.','Use multifactor authentication and keep recovery information current.','Review your own published privacy notice and consent preferences.','Registration status alone does not establish security or ownership identity.'):
+            note('INFO',message)
     source = ''
     if html_file:
         heading('[LOCAL HTML VIEWER]')
@@ -82,7 +86,12 @@ def domain_prism(domain, html_file=None, report=None, module='02'):
         note('INFO','Use --html-file to view a locally saved HTML page.')
     if report:
         rows=''.join('<dt>'+escape(clean(k))+'</dt><dd>'+escape(clean(v))+'</dd>' for k,v in summary)
-        document='<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'"><title>Domain Prism</title><style>body{background:#100b19;color:#a8ff65;font:16px monospace;padding:2rem}h1,h2,dt{color:#d29aff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1128;padding:1rem}dd{margin-bottom:1rem}</style><h1>DOMAININFO // MOD 02</h1><dl>'+rows+'</dl><h2>Local HTML source</h2><pre>'+escape(source)+'</pre></html>'
+        document='<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'"><title>Domain Prism</title><style>body{background:radial-gradient(ellipse at top,#39205d,#100b19 60%);color:#a8ff65;font:16px monospace;padding:2rem;max-width:1100px;margin:auto}img{width:100%;height:auto;border-radius:12px}dl{padding:24px;border:1px solid #a56bdf;background:#21132e;border-radius:12px}h1,h2,dt{color:#d29aff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1128;padding:1rem}dd{margin-bottom:1rem}</style><h1>DOMAININFO // VIOLET VIEWER</h1><dl>'+rows+'</dl><h2>Local HTML source</h2><pre>'+escape(source)+'</pre></html>'
+        art=Path(__file__).with_name('Neon Orchid Glitch Interface.png')
+        if art.is_file():
+            import base64
+            picture=base64.b64encode(art.read_bytes()).decode('ascii')
+            document=document.replace('<h1>','<img alt="Purple Venom glitter orchid" src="data:image/png;base64,'+picture+'"><h1>',1)
         try:
             with Path(report).open('x',encoding='utf-8') as f: f.write(document)
             note('OK','Report saved; open manually in your browser.')
@@ -94,7 +103,7 @@ def domain_prism(domain, html_file=None, report=None, module='02'):
 def main():
     from purple_venom_banner import render_banner
     p=argparse.ArgumentParser(description='Purple Venom guest: public registration and local HTML viewer')
-    p.add_argument('domain',nargs='?'); p.add_argument('--module',choices=['02','03'],default=None); p.add_argument('--html-file'); p.add_argument('--report'); p.add_argument('--banner',action='store_true')
+    p.add_argument('domain',nargs='?'); p.add_argument('--module',choices=['01','02','03'],default=None); p.add_argument('--html-file'); p.add_argument('--report'); p.add_argument('--banner',action='store_true')
     a=p.parse_args()
     if a.banner:
         render_banner()
@@ -105,12 +114,13 @@ def main():
         render_banner()
         if a.module is None:
             heading('◆ SELECT MODULE')
+            print('01 // PRIVACY PRISM')
             print('02 // DOMAIN PRISM')
             print('03 // VIOLET VIEWER')
             print('00 // EXIT')
             choice=input('SELECT ▸ ').strip()
             if choice in ('0','00'): return 0
-            if choice not in ('2','02','3','03'): p.error('Choose 02, 03 or 00')
+            if choice not in ('1','01','2','02','3','03'): p.error('Choose 01, 02, 03 or 00')
             a.module=choice.zfill(2)
         a.domain=input('DOMAIN ▸ ').strip()
         if a.domain=='00': return 0
