@@ -91,30 +91,138 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 [🧬 Guest HEXCODEX](docs/ETERNAL_GUEST_HEXCODEX.md) · [🕷️ Tool Vault](docs/TOOL_VAULT.md) · [🔐 Eternal Archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30)
 
-| # | Tool | Open page |
-| --- | --- | --- |
-| 01 | 💀 DEADBYTE // DIGITAL AFTERLIFE | [Guest guide](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE) |
-| 02 | 🌈 RAINBOW | [Guest guide](docs/tool-showcases/RAINBOW-GUEST.md) |
-| 03 | 🧊 BLACK ICE | [Guest guide](docs/tool-showcases/BLACK-ICE-GUEST.md) |
-| 04 | 📸 SCREAMFRAME | [Guest guide](docs/tool-showcases/SCREAMFRAME.md) |
-| 05 | 💎 GHOSTMARK | [Guest guide](docs/tool-showcases/GHOSTMARK.md) |
-| 06 | 🎨 HEXWAKE | [Guest guide](docs/tool-showcases/HEXWAKE.md) |
-| 07 | 🗝️ PHANTOM CIPHERBOX | [Guest guide](docs/tool-showcases/PHANTOM_CIPHERBOX.md) |
-| 08 | 🖼️ ART VAULT | [Guest guide](docs/tool-showcases/ART_VAULT_NEW_ONLY.md) |
-| 09 | 🦂 TOXICSTING | [Guest guide](docs/tool-showcases/TOXICSTING-GUEST.md) |
-| 10 | 🔴 DEADWIRE | [Guest guide](docs/tool-showcases/DEADWIRE-GUEST.md) |
-| 11 | ☣️ DORKREIGN | [Guest guide](docs/tool-showcases/DORKREIGN-GUEST.md) |
-| 12 | 📡 PHONETHORN | [Guest guide](https://github.com/Hellfire13666/phonethorn-ghost-signal) |
-| 13 | 👻 GHOSTSTORM | [Guest guide](docs/tool-showcases/GHOSTSTORM-GUEST.md) |
-| 14 | ⚡ VOIDSTING | [Guest guide](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) |
-| 15 | 🛡️ NEMESIS | [Guest guide](docs/tool-showcases/NEMESIS-GUEST.md) |
-| 16 | 🐝 BLACKSWARM | [Guest guide](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM) |
-| 17 | 🧊 BLACK ICE v6 | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) |
-| 18 | ⚡ VOIDSTING v1.5.0 | [Original reference](https://github.com/Hellfire13666/VOIDSTING) |
-| 19 | 🛡️ NEMESIS v1.0.4 | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) |
-| 20 | 🐝 BLACKSWARM 20-menu | [Original reference](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM/blob/main/docs/MANUAL.md) |
-| 21 | 🌈 RAINBOW Terminal | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) |
-| 22 | 🟣 DOMAININFO // PURPLE VENOM | [Guest guide](docs/tool-showcases/DOMAININFO-GUEST.md) |
+### 01 // Tool Spotlight: 💀 DEADBYTE // DIGITAL AFTERLIFE
+
+**Historical research · Research preservation**
+
+[📖 Guest setup & recipes](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE)
+
+### 02 // Tool Spotlight: 🌈 RAINBOW
+
+**Color-coded terminal reading · Guest preview**
+
+[📖 Guest setup & recipes](docs/tool-showcases/RAINBOW-GUEST.md)
+
+### 03 // Tool Spotlight: 🧊 BLACK ICE
+
+**Offline console · Terminal demonstrations**
+
+[📖 Guest setup & recipes](docs/tool-showcases/BLACK-ICE-GUEST.md)
+
+### 04 // Tool Spotlight: 📸 SCREAMFRAME
+
+**Local screenshot review · Image comparison**
+
+[📖 Guest setup & recipes](docs/tool-showcases/SCREAMFRAME.md)
+
+### 05 // Tool Spotlight: 💎 GHOSTMARK
+
+**Local file integrity · SHA-256**
+
+[📖 Guest setup & recipes](docs/tool-showcases/GHOSTMARK.md)
+
+### 06 // Tool Spotlight: 🎨 HEXWAKE
+
+**Creative color palettes · Glitch HEX**
+
+[📖 Guest setup & recipes](docs/tool-showcases/HEXWAKE.md)
+
+### 07 // Tool Spotlight: 🗝️ PHANTOM CIPHERBOX
+
+**Reversible puzzles · Creative encoding**
+
+[📖 Guest setup & recipes](docs/tool-showcases/PHANTOM_CIPHERBOX.md)
+
+### 08 // Tool Spotlight: 🖼️ ART VAULT
+
+**Local image conversion · WebP**
+
+[📖 Guest setup & recipes](docs/tool-showcases/ART_VAULT_NEW_ONLY.md)
+
+### 09 // Tool Spotlight: 🦂 TOXICSTING
+
+**Topic and word research · Keyword discovery**
+
+[📖 Guest setup & recipes](docs/tool-showcases/TOXICSTING-GUEST.md)
+
+### 10 // Tool Spotlight: 🔴 DEADWIRE
+
+**Crimson dashboard · Keyword research**
+
+[📖 Guest setup & recipes](docs/tool-showcases/DEADWIRE-GUEST.md)
+
+### 11 // Tool Spotlight: ☣️ DORKREIGN
+
+**Query organization · Educational guest edition**
+
+[📖 Guest setup & recipes](docs/tool-showcases/DORKREIGN-GUEST.md)
+
+### 12 // Tool Spotlight: 📡 PHONETHORN
+
+**Phone metadata education · Device recovery guidance**
+
+[📖 Guest setup & recipes](https://github.com/Hellfire13666/phonethorn-ghost-signal)
+
+### 13 // Tool Spotlight: 👻 GHOSTSTORM
+
+**Geographic and historical research · Educational companion**
+
+[📖 Guest setup & recipes](docs/tool-showcases/GHOSTSTORM-GUEST.md)
+
+### 14 // Tool Spotlight: ⚡ VOIDSTING
+
+**Offline research exercises · Terminal interface**
+
+[📖 Guest setup & recipes](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md)
+
+### 15 // Tool Spotlight: 🛡️ NEMESIS
+
+**Controlled security education · Offline lessons**
+
+[📖 Guest setup & recipes](docs/tool-showcases/NEMESIS-GUEST.md)
+
+### 16 // Tool Spotlight: 🐝 BLACKSWARM
+
+**Modular research console · Guest instructions**
+
+[📖 Guest setup & recipes](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM)
+
+### 17 // Tool Spotlight: 🧊 BLACK ICE v6
+
+**Original signature edition · Archive documentation**
+
+[📦 Original signature reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md)
+
+### 18 // Tool Spotlight: ⚡ VOIDSTING v1.5.0
+
+**Original standalone project · Source reference**
+
+[📦 Original signature reference](https://github.com/Hellfire13666/VOIDSTING)
+
+### 19 // Tool Spotlight: 🛡️ NEMESIS v1.0.4
+
+**Original security laboratory · Archive documentation**
+
+[📦 Original signature reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md)
+
+### 20 // Tool Spotlight: 🐝 BLACKSWARM 20-menu
+
+**Original menu edition · Manual**
+
+[📦 Original signature reference](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM/blob/main/docs/MANUAL.md)
+
+### 21 // Tool Spotlight: 🌈 RAINBOW Terminal
+
+**Original terminal add-on · Archive documentation**
+
+[📦 Original signature reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md)
+
+### 22 // Tool Spotlight: 🟣 DOMAININFO // PURPLE VENOM
+
+**Public registration · Local HTML source viewer · Violet reports**
+
+[📖 Guest setup & recipes](docs/tool-showcases/DOMAININFO-GUEST.md) · [Guest source](guest-install/domaininfo/) · [Preserved build](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
+
 
 Guest and original editions are listed separately. Original references are not additional independent tools or certified installers. See each guide for requirements, scope and verification status.
 
