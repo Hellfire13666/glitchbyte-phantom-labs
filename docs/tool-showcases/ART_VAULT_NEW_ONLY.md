@@ -31,6 +31,11 @@ Existing checkout? Run the installer from its root, without cloning again. Exist
 artvault --help
 ```
 
+### 🎮 HOW TO USE // First run
+
+Create the input and output folders named in the recipe, then put a copy of a picture in the input folder. Run the conversion recipe below. Open the output folder to find the WebP copy. The original remains unchanged. The history remembers handled pictures, so do not delete it just to repeat a conversion.
+
+
 ### 🌱 01 // Read conversion options
 
 Displays supported settings.
