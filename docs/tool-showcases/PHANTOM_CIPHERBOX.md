@@ -41,6 +41,11 @@ Existing checkout? Run the installer from its root, without cloning again. Exist
 cipherbox --help
 ```
 
+### 🎮 HOW TO USE // First run
+
+Start with `cipherbox --message 'Hello GlitchByte' --stages 2`. Open the generated HTML or Markdown puzzle. Follow the decoding clues in order to recover the message. Keep the separate answer file private. These puzzles are reversible encodings, not secure encryption.
+
+
 ### 🌱 01 // Two-stage beginner puzzle
 
 Creates a short two-stage puzzle.
