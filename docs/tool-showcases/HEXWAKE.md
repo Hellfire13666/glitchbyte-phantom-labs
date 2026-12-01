@@ -10,6 +10,95 @@
 
 <!-- GLITCHBYTE-ART-COVER:END -->
 
+## ☣️ INSTALL THE GLITCH HEX PALETTE FOUNDRY
+
+Create reproducible color palettes for your own artwork and software.
+
+> **GLITCHBYTE PHANTOM LABS // GUEST EDITION** · One-word launcher: `hexwake`
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh hexwake
+export PATH="$HOME/.local/bin:$PATH"; hexwake --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh hexwake) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START // One-word launcher and help
+
+```bash
+hexwake --help
+```
+
+### 🌱 01 // Create one palette
+
+Generates one palette using seed 404.
+
+```bash
+hexwake --seed 404 --count 1
+```
+
+### 🧬 02 // Generate four matching palettes
+
+Generates four palettes with the same reproducible seed.
+
+```bash
+hexwake --seed 404 --count 4
+```
+
+### ⚡ 03 // Create toxic lime palettes
+
+Uses a lime color anchor and produces six palettes.
+
+```bash
+hexwake --seed 7831 --count 6 --base '#B6FF00'
+```
+
+### ☣️ 04 // Create electric cyan palettes
+
+Uses a cyan color anchor and produces three palettes.
+
+```bash
+hexwake --seed 216 --count 3 --base '#00F5FF'
+```
+
+### 💎 05 // Export twelve palettes
+
+Writes twelve palettes to your selected folder.
+
+```bash
+hexwake --seed 2026 --count 12 --out "$HOME/HexwakeGuestReports"
+```
+
+### 💾 Output and help
+
+Creates local JSON, CSS and HTML palettes. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
+
+### 🛠 Troubleshooting
+
+- Missing command: run `export PATH="$HOME/.local/bin:$PATH"` and retry.
+- Existing launcher: keep it intact; the installer intentionally refuses replacement.
+- Missing input folder: choose an existing folder you own. For image examples, create the input and output folders before running.
+- Missing reports: check the printed output paths and your chosen output folder.
+- Press Ctrl+C to stop a running terminal task.
+
+[Tool Vault](../TOOL_VAULT.md) · [Guest directory](../ETERNAL_GUEST_HEXCODEX.md)
+
+---
+
+## 📚 Original technical reference
+
 **⚡ NO-DOWNLOAD-ATTACHMENT QUICK START:** [Copy one terminal command, generate HTML and open Firefox](../COPY_PASTE_OPEN.md). No Git pull, merge or rebase. The command is hosted in our GitHub lab and uses its own safe home folder.
 
 **⚡ HOW TO TRIGGER THIS TOOL:** Clicking GitHub's source link only displays code. To **run the program and open Firefox**, [open the one-paste launcher instructions](../COPY_PASTE_OPEN.md#-how-visitors-actually-trigger-a-tool), copy the complete Bash command for this tool, paste it into an **Linux Terminal**, and press **Enter**. Wait for the local `[REPORT]` HTML path. Firefox opens automatically if installed; otherwise open that saved HTML path manually. These are not one-click GitHub apps, and typing a tool name alone is not a shell command.
@@ -134,64 +223,3 @@ python3 "$SAVER" -o hexwake_help.txt -- python3 -u tools/hexwake_palette_foundry
 ```
 
 This example saves **help text**, not working results. For actual output, substitute this tool's real run command and tested arguments from the setup recipe above for everything after the separator, and choose a new `.txt` filename. The runner saves terminal text only, not its native HTML/JSON/CSV; this tool's pre-existing report/export behavior is unchanged, so it may still write its original files. Terminal-interactive or Firefox-only behavior may require a native exporter. New projects get `-o`/`--o` implemented in their own CLI when practical.
-
-## ☣️ GUEST HEXCODEX // HEXWAKE
-
-**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3`.
-
-### 📦 EASY FOUR (HQ shared-source equivalent)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs
-sh scripts/install-guest-local.sh hexwake
-export PATH="$HOME/.local/bin:$PATH"; hexwake --help
-```
-
-### 📋 One paste (fresh checkout)
-
-```bash
-git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh hexwake) && export PATH="$HOME/.local/bin:$PATH"
-```
-
-Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
-
-### ⚡ START
-
-```bash
-hexwake --help
-```
-
-### 🌱 Recipe 1
-
-```bash
-hexwake --seed 404 --count 1
-```
-
-### 🧬 Recipe 2
-
-```bash
-hexwake --seed 404 --count 4
-```
-
-### ⚡ Recipe 3
-
-```bash
-hexwake --seed 7831 --count 6 --base '#B6FF00'
-```
-
-### ☣️ Recipe 4
-
-```bash
-hexwake --seed 216 --count 3 --base '#00F5FF'
-```
-
-### 💎 Recipe 5
-
-```bash
-hexwake --seed 2026 --count 12 --out "$HOME/HexwakeGuestReports"
-```
-
-### 💾 Output and help
-
-Creates local JSON, CSS and HTML palettes. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
