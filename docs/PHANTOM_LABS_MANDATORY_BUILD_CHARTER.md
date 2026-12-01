@@ -100,3 +100,8 @@ Every compatible, independently published standalone tool must provide a tested 
 ## ☣️ DEADBYTE INSTALL PAGE // Mandatory documentation layout
 
 Every guest-ready tool must have an individual installation guide modeled on [DEADBYTE INSTALL.md](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE/blob/main/INSTALL.md). Preserve artwork and original technical documentation. Put the tool's purpose, repository link, Windows/WSL and Linux requirements, copyable one-paste install, separate start command, plain-language first-run walkthrough, five individually explained recipes, EASY FOUR, feature descriptions, output locations, privacy and troubleshooting in that guide. Include representative command input and output; label source-derived expectations separately from actual test transcripts. Do not advertise unavailable packages or untested compatibility. Prefer low-storage installation where supported. A directory or status table alone does not meet this requirement.
+
+
+## 🧬 Twenty-recipe guest standard
+
+The approved DEADBYTE-style individual guide now requires 20 separately copyable recipes: 10 beginner, 5 intermediate and 5 advanced educational practice examples, with a plain-language explanation of input and output. This supersedes the earlier five-recipe minimum. Use actual supported commands and distinguish example expectations from verified test output. GitHub-based EASY FOUR and one-paste source installation remain mandatory for supported public releases; do not substitute local ZIP instructions. Preserve all existing versions and artwork. Do not invent an installer or expose private recovery material to meet a quota.
