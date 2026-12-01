@@ -13,7 +13,7 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | Tool | Recipes documented | Installation status |
 | --- | ---: | --- |
 | [DEADBYTE](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE) | 20 | Original public installer; protected template |
-| [DORKREIGN](tool-showcases/DORKREIGN-GUEST.md) | 5 | Public installer pending |
+| [DORKREIGN](tool-showcases/DORKREIGN-GUEST.md) | 20 | Manual educational preview recipes published; public installer pending |
 | [TOXICSTING](tool-showcases/TOXICSTING-GUEST.md) | 20 | Installer published; user verified EASY FOUR and one-word launch on Linux, 2026-12-01 |
 | [DEADWIRE](tool-showcases/DEADWIRE-GUEST.md) | 20 | [Guest installer published](../guest-install/deadwire/install.sh); runtime verification pending |
 | GHOSTSTORM | Pending | Private recovery material; not a guest release |
