@@ -38,3 +38,64 @@ python3 "$SAVER" --o art_vault_new_only_syntax.txt -- python3 -B -m py_compile t
 ```
 
 Syntax checks normally print nothing on success. For a meaningful saved report, consult the original tool's supported usage and pass its actual command after `--`. The wrapper cannot create images or structured reports that the tool itself does not output.
+
+## ☣️ GUEST HEXCODEX // ARTVAULT
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3 python3-pil`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh artvault
+export PATH="$HOME/.local/bin:$PATH"; artvault --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh artvault) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START
+
+```bash
+artvault --help
+```
+
+### 🌱 Recipe 1
+
+```bash
+artvault --help
+```
+
+### 🧬 Recipe 2
+
+```bash
+artvault --source "$HOME/Desktop/GlitchByte-To-Upload" --dest "$HOME/Desktop/GlitchByte-Upload-Ready"
+```
+
+### ⚡ Recipe 3
+
+```bash
+artvault --source "$HOME/Pictures/GuestInput" --dest "$HOME/Pictures/GuestOutput" --history "$HOME/artvault-guest-history.json" --remember-existing
+```
+
+### ☣️ Recipe 4
+
+```bash
+artvault --source "$HOME/Pictures/GuestInput" --dest "$HOME/Pictures/GuestOutput" --history "$HOME/artvault-guest-history.json"
+```
+
+### 💎 Recipe 5
+
+```bash
+artvault --source "$HOME/Pictures/GuestInput" --dest "$HOME/Pictures/GuestOutput2" --history "$HOME/artvault-guest-history2.json"
+```
+
+### 💾 Output and help
+
+Creates WebP copies and remembers handled images. Create the selected input/output folders first and use copies. Recipe 3 records existing images without converting; add a new image before recipe 4. No uploads. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
