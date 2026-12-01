@@ -29,6 +29,8 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [CIPHERBOX](tool-showcases/PHANTOM_CIPHERBOX.md) | 20 | [Installer committed](../guest-install/cipherbox/install.sh) |
 | [ART VAULT](tool-showcases/ART_VAULT_NEW_ONLY.md) | 20 | [Installer committed](../guest-install/artvault/install.sh) |
 
+| [DOMAININFO // PURPLE VENOM](tool-showcases/DOMAININFO-GUEST.md) | 20 | Module 02 guest installer published; original module tested by owner; guest runtime pending |
+
 ## Installation verification
 
 A committed installer is not equivalent to an independently verified clean-system installation. The new installer entry points require runtime tests. Windows guests use Ubuntu under WSL; native Windows support is not certified. Keep source checkouts when the installed launcher references them. Never overwrite an existing research vault or delete data to force installation.
