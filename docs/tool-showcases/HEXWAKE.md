@@ -46,6 +46,8 @@ hexwake --help
 Start with `hexwake --seed 404 --count 4`. Open the generated HTML gallery using the path printed in your terminal. Choose a palette you like and copy its color values, or use the generated CSS in your own project. Change the seed or base color to create a different design.
 
 
+## 🌱 Beginner recipes
+
 ### 🌱 01 // Create one palette
 
 Generates one palette using seed 404.
@@ -84,6 +86,132 @@ Writes twelve palettes to your selected folder.
 
 ```bash
 hexwake --seed 2026 --count 12 --out "$HOME/HexwakeGuestReports"
+```
+
+## 🌱 More beginner recipes
+
+### 🌱 06 // Design palette #FF1493
+
+Create 1 palettes anchored by #FF1493 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 405 --count 1 --base '#FF1493' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🌱 07 // Design palette #8A2BE2
+
+Create 2 palettes anchored by #8A2BE2 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 406 --count 2 --base '#8A2BE2' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🌱 08 // Design palette #FF7A18
+
+Create 3 palettes anchored by #FF7A18 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 407 --count 3 --base '#FF7A18' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🌱 09 // Design palette #02B8A2
+
+Create 4 palettes anchored by #02B8A2 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 408 --count 4 --base '#02B8A2' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🌱 10 // Design palette #F43F5E
+
+Create 5 palettes anchored by #F43F5E in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 409 --count 5 --base '#F43F5E' --out "$HOME/HexwakeGuestReports"
+```
+
+## 🧬 Intermediate recipes
+
+### 🧬 11 // Design palette #FFD166
+
+Create 6 palettes anchored by #FFD166 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 410 --count 6 --base '#FFD166' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🧬 12 // Design palette #FFFFFF
+
+Create 7 palettes anchored by #FFFFFF in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 411 --count 7 --base '#FFFFFF' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🧬 13 // Design palette #080808
+
+Create 8 palettes anchored by #080808 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 412 --count 8 --base '#080808' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🧬 14 // Design palette #3366FF
+
+Create 9 palettes anchored by #3366FF in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 413 --count 9 --base '#3366FF' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🧬 15 // Design palette #00FF88
+
+Create 10 palettes anchored by #00FF88 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 414 --count 10 --base '#00FF88' --out "$HOME/HexwakeGuestReports"
+```
+
+## 🔥 Advanced practice recipes
+
+### 🔥 16 // Design palette #FF3300
+
+Create 11 palettes anchored by #FF3300 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 415 --count 11 --base '#FF3300' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🔥 17 // Design palette #9933FF
+
+Create 12 palettes anchored by #9933FF in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 416 --count 12 --base '#9933FF' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🔥 18 // Design palette #00CCFF
+
+Create 1 palettes anchored by #00CCFF in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 417 --count 1 --base '#00CCFF' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🔥 19 // Design palette #FFFF00
+
+Create 2 palettes anchored by #FFFF00 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 418 --count 2 --base '#FFFF00' --out "$HOME/HexwakeGuestReports"
+```
+
+### 🔥 20 // Design palette #C0C0C0
+
+Create 3 palettes anchored by #C0C0C0 in the first palette. Open the HTML and compare CSS variables.
+
+```bash
+hexwake --seed 419 --count 3 --base '#C0C0C0' --out "$HOME/HexwakeGuestReports"
 ```
 
 ### 💾 Output and help
