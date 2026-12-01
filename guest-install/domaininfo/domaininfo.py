@@ -27,7 +27,11 @@ def domain_prism(domain, html_file=None, report=None):
     from pathlib import Path
     from html.parser import HTMLParser
     from html import escape
-    heading('MOD 02 // DOMAIN PRISM')
+    heading('╔'+'═'*108+'╗')
+    heading('║'+'MOD 02 // DOMAIN PRISM'.center(108)+'║')
+    heading('╠'+'═'*108+'╣')
+    print(tint('║'+ 'PUBLIC REGISTRATION  ◆  HTML VIEWER  ◆  VIOLET REPORTS'.center(108)+'║',(175,255,35)))
+    heading('╚'+'═'*108+'╝')
     heading('[PUBLIC REGISTRATION]')
     def clean(value):
         return ''.join(c for c in str(value) if c.isprintable())
@@ -91,12 +95,16 @@ def main():
     from purple_venom_banner import render_banner
     p=argparse.ArgumentParser(description='Purple Venom guest: public registration and local HTML viewer')
     p.add_argument('domain',nargs='?'); p.add_argument('--module',choices=['02'],default='02'); p.add_argument('--html-file'); p.add_argument('--report'); p.add_argument('--banner',action='store_true')
-    a=p.parse_args(); render_banner()
-    if a.banner: return 0
+    a=p.parse_args()
+    if a.banner:
+        render_banner()
+        return 0
     if not a.domain:
         if not sys.stdin.isatty(): p.error('Enter a domain')
+        render_banner()
         a.domain=input('DOMAIN PRISM > ')
     domain=a.domain.lower().strip().rstrip('.')
     if not re.fullmatch(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}',domain): p.error('Enter a valid domain name')
     return domain_prism(domain,a.html_file,a.report)
 if __name__=='__main__': sys.exit(main())
+
