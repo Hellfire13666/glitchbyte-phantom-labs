@@ -16,6 +16,8 @@ Use Ubuntu in WSL on Windows. If needed, install it from administrator PowerShel
 sudo apt update && sudo apt install -y python3 bash unzip
 ```
 
+**Owner archive only; public GitHub installer not yet available.**
+
 **Package:** `DORKREIGN-TOXIC-INDEX-v0.6.zip`. This guide uses the original owner-supplied ZIP; no public package download URL is certified here. Keep the extracted folder in place.
 
 ### 📦 EASY FOUR // from your local ZIP
@@ -43,7 +45,7 @@ dorkreign astronomy --manual-only
 
 Read the displayed official search links. Open a link yourself if desired. These URLs are not fetched results. The manual preview does not create research exports.
 
-## Five beginner recipes
+## Twenty beginner recipes
 
 ### 01 // Astronomy
 
@@ -73,6 +75,126 @@ dorkreign botany --manual-only
 
 ```bash
 dorkreign 'Python dictionaries' --manual-only
+```
+
+### 06 // Solar system
+
+Preview educational search links about solar system.
+
+```bash
+dorkreign 'Solar system' --manual-only
+```
+
+### 07 // Ocean ecosystems
+
+Preview educational search links about ocean ecosystems.
+
+```bash
+dorkreign 'Ocean ecosystems' --manual-only
+```
+
+### 08 // Ancient pottery
+
+Preview educational search links about ancient pottery.
+
+```bash
+dorkreign 'Ancient pottery' --manual-only
+```
+
+### 09 // History of mathematics
+
+Preview educational search links about history of mathematics.
+
+```bash
+dorkreign 'History of mathematics' --manual-only
+```
+
+### 10 // Watercolor techniques
+
+Preview educational search links about watercolor techniques.
+
+```bash
+dorkreign 'Watercolor techniques' --manual-only
+```
+
+### 11 // Native wildflowers
+
+Preview educational search links about native wildflowers.
+
+```bash
+dorkreign 'Native wildflowers' --manual-only
+```
+
+### 12 // Classical architecture
+
+Preview educational search links about classical architecture.
+
+```bash
+dorkreign 'Classical architecture' --manual-only
+```
+
+### 13 // Public domain literature
+
+Preview educational search links about public domain literature.
+
+```bash
+dorkreign 'Public domain literature' --manual-only
+```
+
+### 14 // History of printing
+
+Preview educational search links about history of printing.
+
+```bash
+dorkreign 'History of printing' --manual-only
+```
+
+### 15 // Cloud formations
+
+Preview educational search links about cloud formations.
+
+```bash
+dorkreign 'Cloud formations' --manual-only
+```
+
+### 16 // Renewable energy
+
+Preview educational search links about renewable energy.
+
+```bash
+dorkreign 'Renewable energy' --manual-only
+```
+
+### 17 // Museum conservation
+
+Preview educational search links about museum conservation.
+
+```bash
+dorkreign 'Museum conservation' --manual-only
+```
+
+### 18 // Python lists
+
+Preview educational search links about python lists.
+
+```bash
+dorkreign 'Python lists' --manual-only
+```
+
+### 19 // Music theory
+
+Preview educational search links about music theory.
+
+```bash
+dorkreign 'Music theory' --manual-only
+```
+
+### 20 // Geology of volcanoes
+
+Preview educational search links about geology of volcanoes.
+
+```bash
+dorkreign 'Geology of volcanoes' --manual-only
 ```
 
 ## 🧪 Real first-run test
