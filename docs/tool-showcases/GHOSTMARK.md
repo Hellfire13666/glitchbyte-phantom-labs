@@ -46,6 +46,8 @@ ghostmark --help
 Start with `ghostmark --demo --no-browser`. Read the printed report path and open the HTML file manually. For your own files, use the Documents-folder recipe below. Matching SHA-256 hashes identify identical observed file content. Keep the report private; it contains file information.
 
 
+## 🌱 Beginner recipes
+
 ### 🌱 01 // Read command options
 
 Shows the supported options.
@@ -84,6 +86,132 @@ Skips files over ten MiB and limits the workload.
 
 ```bash
 ghostmark --folder "$HOME/Documents" --no-browser --max-files 50 --max-mb 10
+```
+
+## 🌱 More beginner recipes
+
+### 🌱 06 // Synthetic fingerprint exercise 1
+
+Hash up to 1 synthetic files with a 1 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 1 --max-mb 1 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🌱 07 // Synthetic fingerprint exercise 2
+
+Hash up to 2 synthetic files with a 1 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 2 --max-mb 1 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🌱 08 // Synthetic fingerprint exercise 3
+
+Hash up to 3 synthetic files with a 1 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 3 --max-mb 1 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🌱 09 // Synthetic fingerprint exercise 4
+
+Hash up to 5 synthetic files with a 1 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 5 --max-mb 1 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🌱 10 // Synthetic fingerprint exercise 5
+
+Hash up to 10 synthetic files with a 1 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 10 --max-mb 1 --out "$HOME/GhostmarkGuestReports"
+```
+
+## 🧬 Intermediate recipes
+
+### 🧬 11 // Synthetic fingerprint exercise 6
+
+Hash up to 1 synthetic files with a 2 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 1 --max-mb 2 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🧬 12 // Synthetic fingerprint exercise 7
+
+Hash up to 2 synthetic files with a 2 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 2 --max-mb 2 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🧬 13 // Synthetic fingerprint exercise 8
+
+Hash up to 3 synthetic files with a 2 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 3 --max-mb 2 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🧬 14 // Synthetic fingerprint exercise 9
+
+Hash up to 5 synthetic files with a 2 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 5 --max-mb 2 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🧬 15 // Synthetic fingerprint exercise 10
+
+Hash up to 10 synthetic files with a 2 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 10 --max-mb 2 --out "$HOME/GhostmarkGuestReports"
+```
+
+## 🔥 Advanced practice recipes
+
+### 🔥 16 // Synthetic fingerprint exercise 11
+
+Hash up to 1 synthetic files with a 5 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 1 --max-mb 5 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🔥 17 // Synthetic fingerprint exercise 12
+
+Hash up to 2 synthetic files with a 5 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 2 --max-mb 5 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🔥 18 // Synthetic fingerprint exercise 13
+
+Hash up to 3 synthetic files with a 5 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 3 --max-mb 5 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🔥 19 // Synthetic fingerprint exercise 14
+
+Hash up to 5 synthetic files with a 5 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 5 --max-mb 5 --out "$HOME/GhostmarkGuestReports"
+```
+
+### 🔥 20 // Synthetic fingerprint exercise 15
+
+Hash up to 10 synthetic files with a 5 MiB per-file limit. Inspect the count and duplicate groups; a partial scan can omit matches.
+
+```bash
+ghostmark --demo --no-browser --max-files 10 --max-mb 5 --out "$HOME/GhostmarkGuestReports"
 ```
 
 ### 💾 Output and help
