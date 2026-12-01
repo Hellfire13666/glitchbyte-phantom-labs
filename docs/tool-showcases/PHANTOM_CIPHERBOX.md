@@ -46,6 +46,8 @@ cipherbox --help
 Start with `cipherbox --message 'Hello GlitchByte' --stages 2`. Open the generated HTML or Markdown puzzle. Follow the decoding clues in order to recover the message. Keep the separate answer file private. These puzzles are reversible encodings, not secure encryption.
 
 
+## 🌱 Beginner recipes
+
 ### 🌱 01 // Two-stage beginner puzzle
 
 Creates a short two-stage puzzle.
@@ -84,6 +86,132 @@ Demonstrates UTF-8 and emoji handling.
 
 ```bash
 cipherbox --message 'Hello 🌈' --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+## 🌱 More beginner recipes
+
+### 🌱 06 // Puzzle 6: Hello world
+
+Generate a 2-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Hello world' --seed 410 --stages 2 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🌱 07 // Puzzle 7: Binary garden
+
+Generate a 3-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Binary garden' --seed 411 --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🌱 08 // Puzzle 8: Code is creative
+
+Generate a 4-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Code is creative' --seed 412 --stages 4 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🌱 09 // Puzzle 9: Moonlit archive
+
+Generate a 2-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Moonlit archive' --seed 413 --stages 2 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🌱 10 // Puzzle 10: Rainbow terminal
+
+Generate a 3-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Rainbow terminal' --seed 414 --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+## 🧬 Intermediate recipes
+
+### 🧬 11 // Puzzle 11: Rose signal
+
+Generate a 4-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Rose signal' --seed 415 --stages 4 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🧬 12 // Puzzle 12: Pixel studio
+
+Generate a 2-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Pixel studio' --seed 416 --stages 2 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🧬 13 // Puzzle 13: Learn Python
+
+Generate a 3-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Learn Python' --seed 417 --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🧬 14 // Puzzle 14: Hello café
+
+Generate a 4-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Hello café' --seed 418 --stages 4 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🧬 15 // Puzzle 15: 你好
+
+Generate a 2-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message '你好' --seed 419 --stages 2 --out "$HOME/CipherboxGuestReports"
+```
+
+## 🔥 Advanced practice recipes
+
+### 🔥 16 // Puzzle 16: Glitch 🌈
+
+Generate a 3-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Glitch 🌈' --seed 420 --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🔥 17 // Puzzle 17: Read the clues
+
+Generate a 4-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Read the clues' --seed 421 --stages 4 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🔥 18 // Puzzle 18: Open the notebook
+
+Generate a 2-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Open the notebook' --seed 422 --stages 2 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🔥 19 // Puzzle 19: Practice makes progress
+
+Generate a 3-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Practice makes progress' --seed 423 --stages 3 --out "$HOME/CipherboxGuestReports"
+```
+
+### 🔥 20 // Puzzle 20: Decode this message
+
+Generate a 4-stage educational puzzle. Follow its HTML clues and compare your answer to the private answer key.
+
+```bash
+cipherbox --message 'Decode this message' --seed 424 --stages 4 --out "$HOME/CipherboxGuestReports"
 ```
 
 ### 💾 Output and help
