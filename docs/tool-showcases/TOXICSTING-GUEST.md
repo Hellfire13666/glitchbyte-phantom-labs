@@ -43,7 +43,7 @@ toxicsting --help
 
 Enter a topic using a recipe. Read titles and links; verify the pages yourself. Enter advances, p returns to the previous page and q finishes. The recipes use --no-save; normal exports may write JSON and TXT under ~/.local/share/toxicsting/sessions/.
 
-## Five beginner recipes
+## Twenty easy recipes // Beginner practice
 
 ### 01 // Astronomy
 
@@ -73,6 +73,132 @@ toxicsting 'public domain books' --depth 1 --details --no-save
 
 ```bash
 toxicsting 'watercolor techniques' --depth 1 --page-size 10 --no-save
+```
+
+## 🌱 More beginner recipes
+
+### 06 // Solar system
+
+Search for educational reading about solar system. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+toxicsting 'Solar system' --depth 1 --no-save
+```
+
+### 07 // Ancient libraries
+
+Search for educational reading about ancient libraries. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+toxicsting 'Ancient libraries' --depth 1 --no-save
+```
+
+### 08 // Botanical illustration
+
+Search for educational reading about botanical illustration. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+toxicsting 'Botanical illustration' --depth 1 --no-save
+```
+
+### 09 // History of printing
+
+Search for educational reading about history of printing. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+toxicsting 'History of printing' --depth 1 --no-save
+```
+
+### 10 // Classical music
+
+Search for educational reading about classical music. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+toxicsting 'Classical music' --depth 1 --no-save
+```
+
+## 🧬 Intermediate reading practice
+
+### 11 // Ocean currents
+
+Search for educational reading about ocean currents. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+toxicsting 'Ocean currents' --depth 1 --no-save --details
+```
+
+### 12 // Public domain poetry
+
+Search for educational reading about public domain poetry. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+toxicsting 'Public domain poetry' --depth 1 --no-save --details
+```
+
+### 13 // Watercolor painting
+
+Search for educational reading about watercolor painting. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+toxicsting 'Watercolor painting' --depth 1 --no-save --details
+```
+
+### 14 // History of photography
+
+Search for educational reading about history of photography. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+toxicsting 'History of photography' --depth 1 --no-save --details
+```
+
+### 15 // Geology basics
+
+Search for educational reading about geology basics. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+toxicsting 'Geology basics' --depth 1 --no-save --details
+```
+
+## 🔥 Independent research practice
+
+### 16 // Traditional weaving
+
+Search for educational reading about traditional weaving. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+toxicsting 'Traditional weaving' --depth 1 --no-save --page-size 10
+```
+
+### 17 // History of mathematics
+
+Search for educational reading about history of mathematics. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+toxicsting 'History of mathematics' --depth 1 --no-save --page-size 10
+```
+
+### 18 // Bird migration
+
+Search for educational reading about bird migration. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+toxicsting 'Bird migration' --depth 1 --no-save --page-size 10
+```
+
+### 19 // Museum collections
+
+Search for educational reading about museum collections. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+toxicsting 'Museum collections' --depth 1 --no-save --page-size 10
+```
+
+### 20 // Renewable energy
+
+Search for educational reading about renewable energy. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+toxicsting 'Renewable energy' --depth 1 --no-save --page-size 10
 ```
 
 ## 🧪 Real first-run test
