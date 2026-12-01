@@ -43,7 +43,7 @@ deadwire --help
 
 Enter a topic using a recipe. Read titles and links; independently check source pages. Enter advances, p returns and q finishes. Normal sessions are stored under ~/.local/share/deadwire/sessions/; --no-save skips those files.
 
-## Five beginner recipes
+## Twenty easy recipes // Beginner practice
 
 ### 01 // Astronomy
 
@@ -73,6 +73,132 @@ deadwire 'botanical gardens' --page-size 10 --no-save
 
 ```bash
 deadwire 'watercolor techniques' --no-color --no-save
+```
+
+## 🌱 More beginner recipes
+
+### 06 // Solar system
+
+Search for educational reading about solar system. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+deadwire 'Solar system' --no-save
+```
+
+### 07 // Ancient libraries
+
+Search for educational reading about ancient libraries. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+deadwire 'Ancient libraries' --no-save
+```
+
+### 08 // Botanical illustration
+
+Search for educational reading about botanical illustration. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+deadwire 'Botanical illustration' --no-save
+```
+
+### 09 // History of printing
+
+Search for educational reading about history of printing. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+deadwire 'History of printing' --no-save
+```
+
+### 10 // Classical music
+
+Search for educational reading about classical music. Read the titles and choose a relevant source. No session export is requested.
+
+```bash
+deadwire 'Classical music' --no-save
+```
+
+## 🧬 Intermediate reading practice
+
+### 11 // Ocean currents
+
+Search for educational reading about ocean currents. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+deadwire 'Ocean currents' --no-save --details
+```
+
+### 12 // Public domain poetry
+
+Search for educational reading about public domain poetry. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+deadwire 'Public domain poetry' --no-save --details
+```
+
+### 13 // Watercolor painting
+
+Search for educational reading about watercolor painting. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+deadwire 'Watercolor painting' --no-save --details
+```
+
+### 14 // History of photography
+
+Search for educational reading about history of photography. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+deadwire 'History of photography' --no-save --details
+```
+
+### 15 // Geology basics
+
+Search for educational reading about geology basics. Compare the descriptions and check the original publisher. No session export is requested.
+
+```bash
+deadwire 'Geology basics' --no-save --details
+```
+
+## 🔥 Independent research practice
+
+### 16 // Traditional weaving
+
+Search for educational reading about traditional weaving. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+deadwire 'Traditional weaving' --no-save --page-size 10
+```
+
+### 17 // History of mathematics
+
+Search for educational reading about history of mathematics. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+deadwire 'History of mathematics' --no-save --page-size 10
+```
+
+### 18 // Bird migration
+
+Search for educational reading about bird migration. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+deadwire 'Bird migration' --no-save --page-size 10
+```
+
+### 19 // Museum collections
+
+Search for educational reading about museum collections. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+deadwire 'Museum collections' --no-save --page-size 10
+```
+
+### 20 // Renewable energy
+
+Search for educational reading about renewable energy. Compare two relevant sources and note any differences in coverage. No session export is requested.
+
+```bash
+deadwire 'Renewable energy' --no-save --page-size 10
 ```
 
 ## 🧪 Real first-run test
