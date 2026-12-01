@@ -41,6 +41,11 @@ Existing checkout? Run the installer from its root, without cloning again. Exist
 hexwake --help
 ```
 
+### 🎮 HOW TO USE // First run
+
+Start with `hexwake --seed 404 --count 4`. Open the generated HTML gallery using the path printed in your terminal. Choose a palette you like and copy its color values, or use the generated CSS in your own project. Change the seed or base color to create a different design.
+
+
 ### 🌱 01 // Create one palette
 
 Generates one palette using seed 404.
