@@ -1,0 +1,3 @@
+0001 [Example] Astronomy exhibit
+  DETAILS: Synthetic sample for practicing terminal colors, not a real search result.
+[TOTAL] 1 illustrative record
