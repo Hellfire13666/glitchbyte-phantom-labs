@@ -18,28 +18,30 @@ Inspect local screenshots, find duplicates and generate a visual report.
 
 **Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3 python3-pil`.
 
-### 📦 EASY FOUR (HQ shared-source equivalent)
+### 📦 EASY FOUR
+
+Before launching, ensure `$HOME/.local/bin` is on your PATH. The installer is in this tool's dedicated folder within the existing HQ repository.
 
 ```bash
 git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
-cd glitchbyte-phantom-labs
-sh scripts/install-guest-local.sh screamframe
-export PATH="$HOME/.local/bin:$PATH"; screamframe --help
+cd glitchbyte-phantom-labs/guest-install/screamframe
+sh install.sh
+screamframe --help
 ```
 
-### 📋 One paste (fresh checkout)
+### 📋 ONE PASTE INSTALL
 
 ```bash
-git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh screamframe) && export PATH="$HOME/.local/bin:$PATH"
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/screamframe && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
 ```
 
-Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
-
-### ⚡ START // One-word launcher and help
+### ⚡ START
 
 ```bash
 screamframe --help
 ```
+
+If the checkout already exists, use it instead of cloning again. Existing launchers are preserved. Keep the checkout in place. If the command is not found, run `export PATH="$HOME/.local/bin:$PATH"` and retry. New installer entry point is committed; runtime testing is pending.
 
 ### 🎮 HOW TO USE // First run
 
