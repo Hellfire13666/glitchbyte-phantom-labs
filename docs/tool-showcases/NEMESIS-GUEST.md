@@ -20,27 +20,49 @@ Activate your existing original NEMESIS environment before running the following
 Nemesis --help
 ```
 
+Displays the original help menu.
+
 ### 02 // ORIGINAL BANNER
 
 ```bash
 Nemesis --banner
 ```
 
-### 03 // TERMINAL RECEIPT
+Displays the original banner.
+
+### 03 // SHORT BANNER COMMAND
 
 ```bash
-Nemesis --help | tee nemesis-reference.txt
+Nemesis -b
 ```
 
-Saves the original command menu to a local text file. An existing file with that name will be replaced.
+Uses the short banner option.
 
-### 04 // VERSION CHECK
+### 04 // SAVE COMMAND CODEX
 
 ```bash
-python -m pip show nemesis-scan
+Nemesis --help | tee NEMESIS-CODEX.txt
 ```
 
-Displays installed package metadata, including its version.
+Saves the help menu locally.
+
+### 05 // SAVE BANNER
+
+```bash
+Nemesis --banner | tee NEMESIS-BANNER.txt
+```
+
+Saves the banner output locally.
+
+### 06 // COMBINED DISPLAY
+
+```bash
+Nemesis -b && Nemesis -h
+```
+
+Displays the banner followed by the help menu.
+
+The two save recipes replace existing files with the same names.
 
 The banner option is documented in the original help. These recipes do not initiate a scan. This page does not install or redistribute the original engine.
 
