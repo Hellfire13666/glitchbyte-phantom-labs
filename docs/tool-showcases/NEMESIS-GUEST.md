@@ -280,6 +280,28 @@ nemesis --no-color --lesson 1
 nemesis --help
 ```
 
+## 🌐 Bonus // Website response checks
+
+These are ordinary HTTP checks using curl and the reserved documentation domain example.com, not NEMESIS scans. Requires curl.
+
+### 01 // RESPONSE HEADERS
+
+```bash
+curl -I https://example.com
+```
+
+### 02 // HTTP STATUS
+
+```bash
+curl -s -o /dev/null -w 'HTTP: %{http_code}\n' https://example.com
+```
+
+### 03 // RESPONSE TIME
+
+```bash
+curl -s -o /dev/null -w 'Time: %{time_total}s\n' https://example.com
+```
+
 ## 🧰 Troubleshooting and privacy
 
 Keep the guest checkout. Existing launchers are not overwritten. If installation reports an existing launcher, run `python3 nemesis.py` from the guest application directory to preview this edition. If PATH is missing, run `export PATH="$HOME/.local/bin:$PATH"`. Guest installation runtime verification remains pending.
