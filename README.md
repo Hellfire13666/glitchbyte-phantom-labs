@@ -221,7 +221,7 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 **Public registration · Local HTML source viewer · Violet reports**
 
-[📖 Guest setup & recipes](docs/tool-showcases/DOMAININFO-GUEST.md) · [Guest source](guest-install/domaininfo/) · [Preserved build](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
+[📖 Guest setup & recipes](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM) · [Guest source](guest-install/domaininfo/) · [Preserved build](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
 
 
 Guest and original editions are listed separately. Original references are not additional independent tools or certified installers. See each guide for requirements, scope and verification status.
