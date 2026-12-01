@@ -85,3 +85,63 @@ python3 "$SAVER" --o screamframe_help.txt -- python3 -u tools/screamframe-pixel-
 
 This non-network first test saves **help text**, not research results. Replace the `--help` after the separator with the real run arguments documented elsewhere on this page to save actual printed outcomes. Choose a new output filename each time, because it won't overwrite an existing file. **Legacy exports are unchanged**: the wrapper doesn't disable this tool's own HTML/JSON/CSV/report saving, supply browser interfaces, or produce a clean structured export. For interactive tools or graphics prefer their native options. Future builds implement native `-o` / `--o` when appropriate.
 
+## ☣️ GUEST HEXCODEX // SCREAMFRAME
+
+**Windows:** use Ubuntu WSL (native Windows untested). In administrator PowerShell, if needed, run `wsl --install -d Ubuntu`, complete setup, then open Ubuntu. Linux prerequisites: `sudo apt install git python3 python3-pil`.
+
+### 📦 EASY FOUR (HQ shared-source equivalent)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs
+sh scripts/install-guest-local.sh screamframe
+export PATH="$HOME/.local/bin:$PATH"; screamframe --help
+```
+
+### 📋 One paste (fresh checkout)
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs && sh scripts/install-guest-local.sh screamframe) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+Existing checkout? Run the installer from its root, without cloning again. Existing launchers are never overwritten. Keep the checkout in place. If the command is not found in a new terminal, run `export PATH="$HOME/.local/bin:$PATH"`.
+
+### ⚡ START
+
+```bash
+screamframe --help
+```
+
+### 🌱 Recipe 1
+
+```bash
+screamframe --help
+```
+
+### 🧬 Recipe 2
+
+```bash
+screamframe --demo
+```
+
+### ⚡ Recipe 3
+
+```bash
+screamframe --demo --out "$HOME/ScreamframeGuestReports"
+```
+
+### ☣️ Recipe 4
+
+```bash
+screamframe --folder "$HOME/Pictures" --out "$HOME/ScreamframeGuestReports"
+```
+
+### 💎 Recipe 5
+
+```bash
+screamframe --folder "$HOME/Pictures" --previews --out "$HOME/ScreamframeGuestReports"
+```
+
+### 💾 Output and help
+
+Creates HTML and JSON reports; demo makes synthetic images. Use a folder you own; previews embed image pixels. Pillow is required. These examples are derived from the documented CLI. The new launcher and WSL execution have not been independently runtime-tested. Existing engine and artwork are unchanged. No new versioned ZIP is certified.
