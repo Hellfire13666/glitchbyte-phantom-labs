@@ -41,6 +41,11 @@ Existing checkout? Run the installer from its root, without cloning again. Exist
 ghostmark --help
 ```
 
+### 🎮 HOW TO USE // First run
+
+Start with `ghostmark --demo --no-browser`. Read the printed report path and open the HTML file manually. For your own files, use the Documents-folder recipe below. Matching SHA-256 hashes identify identical observed file content. Keep the report private; it contains file information.
+
+
 ### 🌱 01 // Read command options
 
 Shows the supported options.
