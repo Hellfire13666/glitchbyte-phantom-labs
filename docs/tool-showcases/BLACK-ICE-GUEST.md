@@ -4,19 +4,44 @@
 
 Nine read-only modules for exploring the bundled synthetic SQLite demonstration. No network, browser launch or database writes.
 
-**Original package:** BLACKICE-TOXIC-MATRIX-CONSOLE-v6.zip. The owner supplied three identical copies; a public source installer has not been established. This guide documents the existing console, not a new public GitHub installation.
+**GitHub:** https://github.com/Hellfire13666/glitchbyte-phantom-labs
 
-## Requirements
+> One-word launch: `blackice`. Offline demonstration; no network requests.
 
-Python 3 standard library and a Linux terminal. Windows guests can use Ubuntu in WSL; WSL execution has not been verified.
+## Guest quick start | Windows (WSL) and Ubuntu Linux
 
-## Start the existing console
+Windows guests use Ubuntu in WSL. In administrator PowerShell, run `wsl --install -d Ubuntu` if needed. Complete Ubuntu setup. Native Windows and WSL execution have not been verified.
 
-From the extracted original package directory:
+Install Git and Python 3 if missing:
 
 ```bash
-sh START-DEMO.sh
+sudo apt update && sudo apt install -y git python3
 ```
+
+### 📦 EASY FOUR
+
+Ensure `$HOME/.local/bin` is on your PATH before launching.
+
+```bash
+git clone https://github.com/Hellfire13666/glitchbyte-phantom-labs.git
+cd glitchbyte-phantom-labs/guest-install/blackice
+sh install.sh
+blackice
+```
+
+### 📋 ONE PASTE INSTALL
+
+```bash
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git && (cd glitchbyte-phantom-labs/guest-install/blackice && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+### ⚡ START
+
+```bash
+blackice
+```
+
+The installer contains the checksum-verified original synthetic demo package. No separate ZIP download is required. Existing application files and launchers are protected. The original console and database are unmodified. The new installer is committed; its runtime verification is pending. If the command is not found, run `export PATH="$HOME/.local/bin:$PATH"` and retry. If the repository is already cloned, use the existing checkout rather than cloning again.
 
 ## 🎮 HOW TO USE
 
@@ -28,7 +53,7 @@ Type a menu number, press Enter, answer any additional prompt, then press Enter 
 
 Review the synthetic saved session.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 01
@@ -40,7 +65,7 @@ Press Enter again to return to the menu.
 
 Find URLs already stored in the demonstration database.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 02
@@ -53,7 +78,7 @@ Press Enter again to return to the menu.
 
 Read the two saved source records.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 03
@@ -65,7 +90,7 @@ Press Enter again to return to the menu.
 
 Review the local record totals.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 04
@@ -77,7 +102,7 @@ Press Enter again to return to the menu.
 
 Check SQLite integrity.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 05
@@ -89,7 +114,7 @@ Press Enter again to return to the menu.
 
 Read session 1 and its source records.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 06
@@ -102,7 +127,7 @@ Press Enter again to return to the menu.
 
 Filter saved titles by text.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 07
@@ -115,7 +140,7 @@ Press Enter again to return to the menu.
 
 Review stored provenance.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 08
@@ -128,7 +153,7 @@ Press Enter again to return to the menu.
 
 Read shared and single-snapshot classifications.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 09
@@ -140,7 +165,7 @@ Press Enter again to return to the menu.
 
 Read the available controls.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 h
@@ -152,7 +177,7 @@ Press Enter again to return to the menu.
 
 Change the console layout.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 v
@@ -164,7 +189,7 @@ Press Enter again to return to the menu.
 
 Change the panel contrast.
 
-Start with `sh START-DEMO.sh`, then enter:
+Start with `blackice`, then enter:
 
 ```text
 c
@@ -177,7 +202,7 @@ Press Enter again to return to the menu.
 Start in compact layout.
 
 ```bash
-sh START-DEMO.sh --layout compact
+blackice --layout compact
 ```
 
 ### 14 // Standard screen
@@ -185,7 +210,7 @@ sh START-DEMO.sh --layout compact
 Start in standard layout.
 
 ```bash
-sh START-DEMO.sh --layout standard
+blackice --layout standard
 ```
 
 ### 15 // Wide screen
@@ -193,7 +218,7 @@ sh START-DEMO.sh --layout standard
 Request wide layout.
 
 ```bash
-sh START-DEMO.sh --layout wide
+blackice --layout wide
 ```
 
 ### 16 // Ultrawide screen
@@ -201,7 +226,7 @@ sh START-DEMO.sh --layout wide
 Request ultrawide layout; narrow terminals fall back.
 
 ```bash
-sh START-DEMO.sh --layout ultrawide
+blackice --layout ultrawide
 ```
 
 ### 17 // Normal contrast
@@ -209,7 +234,7 @@ sh START-DEMO.sh --layout ultrawide
 Use the normal contrast setting.
 
 ```bash
-sh START-DEMO.sh --contrast normal
+blackice --contrast normal
 ```
 
 ### 18 // High contrast
@@ -217,7 +242,7 @@ sh START-DEMO.sh --contrast normal
 Use high contrast.
 
 ```bash
-sh START-DEMO.sh --contrast high
+blackice --contrast high
 ```
 
 ### 19 // Plain output
@@ -225,7 +250,7 @@ sh START-DEMO.sh --contrast high
 Disable ANSI colors.
 
 ```bash
-sh START-DEMO.sh --no-color
+blackice --no-color
 ```
 
 ### 20 // Compact plain output
@@ -233,7 +258,7 @@ sh START-DEMO.sh --no-color
 Combine compact layout and plain output.
 
 ```bash
-sh START-DEMO.sh --layout compact --no-color
+blackice --layout compact --no-color
 ```
 
 ## 🧪 Actual isolated Linux test
