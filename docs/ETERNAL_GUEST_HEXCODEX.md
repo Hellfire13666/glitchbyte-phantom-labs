@@ -1,0 +1,32 @@
+# ☣️ GLITCHBYTE // GUEST HEXCODEX
+
+**EASY FOUR · ONE PASTE · FIVE RECIPES · ONE-WORD START**
+
+Windows guests: Linux shell commands belong in Ubuntu/WSL, not PowerShell. Install Ubuntu through WSL if necessary; native Windows compatibility is not implied. Browser-only projects use their own documented browser workflow.
+
+## 💀 DEADBYTE // Digital Afterlife
+
+[Guest installation and recipes](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE/blob/main/INSTALL.md) · [20 original recipes](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE)
+
+The existing public source installer and one-word launcher are documented. Windows/WSL execution and the historical v3.18 release ZIP remain unverified.
+
+## 🧬 Ten-tool release desk
+
+| Tool | Edition reference | Guest setup status |
+| --- | --- | --- |
+| ☣️ DORKREIGN | 0.6 | Original package recovery pending |
+| 🦂 TOXICSTING | 1.0 | Original word-search package recovery pending |
+| 🔴 DEADWIRE | 1.2 | Original package recovery pending |
+| 💀 DEADBYTE | 3.18 | Public source guide available; exact edition ZIP pending |
+| 👻 GHOSTSTORM | 2.1 | Original package recovery pending |
+| 🌈 RAINBOW | 0.3 | Original package recovery pending |
+| 🛡️ NEMESIS | 1.0.4 | Original package recovery pending |
+| 🧊 BLACK-ICE | 6 | Original offline console package recovery pending |
+| ⚡ VOIDSTING | 1.5.0 | [Existing source guide](https://github.com/Hellfire13666/VOIDSTING); edition and compatibility checks pending |
+| 🐝 BLACKSWARM | 0.7.9 | [Existing source guide](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM); README documents v0.6.5, not the historical v0.7.9 |
+
+## 📦 Publication gate
+
+Each supported release requires its actual public repository URL, actual folder, real installer, one-word launcher, one-paste equivalent, five verified recipes, dependencies, save behavior, compatibility, version and checksum. Missing components are not download links. Existing versions and artwork remain protected.
+
+[Mandatory Build Charter](PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md) · [Publication Standard](BUILD_PUBLICATION_STANDARD.md) · [Tool Vault](TOOL_VAULT.md) · [Eternal Archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/README.md)
