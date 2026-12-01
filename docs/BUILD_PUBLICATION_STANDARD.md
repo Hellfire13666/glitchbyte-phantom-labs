@@ -108,3 +108,7 @@ A new build or release is only *documented as distributed* after its pages and l
 - [ ] The original project and historic backup snapshots remain unchanged.
 
 This policy guides **future work as each tool is built or revisited**. It does *not* silently retrofit all historical programs or automatically republish/rearchive new changes.
+
+## ☣️ EASY FOUR // Mandatory guest installation format
+
+Every compatible, independently published standalone tool must provide a tested four-step guest installation block on its own README and setup guide: clone the actual public repository, enter its actual directory, run its provided `sh install.sh`, and start with its one-word launcher. Provide a separate one-paste equivalent and at least five beginner-friendly, individually copyable usage recipes with verified commands, expected behavior and saving instructions. Document prerequisites and whether Windows requires WSL, native PowerShell or a browser. For browser-only or incompatible tools, provide the simplest real equivalent rather than inventing an installer. Never advertise missing packages, untested compatibility or private repositories as guest-accessible. Preserve existing artwork, source and versioned archives.
