@@ -83,6 +83,43 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 **🌹 [RIFTSEAL v1.0.0](docs/tool-showcases/RIFTSEAL.md):** two finished offline SHA-256 utilities, custom artwork and documented SIMPLE/MEDIUM/EXTRA Ubuntu commands. Release ZIP integrity and **16/16** offline tests verified; **dedicated GitHub source repo is still pending**. The downloadable source-only ZIP and checksum were delivered to the owner in ChatGPT. Next Cultivation Room goal after the break: RootSignal Cultivator.
 
+
+<!-- GUEST-COLLECTION-22:START -->
+## ☣️ GLITCHBYTE PHANTOM LABS // MASTER 22 COLLECTION
+
+**17 guest tool pages · 5 original signature references · EASY FOUR · ONE PASTE · 20 recipes where documented**
+
+[🧬 Guest HEXCODEX](docs/ETERNAL_GUEST_HEXCODEX.md) · [🕷️ Tool Vault](docs/TOOL_VAULT.md) · [🔐 Eternal Archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30)
+
+| # | Tool | Open page |
+| --- | --- | --- |
+| 01 | 💀 DEADBYTE // DIGITAL AFTERLIFE | [Guest guide](https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE) |
+| 02 | 🌈 RAINBOW | [Guest guide](docs/tool-showcases/RAINBOW-GUEST.md) |
+| 03 | 🧊 BLACK ICE | [Guest guide](docs/tool-showcases/BLACK-ICE-GUEST.md) |
+| 04 | 📸 SCREAMFRAME | [Guest guide](docs/tool-showcases/SCREAMFRAME.md) |
+| 05 | 💎 GHOSTMARK | [Guest guide](docs/tool-showcases/GHOSTMARK.md) |
+| 06 | 🎨 HEXWAKE | [Guest guide](docs/tool-showcases/HEXWAKE.md) |
+| 07 | 🗝️ PHANTOM CIPHERBOX | [Guest guide](docs/tool-showcases/PHANTOM_CIPHERBOX.md) |
+| 08 | 🖼️ ART VAULT | [Guest guide](docs/tool-showcases/ART_VAULT_NEW_ONLY.md) |
+| 09 | 🦂 TOXICSTING | [Guest guide](docs/tool-showcases/TOXICSTING-GUEST.md) |
+| 10 | 🔴 DEADWIRE | [Guest guide](docs/tool-showcases/DEADWIRE-GUEST.md) |
+| 11 | ☣️ DORKREIGN | [Guest guide](docs/tool-showcases/DORKREIGN-GUEST.md) |
+| 12 | 📡 PHONETHORN | [Guest guide](https://github.com/Hellfire13666/phonethorn-ghost-signal) |
+| 13 | 👻 GHOSTSTORM | [Guest guide](docs/tool-showcases/GHOSTSTORM-GUEST.md) |
+| 14 | ⚡ VOIDSTING | [Guest guide](https://github.com/Hellfire13666/VOIDSTING/blob/main/GUEST-EDUCATION.md) |
+| 15 | 🛡️ NEMESIS | [Guest guide](docs/tool-showcases/NEMESIS-GUEST.md) |
+| 16 | 🐝 BLACKSWARM | [Guest guide](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM) |
+| 17 | 🧊 BLACK ICE v6 | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) |
+| 18 | ⚡ VOIDSTING v1.5.0 | [Original reference](https://github.com/Hellfire13666/VOIDSTING) |
+| 19 | 🛡️ NEMESIS v1.0.4 | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) |
+| 20 | 🐝 BLACKSWARM 20-menu | [Original reference](https://github.com/Hellfire13666/BLACKSWARM-SKULL-SWARM/blob/main/docs/MANUAL.md) |
+| 21 | 🌈 RAINBOW Terminal | [Original reference](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) |
+| 22 | 🟣 DOMAININFO // PURPLE VENOM | [Guest guide](docs/tool-showcases/DOMAININFO-GUEST.md) |
+
+Guest and original editions are listed separately. Original references are not additional independent tools or certified installers. See each guide for requirements, scope and verification status.
+
+<!-- GUEST-COLLECTION-22:END -->
+
 <!-- ETERNAL-ARCHIVE:START -->
 ## ⚡ PHANTOM LABS // ETERNAL ARCHIVE
 
@@ -506,8 +543,8 @@ An independent offline screenshot intelligence workstation. Find exact copies (S
 
 ## ☣️ GLITCHBYTE // GUEST HEXCODEX
 
-**EASY FOUR · ONE PASTE · ONE-WORD START · FIVE RECIPES**
+**EASY FOUR · ONE PASTE · ONE-WORD START · 20 RECIPES**
 
 [🧬 Guest installation and recipe directory](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [📜 Mandatory Build Charter](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md)
 
-Every independently published tool must have a real guest-accessible installation guide, a simple launcher, five verified usage recipes, and clear Linux/Windows/WSL or browser compatibility. The Easy Four format is clone, enter folder, run the actual `install.sh`, then start with the tool's one-word command, where supported. Existing tools without a verified package or launcher remain pending; this navigation notice does not certify them as installed or released. Preserve prior releases and artwork.
+Every independently published tool must have a real guest-accessible installation guide, a simple launcher, 20 documented usage recipes with verification status, and clear Linux/Windows/WSL or browser compatibility. The Easy Four format is clone, enter folder, run the actual `install.sh`, then start with the tool's one-word command, where supported. Existing tools without a verified package or launcher remain pending; this navigation notice does not certify them as installed or released. Preserve prior releases and artwork.
