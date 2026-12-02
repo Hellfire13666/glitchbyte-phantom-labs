@@ -30,6 +30,22 @@ The approved DEADBYTE page remains unchanged. Public installation must not depen
 | [ART VAULT](tool-showcases/ART_VAULT_NEW_ONLY.md) | 20 | [Installer committed](../guest-install/artvault/install.sh) |
 | [DOMAININFO // PURPLE VENOM](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM) | 20 | Module 02 guest installer published; original module tested by owner; guest runtime pending |
 
+| [VOIDVENOM](https://hellfire13666.github.io/VOIDVENOM/) | 20 | Public guest homepage approved; fresh-install verification pending |
+
+
+<!-- VOIDVENOM:START -->
+## 🌈 VOIDVENOM // CHROMATIC PRISM
+
+**SWEET SPOT 08 · DEEP SPECTRUM · December 1, 2026**
+
+[![Approved VOIDVENOM artwork](https://raw.githubusercontent.com/Hellfire13666/VOIDVENOM/main/Voidvenom%20Chromatic%20Prism%20Banner.png)](https://hellfire13666.github.io/VOIDVENOM/)
+
+[**Guest installer and 20 recipes**](https://hellfire13666.github.io/VOIDVENOM/) · [**Official source and documentation**](https://github.com/Hellfire13666/VOIDVENOM)
+
+Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromatic Decoder, Prism Dive and Deep Spectrum. Includes mandatory dependencies, EASY FOUR installation and the `voidvenom` launcher. Public guest page and artwork approved by the maintainer. Fresh-machine installation verification remains outstanding.
+
+<!-- VOIDVENOM:END -->
+
 ## Installation verification
 
 A committed installer is not equivalent to an independently verified clean-system installation. The new installer entry points require runtime tests. Windows guests use Ubuntu under WSL; native Windows support is not certified. Keep source checkouts when the installed launcher references them. Never overwrite an existing research vault or delete data to force installation.
