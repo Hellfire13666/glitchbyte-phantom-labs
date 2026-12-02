@@ -656,3 +656,17 @@ An independent offline screenshot intelligence workstation. Find exact copies (S
 [🧬 Guest installation and recipe directory](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [📜 Mandatory Build Charter](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md)
 
 Every independently published tool must have a real guest-accessible installation guide, a simple launcher, 20 documented usage recipes with verification status, and clear Linux/Windows/WSL or browser compatibility. The Easy Four format is clone, enter folder, run the actual `install.sh`, then start with the tool's one-word command, where supported. Existing tools without a verified package or launcher remain pending; this navigation notice does not certify them as installed or released. Preserve prior releases and artwork.
+
+
+<!-- VOIDVENOM:START -->
+## 🌈 VOIDVENOM // CHROMATIC PRISM
+
+**SWEET SPOT 08 · DEEP SPECTRUM · December 1, 2026**
+
+[![Approved VOIDVENOM artwork](https://raw.githubusercontent.com/Hellfire13666/VOIDVENOM/main/Voidvenom%20Chromatic%20Prism%20Banner.png)](https://hellfire13666.github.io/VOIDVENOM/)
+
+[**Guest installer and 20 recipes**](https://hellfire13666.github.io/VOIDVENOM/) · [**Official source and documentation**](https://github.com/Hellfire13666/VOIDVENOM)
+
+Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromatic Decoder, Prism Dive and Deep Spectrum. Includes mandatory dependencies, EASY FOUR installation and the `voidvenom` launcher. Public guest page and artwork approved by the maintainer. Fresh-machine installation verification remains outstanding.
+
+<!-- VOIDVENOM:END -->
