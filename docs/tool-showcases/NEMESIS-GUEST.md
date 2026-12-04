@@ -1,12 +1,32 @@
 # 👑 NEMESIS // SIGNATURE SECURITY LAB
 
-## ☣️ BLACKBOX TRINITY // ONLINE WORKSPACE
+## ☣️ BLACKBOX TRINITY // SERVER SHOWCASE
 
-[Enter SCARLETVOID BLACKBOX](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+<div align="center">
 
-The shared BLACKBOX browser workspace accompanies the terminal collection. The guest edition described on this page remains separate from the hosted workspace.
+**S C A R L E T V O I D  ◆  B L A C K B O X**
 
-[BLACK-ICE showcase](BLACK-ICE-GUEST.md) · [RAINBOW showcase](RAINBOW-GUEST.md)
+[![ENTER BLACKBOX](https://img.shields.io/badge/ENTER-BLACKBOX-245BFF?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+[![BLACK-ICE](https://img.shields.io/badge/BLACK--ICE-TOXIC_MATRIX-39FF14?style=flat-square)](BLACK-ICE-GUEST.md)
+[![NEMESIS](https://img.shields.io/badge/NEMESIS-COBALT_FRACTURE-245BFF?style=flat-square)](NEMESIS-GUEST.md)
+[![RAINBOW](https://img.shields.io/badge/RAINBOW-ACID_CASCADE-A855F7?style=flat-square)](RAINBOW-GUEST.md)
+
+**🔵 NEMESIS // COBALT FRACTURE**
+
+*Three terminal identities · One shared browser workspace*
+
+</div>
+
+### 🔵 Explore the BLACKBOX arcade
+
+Visit the existing SCARLETVOID BLACKBOX workspace, home to the 16-board browser arcade. Explore its interface, themed research rooms and public learning resources.
+
+**[Open SCARLETVOID BLACKBOX in your browser](https://rosieglitchbyte.pythonanywhere.com/blackbox/)**
+
+The hosted workspace is separate from the local terminal and offline guest editions. No terminal installation is required to open the website.
+
+---
 
 
 **GLITCHBYTE PHANTOM LABS · DEFEND / VERIFY / PRESERVE**
