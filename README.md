@@ -264,7 +264,7 @@ Guest and original editions are listed separately. Original references are not a
 
 ### ☣️ DORKREIGN // TOXIC INDEX
 
-![DORKREIGN](https://img.shields.io/badge/DORKREIGN-TOXIC_INDEX-97E600?style=for-the-badge&logo=gnubash&logoColor=white)
+[![DORKREIGN](https://img.shields.io/badge/DORKREIGN-TOXIC_INDEX-97E600?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md)
 
 **01 / PHANTOM PROJECT SERIES**
 
@@ -276,7 +276,7 @@ Keyword research and query organization.
 
 ### 🦂 TOXICSTING // WORD SEARCH
 
-![TOXICSTING](https://img.shields.io/badge/TOXICSTING-WORD_SEARCH-00D9FF?style=for-the-badge&logo=gnubash&logoColor=white)
+[![TOXICSTING](https://img.shields.io/badge/TOXICSTING-WORD_SEARCH-00D9FF?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md)
 
 **02 / PHANTOM PROJECT SERIES**
 
@@ -288,7 +288,7 @@ Topic and word research, distinct from username discovery.
 
 ### 🔴 DEADWIRE // TOXIC SIGNAL
 
-![DEADWIRE](https://img.shields.io/badge/DEADWIRE-TOXIC_SIGNAL-C81936?style=for-the-badge&logo=gnubash&logoColor=white)
+[![DEADWIRE](https://img.shields.io/badge/DEADWIRE-TOXIC_SIGNAL-C81936?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md)
 
 **03 / PHANTOM PROJECT SERIES**
 
@@ -300,7 +300,7 @@ Crimson-themed terminal research interface.
 
 ### 💀 DEADBYTE // DIGITAL AFTERLIFE
 
-![DEADBYTE](https://img.shields.io/badge/DEADBYTE-DIGITAL_AFTERLIFE-A855F7?style=for-the-badge&logo=gnubash&logoColor=white)
+[![DEADBYTE](https://img.shields.io/badge/DEADBYTE-DIGITAL_AFTERLIFE-A855F7?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md)
 
 **04 / PHANTOM PROJECT SERIES**
 
@@ -312,7 +312,7 @@ Historical research and saved-session preservation.
 
 ### 👻 GHOSTSTORM // DEAD AIR PROTOCOL
 
-![GHOSTSTORM](https://img.shields.io/badge/GHOSTSTORM-DEAD_AIR_PROTOCOL-A3FF12?style=for-the-badge&logo=gnubash&logoColor=white)
+[![GHOSTSTORM](https://img.shields.io/badge/GHOSTSTORM-DEAD_AIR_PROTOCOL-A3FF12?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md)
 
 **05 / PHANTOM PROJECT SERIES**
 
@@ -324,7 +324,7 @@ Modular geographic and historical information workstation.
 
 ### 🌈 RAINBOW // TERMINAL ADD-ON
 
-![RAINBOW](https://img.shields.io/badge/RAINBOW-TERMINAL_ADD-ON-FF1493?style=for-the-badge&logo=gnubash&logoColor=white)
+[![RAINBOW](https://img.shields.io/badge/RAINBOW-TERMINAL_ADD-ON-FF1493?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md)
 
 **06 / PHANTOM PROJECT SERIES**
 
@@ -336,7 +336,7 @@ Color-coded terminal presentation and source reading.
 
 ### 🛡️ NEMESIS // SECURITY LAB
 
-![NEMESIS](https://img.shields.io/badge/NEMESIS-SECURITY_LAB-B91C1C?style=for-the-badge&logo=gnubash&logoColor=white)
+[![NEMESIS](https://img.shields.io/badge/NEMESIS-SECURITY_LAB-B91C1C?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md)
 
 **07 / PHANTOM PROJECT SERIES**
 
@@ -348,7 +348,7 @@ Controlled security education and laboratory review.
 
 ### 🧊 BLACK ICE // TOXIC MATRIX
 
-![BLACK-ICE](https://img.shields.io/badge/BLACK--ICE-TOXIC_MATRIX-61DAFB?style=for-the-badge&logo=gnubash&logoColor=white)
+[![BLACK-ICE](https://img.shields.io/badge/BLACK--ICE-TOXIC_MATRIX-61DAFB?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md)
 
 **08 / PHANTOM PROJECT SERIES**
 
@@ -360,7 +360,7 @@ Offline terminal demonstration console.
 
 ### ⚡ VOIDSTING // SCORPION
 
-![VOIDSTING](https://img.shields.io/badge/VOIDSTING-SCORPION-D97706?style=for-the-badge&logo=gnubash&logoColor=white)
+[![VOIDSTING](https://img.shields.io/badge/VOIDSTING-SCORPION-D97706?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md)
 
 **09 / PHANTOM PROJECT SERIES**
 
@@ -372,7 +372,7 @@ Standalone research interface.
 
 ### 🐝 BLACKSWARM // SKULL SWARM
 
-![BLACKSWARM](https://img.shields.io/badge/BLACKSWARM-SKULL_SWARM-EAB308?style=for-the-badge&logo=gnubash&logoColor=white)
+[![BLACKSWARM](https://img.shields.io/badge/BLACKSWARM-SKULL_SWARM-EAB308?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/blob/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md)
 
 **10 / PHANTOM PROJECT SERIES**
 
