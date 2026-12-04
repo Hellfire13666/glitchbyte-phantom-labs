@@ -20,6 +20,15 @@
 
 </div>
 
+### RADIOACTIVE INDEX // CHROMATIC SIGNAL READER
+
+[![RADIOACTIVE INDEX](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_INDEX-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-dork)
+
+Open the existing shared arcade directly in the DORKREIGN reader. Paste ordinary public research results or links, decode the supplied titles and descriptions, filter, browse up to 100 results per page, and copy or explicitly save a TXT report. Pasted text stays in the reader session; no automatic search or save. The reader displays supplied descriptions, not complete fetched articles. The enhanced XL layout is not yet released.
+
+[![FROST VENOM](https://img.shields.io/badge/TOXICSTING-FROST_VENOM-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-sting)
+[![CRIMSON CASCADE](https://img.shields.io/badge/DEADWIRE-CRIMSON_CASCADE-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
+
 ### Explore the existing browser collection
 
 [Original Toxic Trilogy Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal collection](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/) · [SCARLETVOID BLACKBOX server](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
