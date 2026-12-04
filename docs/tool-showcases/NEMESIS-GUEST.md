@@ -1,5 +1,14 @@
 # 👑 NEMESIS // SIGNATURE SECURITY LAB
 
+## ☣️ BLACKBOX TRINITY // ONLINE WORKSPACE
+
+[Enter SCARLETVOID BLACKBOX](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+The shared BLACKBOX browser workspace accompanies the terminal collection. The guest edition described on this page remains separate from the hosted workspace.
+
+[BLACK-ICE showcase](BLACK-ICE-GUEST.md) · [RAINBOW showcase](RAINBOW-GUEST.md)
+
+
 **GLITCHBYTE PHANTOM LABS · DEFEND / VERIFY / PRESERVE**
 
 ```text
