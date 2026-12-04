@@ -8,6 +8,29 @@
 
 # 🕷️ PHANTOM TOOL VAULT
 
+## ☣️ CONNECTED TRILOGIES // BROWSER SHOWCASES
+
+### Toxic Trilogy · Chromatic Signal Readers
+
+[![RADIOACTIVE INDEX](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_INDEX-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [Guest showcase and recipes](tool-showcases/DORKREIGN-GUEST.md)
+
+[![FROST VENOM](https://img.shields.io/badge/TOXICSTING-FROST_VENOM-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [Guest showcase and recipes](tool-showcases/TOXICSTING-GUEST.md)
+
+[![CRIMSON CASCADE](https://img.shields.io/badge/DEADWIRE-CRIMSON_CASCADE-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-wire) · [Guest showcase and recipes](tool-showcases/DEADWIRE-GUEST.md)
+
+[Original Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal Hexcodex and 60 recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/) · [Special Discovery Cockpit](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html)
+
+The current browser readers organize pasted results locally, with filtering, copying and explicit export. No automatic saving or searching. The proposed XL reader is not yet released.
+
+### Blackbox Trinity · Shared 16-board arcade
+
+[![RAINBOW](https://img.shields.io/badge/RAINBOW-ACID_CASCADE-B795FF?style=for-the-badge)](tool-showcases/RAINBOW-GUEST.md)
+[![BLACK ICE](https://img.shields.io/badge/BLACK_ICE-TOXIC_MATRIX-39FF14?style=for-the-badge)](tool-showcases/BLACK-ICE-GUEST.md)
+[![NEMESIS](https://img.shields.io/badge/NEMESIS-COBALT_FRACTURE-347BFF?style=for-the-badge)](tool-showcases/NEMESIS-GUEST.md)
+
+[Open the existing BLACKBOX arcade](https://rosieglitchbyte.pythonanywhere.com/blackbox/). Guest terminal editions and original archived editions remain distinct. These are navigation links, not new builds or installation certifications.
+
+
 ## 🟣 DOMAININFO // PURPLE VENOM
 
 [Guest setup and twenty recipes](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM) · [Guest source](../guest-install/domaininfo/). Public registration, local HTML source viewer and optional reports. Original Module 01 retained privately; guest Module 02 packaging awaits runtime verification.
