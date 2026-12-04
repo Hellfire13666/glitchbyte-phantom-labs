@@ -1,5 +1,33 @@
 # ☣️ DORKREIGN // TOXIC INDEX
 
+## ☣️ TOXIC TRILOGY // SERVER SHOWCASE
+
+<div align="center">
+
+**T O X I C  ◆  T R I L O G Y**
+
+[![ENTER CHAOS ARCADE](https://img.shields.io/badge/ENTER-CHAOS_ARCADE-BAFF42?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html)
+
+[![ENTER BLACKBOX](https://img.shields.io/badge/ENTER-SCARLETVOID_BLACKBOX-39FF14?style=for-the-badge)](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+[![DORKREIGN](https://img.shields.io/badge/DORKREIGN-TOXIC_INDEX-BAFF42?style=flat-square)](DORKREIGN-GUEST.md)
+[![TOXICSTING](https://img.shields.io/badge/TOXICSTING-VENOM_SIGNAL-72DCFF?style=flat-square)](TOXICSTING-GUEST.md)
+[![DEADWIRE](https://img.shields.io/badge/DEADWIRE-TOXIC_SIGNAL-FF304B?style=flat-square)](DEADWIRE-GUEST.md)
+
+**🟢 DORKREIGN // TOXIC INDEX**
+
+*Three terminal identities · One shared Chaos Arcade*
+
+</div>
+
+### Explore the existing browser collection
+
+[Original Toxic Trilogy Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal collection](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/) · [SCARLETVOID BLACKBOX server](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+The original arcade and BLACKBOX server are separate browser destinations from the local terminal guest editions. Opening either does not require a terminal installation.
+
+---
+
 ## INSTALL THE DORKREIGN DECK
 
 **Edition:** Manual educational guest edition (separate from original v0.6) · [Phantom Labs HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs)
