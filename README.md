@@ -103,11 +103,15 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 [📖 Guest setup & recipes](docs/tool-showcases/RAINBOW-GUEST.md)
 
+**ACID CASCADE · BLACKBOX TRINITY** · [Open shared 16-board arcade](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
 ### 03 // Tool Spotlight: 🧊 BLACK ICE
 
 **Offline console · Terminal demonstrations**
 
 [📖 Guest setup & recipes](docs/tool-showcases/BLACK-ICE-GUEST.md)
+
+**TOXIC MATRIX · BLACKBOX TRINITY** · [Open shared 16-board arcade](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
 
 ### 04 // Tool Spotlight: 📸 SCREAMFRAME
 
@@ -145,17 +149,29 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 
 [📖 Guest setup & recipes](docs/tool-showcases/TOXICSTING-GUEST.md)
 
+[![FROST VENOM](https://img.shields.io/badge/TOXICSTING-FROST_VENOM-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-sting)
+
+**Word and phrase research · Icy-blue browser reader** · Paste complete terminal results, filter and copy without automatic saving. [Browser arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
+
 ### 10 // Tool Spotlight: 🔴 DEADWIRE
 
 **Crimson dashboard · Keyword research**
 
 [📖 Guest setup & recipes](docs/tool-showcases/DEADWIRE-GUEST.md)
 
+[![CRIMSON CASCADE](https://img.shields.io/badge/DEADWIRE-CRIMSON_CASCADE-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
+
+**Public educational keyword research · Crimson browser reader** · Paste complete terminal results, filter and copy without automatic saving. [Browser arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
+
 ### 11 // Tool Spotlight: ☣️ DORKREIGN
 
 **Query organization · Educational guest edition**
 
 [📖 Guest setup & recipes](docs/tool-showcases/DORKREIGN-GUEST.md)
+
+[![RADIOACTIVE INDEX](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_INDEX-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-dork)
+
+**Educational topic links · Lime and ultraviolet browser reader** · Paste complete terminal results, filter and copy without automatic saving. [Browser arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
 
 ### 12 // Tool Spotlight: 📡 PHONETHORN
 
@@ -180,6 +196,8 @@ tmp="$(mktemp)" && curl -fsSL --proto '=https' --tlsv1.2 \
 **Controlled security education · Offline lessons**
 
 [📖 Guest setup & recipes](docs/tool-showcases/NEMESIS-GUEST.md)
+
+**COBALT FRACTURE · BLACKBOX TRINITY** · [Open shared 16-board arcade](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
 
 ### 16 // Tool Spotlight: 🐝 BLACKSWARM
 
