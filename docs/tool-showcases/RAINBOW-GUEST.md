@@ -1,5 +1,14 @@
 # 🌈 RAINBOW // SCARLETVOID TERMINAL ADD-ON v0.3
 
+## ☣️ BLACKBOX TRINITY // ONLINE WORKSPACE
+
+[Enter SCARLETVOID BLACKBOX](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+The shared BLACKBOX browser workspace accompanies the terminal collection. The guest edition described on this page remains separate from the hosted workspace.
+
+[BLACK-ICE showcase](BLACK-ICE-GUEST.md) · [NEMESIS showcase](NEMESIS-GUEST.md)
+
+
 ## INSTALL THE COLOR DECK
 
 **Purpose:** Read colorful local terminal previews and replay existing text reports without changing the original files.
