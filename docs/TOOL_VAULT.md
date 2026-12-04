@@ -20,7 +20,11 @@
 
 [Original Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal Hexcodex and 60 recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/) · [Special Discovery Cockpit](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html)
 
-The current browser readers organize pasted results locally, with filtering, copying and explicit export. No automatic saving or searching. The proposed XL reader is not yet released.
+**LINK REACTOR XL // DOSSIER NAVIGATOR** · December 4, 2026
+
+[![RADIOACTIVE XL](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_XL-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [![FROST XL](https://img.shields.io/badge/TOXICSTING-FROST_XL-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [![CRIMSON XL](https://img.shields.io/badge/DEADWIRE-CRIMSON_XL-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
+
+The XL edition adds individual dossier navigation, expanded reading, Autopsy and print controls for locally pasted research results. The original Chaos Arcade remains separate. XL source is published in the Terminal repository; live deployment has not been independently verified.
 
 ### Blackbox Trinity · Shared 16-board arcade
 
