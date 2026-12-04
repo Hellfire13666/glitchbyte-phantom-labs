@@ -10,14 +10,14 @@
 
 ## 🔥 Original NEMESIS v1.0.4
 
-The original application runs inside its own Python virtual environment. Its existing executable is `Nemesis` (capital N). The owner verified its help command on December 1, 2026.
+The current BLACKBOX TRINITY NEMESIS launcher is `nemesis` (lowercase). Start the installed Cobalt Fracture edition with `nemesis` from any terminal directory.
 
-Activate your existing original NEMESIS environment before running the following commands.
+The following reference recipes use lowercase command spelling. Legacy help and banner flags have not been reverified against the current launcher; consult its supported options before using them.
 
 ### 01 // COMMAND CODEX
 
 ```bash
-Nemesis --help
+nemesis --help
 ```
 
 Displays the original help menu.
@@ -25,7 +25,7 @@ Displays the original help menu.
 ### 02 // ORIGINAL BANNER
 
 ```bash
-Nemesis --banner
+nemesis --banner
 ```
 
 Displays the original banner.
@@ -33,7 +33,7 @@ Displays the original banner.
 ### 03 // SHORT BANNER COMMAND
 
 ```bash
-Nemesis -b
+nemesis -b
 ```
 
 Uses the short banner option.
@@ -41,7 +41,7 @@ Uses the short banner option.
 ### 04 // SAVE COMMAND CODEX
 
 ```bash
-Nemesis --help | tee NEMESIS-CODEX.txt
+nemesis --help | tee NEMESIS-CODEX.txt
 ```
 
 Saves the help menu locally.
@@ -49,7 +49,7 @@ Saves the help menu locally.
 ### 05 // SAVE BANNER
 
 ```bash
-Nemesis --banner | tee NEMESIS-BANNER.txt
+nemesis --banner | tee NEMESIS-BANNER.txt
 ```
 
 Saves the banner output locally.
@@ -57,20 +57,20 @@ Saves the banner output locally.
 ### 06 // COMBINED DISPLAY
 
 ```bash
-Nemesis -b && Nemesis -h
+nemesis -b && nemesis -h
 ```
 
 Displays the banner followed by the help menu.
 
 The two save recipes replace existing files with the same names.
 
-The banner option is documented in the original help. These recipes do not initiate a scan. This page does not install or redistribute the original engine.
+The banner option was documented in the legacy help; support in the current launcher is unverified. These recipes do not initiate a scan. This page does not install or redistribute the original engine.
 
 ---
 
 ## 🛡️ Signature guest edition
 
-A separate offline defensive-security learning companion, with twenty fictional missions and a color terminal. It is not the original NEMESIS scanning engine. Run its Python file explicitly so it cannot be confused with the original capital-N `Nemesis` command.
+A separate offline defensive-security learning companion, with twenty fictional missions and a color terminal. It is not the original NEMESIS scanning engine. Run its Python file explicitly so it cannot be confused with the installed lowercase `nemesis` launcher.
 
 ### 📦 EASY FOUR
 
@@ -342,7 +342,7 @@ curl -s -o /dev/null -w 'Time: %{time_total}s\n' https://example.com
 
 ## 🧰 Troubleshooting and privacy
 
-Keep the guest checkout. The guest quickstart uses the Python file directly and does not install or overwrite a launcher. The original `Nemesis` executable does not support the companion lesson flags. Guest runtime verification remains pending.
+Keep the guest checkout. The guest quickstart uses the Python file directly and does not install or overwrite a launcher. The companion lesson flags belong to the guest Python application, not the installed `nemesis` launcher. Guest runtime verification remains pending.
 
 No live scans, external requests, automatic saving or private infrastructure are included in the Signature companion. Use authorized laboratory scope; never publish private records, credentials or environment details.
 
