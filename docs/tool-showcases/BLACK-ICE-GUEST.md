@@ -1,5 +1,14 @@
 # 🧊 BLACK ICE // TOXIC MATRIX v6
 
+## ☣️ BLACKBOX TRINITY // ONLINE WORKSPACE
+
+[Enter SCARLETVOID BLACKBOX](https://rosieglitchbyte.pythonanywhere.com/blackbox/)
+
+The shared BLACKBOX browser workspace accompanies the terminal collection. The guest edition described on this page remains separate from the hosted workspace.
+
+[NEMESIS showcase](NEMESIS-GUEST.md) · [RAINBOW showcase](RAINBOW-GUEST.md)
+
+
 ## SIGNAL FUSION // OFFLINE CONSOLE
 
 Nine read-only modules for exploring the bundled synthetic SQLite demonstration. No network, browser launch or database writes.
