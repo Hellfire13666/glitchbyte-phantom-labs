@@ -2,6 +2,15 @@
 <div align="right"><a href="https://github.com/Hellfire13666/glitchbyte-phantom-labs/upload/main"><img alt="UPLOAD FILES" src="https://img.shields.io/badge/UPLOAD-FILES-FF1493?style=flat-square&logo=github&logoColor=white"></a></div>
 <!-- GLITCHBYTE-UPLOAD-DOOR:END -->
 
+## ☣ PHANTOM CORE // DUAL REALITY v1.0.0
+
+**GLITCHBYTE // NATIVE C LAB · Genesis Project 001 · MIT**
+
+[![PHANTOM CORE](https://raw.githubusercontent.com/Hellfire13666/PHANTOM-CORE/v1.0.0/assets/PHANTOM-CORE-TERMINAL.png)](docs/tool-showcases/PHANTOM-CORE.md)
+
+Six modules, eight local diagnostic features, live and simulated modes. [Showcase and beginner recipes](docs/tool-showcases/PHANTOM-CORE.md) · [Official release](https://github.com/Hellfire13666/PHANTOM-CORE/releases/tag/v1.0.0).
+
+
 <!-- GLITCHBYTE-VISITOR-BADGE:START -->
 [![Page Views](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2Fglitchbyte-phantom-labs&label=PAGE%20VIEWS&icon=emoji-smile&color=%23FF1493&style=flat-square)](https://github.com/Hellfire13666/glitchbyte-phantom-labs)
 <!-- GLITCHBYTE-VISITOR-BADGE:END -->
