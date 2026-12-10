@@ -2,6 +2,15 @@
 <div align="right"><a href="https://github.com/Hellfire13666/glitchbyte-phantom-labs/upload/main"><img alt="UPLOAD FILES" src="https://img.shields.io/badge/UPLOAD-FILES-FF1493?style=flat-square&logo=github&logoColor=white"></a></div>
 <!-- GLITCHBYTE-UPLOAD-DOOR:END -->
 
+## ☣ PHANTOM CORE // DUAL REALITY v1.0.0
+
+**GLITCHBYTE // NATIVE C LAB · Genesis Project 001 · MIT**
+
+[![PHANTOM CORE](https://raw.githubusercontent.com/Hellfire13666/PHANTOM-CORE/v1.0.0/assets/PHANTOM-CORE-TERMINAL.png)](tool-showcases/PHANTOM-CORE.md)
+
+Six modules, eight local diagnostic features, live and simulated modes. [Showcase and beginner recipes](tool-showcases/PHANTOM-CORE.md) · [Official release](https://github.com/Hellfire13666/PHANTOM-CORE/releases/tag/v1.0.0).
+
+
 ## 🐈‍⬛ PHONETHORN // GHOST SIGNAL · Cosmic Kitties (Cultivation)
 
 [**Open the PHONETHORN dedicated lab page**](tool-showcases/PHONETHORN.md) · [Standalone GitHub repository](https://github.com/Hellfire13666/phonethorn-ghost-signal) · [Cultivation Room](CULTIVATION_ROOM.md). Phone metadata, public business-contact research links, Holmes-inspired GEO clues, device-recovery guidance, and evidence reports. **v0.5.0 GitHub release, complete installer verification, and Backup HQ copy pending**; no live handset GPS from a number.
