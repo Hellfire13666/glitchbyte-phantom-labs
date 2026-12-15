@@ -715,11 +715,9 @@ Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromat
 
 *Behind every hashtag is a human story. Behind every survivor is a voice worth hearing.*
 
-![Campaign hashtags](https://img.shields.io/badge/CAMPAIGN_HASHTAGS-59-8B3DCC?style=for-the-badge)
-![Advocacy divisions](https://img.shields.io/badge/ADVOCACY_DIVISIONS-08-008C95?style=for-the-badge)
+**💜 59 Campaign Hashtags · 🩵 08 Advocacy Divisions**
 
-![Resources](https://img.shields.io/badge/RESOURCES-60-008C95?style=for-the-badge)
-![Evidence references](https://img.shields.io/badge/EVIDENCE_REFERENCES-29-8B3DCC?style=for-the-badge)
+**🦋 60 Support Resources · 💜 29 Evidence References**
 
 </div>
 
