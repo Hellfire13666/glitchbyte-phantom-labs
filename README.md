@@ -697,3 +697,46 @@ Every independently published tool must have a real guest-accessible installatio
 Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromatic Decoder, Prism Dive and Deep Spectrum. Includes mandatory dependencies, EASY FOUR installation and the `voidvenom` launcher. Public guest page and artwork approved by the maintainer. Fresh-machine installation verification remains outstanding.
 
 <!-- VOIDVENOM:END -->
+
+<!-- PARANOIA:START -->
+## 🌈 PARANOIA PROTOCOL // CHROMATIC PSYCHOSIS
+
+[![Approved PARANOIA banner](https://raw.githubusercontent.com/Hellfire13666/PARANOIA-PROTOCOL/main/assets/PARANOIA-BANNER.png)](https://github.com/Hellfire13666/PARANOIA-PROTOCOL)
+
+**UNIFIED SWEET SPOT · December 2026** · C + Python + HTML · 20 slots · 17/20 reactor
+
+[Official project, cockpit catalog and research recipes](https://github.com/Hellfire13666/PARANOIA-PROTOCOL). Public installer and release archive pending.
+
+<div align="center">
+
+## 🦋 LOVE WITHOUT SILENCE 🦋
+
+**💜 HEART SIGNAL // ADVOCACY SPECTRUM 🩵**
+
+*Behind every hashtag is a human story. Behind every survivor is a voice worth hearing.*
+
+![Campaign hashtags](https://img.shields.io/badge/CAMPAIGN_HASHTAGS-59-8B3DCC?style=for-the-badge)
+![Advocacy divisions](https://img.shields.io/badge/ADVOCACY_DIVISIONS-08-008C95?style=for-the-badge)
+
+![Resources](https://img.shields.io/badge/RESOURCES-60-008C95?style=for-the-badge)
+![Evidence references](https://img.shields.io/badge/EVIDENCE_REFERENCES-29-8B3DCC?style=for-the-badge)
+
+</div>
+
+| Circuit | Purpose |
+| --- | --- |
+| 💜 **16 · HASHTAG REIGN XL** | Awareness, solidarity and survivor advocacy |
+| 🩵 **17 · HEART SIGNAL XL** | Academic publications, education and research |
+| 🔐 **PRIVACY & OPSEC** | Protect survivors, respect consent and safeguard identities |
+| 🌈 **RESEARCH OPERATIONS** | Discover, read, verify and preserve public knowledge |
+| 🍯 **HONEYHOLE** | Preserve knowledge with care |
+
+<div align="center">
+
+**NO VOICE FORGOTTEN. NO STORY WITHOUT VALUE.**
+
+*With love from RosieGlitchbyte 💜*
+
+</div>
+
+<!-- PARANOIA:END -->
