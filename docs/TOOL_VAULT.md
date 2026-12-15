@@ -1,5 +1,5 @@
 <!-- GLITCHBYTE-UPLOAD-DOOR:START -->
-<div align="right"><a href="https://github.com/Hellfire13666/glitchbyte-phantom-labs/upload/main"><img alt="UPLOAD FILES" src="https://img.shields.io/badge/UPLOAD-FILES-FF1493?style=flat-square&logo=github&logoColor=white"></a></div>
+<div align="right"><a href="https://github.com/Hellfire13666/glitchbyte-phantom-labs/upload/main">📤 UPLOAD FILES</a></div>
 <!-- GLITCHBYTE-UPLOAD-DOOR:END -->
 
 ## ☣ PHANTOM CORE // DUAL REALITY v1.0.0
@@ -17,29 +17,48 @@ Six modules, eight local diagnostic features, live and simulated modes. [Showcas
 
 # 🕷️ PHANTOM TOOL VAULT
 
+<!-- PARANOIA:START -->
+## 🌈 PARANOIA PROTOCOL // CHROMATIC PSYCHOSIS
+
+[![Approved PARANOIA banner](https://raw.githubusercontent.com/Hellfire13666/PARANOIA-PROTOCOL/main/assets/PARANOIA-BANNER.png)](https://github.com/Hellfire13666/PARANOIA-PROTOCOL)
+
+**UNIFIED SWEET SPOT · December 2026**
+
+💙 C · 💜 Python · 🩷 HTML · 💚 Linux
+
+🌈 20 cockpit slots · ⚡ 17/20 reactor · 🦋 LOVE WITHOUT SILENCE
+
+💜 59 campaign hashtags · 🩵 08 advocacy divisions · 🦋 60 resources · 📚 29 evidence references
+
+[Project and cockpit catalog](https://github.com/Hellfire13666/PARANOIA-PROTOCOL) · [Research recipes](https://github.com/Hellfire13666/PARANOIA-PROTOCOL#research-recipes) · [Installation status](https://github.com/Hellfire13666/PARANOIA-PROTOCOL#installation)
+
+Local launcher: `paranoia`. Public installer and verified release archive pending.
+<!-- PARANOIA:END -->
+
+
 ## ☣️ CONNECTED TRILOGIES // BROWSER SHOWCASES
 
 ### Toxic Trilogy · Chromatic Signal Readers
 
-[![RADIOACTIVE INDEX](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_INDEX-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [Guest showcase and recipes](tool-showcases/DORKREIGN-GUEST.md)
+[💚 RADIOACTIVE INDEX](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [Guest showcase and recipes](tool-showcases/DORKREIGN-GUEST.md)
 
-[![FROST VENOM](https://img.shields.io/badge/TOXICSTING-FROST_VENOM-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [Guest showcase and recipes](tool-showcases/TOXICSTING-GUEST.md)
+[🩵 FROST VENOM](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [Guest showcase and recipes](tool-showcases/TOXICSTING-GUEST.md)
 
-[![CRIMSON CASCADE](https://img.shields.io/badge/DEADWIRE-CRIMSON_CASCADE-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-wire) · [Guest showcase and recipes](tool-showcases/DEADWIRE-GUEST.md)
+[❤️ CRIMSON CASCADE](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html#reader-wire) · [Guest showcase and recipes](tool-showcases/DEADWIRE-GUEST.md)
 
 [Original Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html) · [Terminal Hexcodex and 60 recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/) · [Special Discovery Cockpit](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html)
 
 **LINK REACTOR XL // DOSSIER NAVIGATOR** · December 4, 2026
 
-[![RADIOACTIVE XL](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_XL-BAFF42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [![FROST XL](https://img.shields.io/badge/TOXICSTING-FROST_XL-72DCFF?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [![CRIMSON XL](https://img.shields.io/badge/DEADWIRE-CRIMSON_XL-FF4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
+[💚 RADIOACTIVE XL](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-dork) · [🩵 FROST XL](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-sting) · [❤️ CRIMSON XL](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
 
 The XL edition adds individual dossier navigation, expanded reading, Autopsy and print controls for locally pasted research results. The original Chaos Arcade remains separate. XL source is published in the Terminal repository; live deployment has not been independently verified.
 
 ### Blackbox Trinity · Shared 16-board arcade
 
-[![RAINBOW](https://img.shields.io/badge/RAINBOW-ACID_CASCADE-B795FF?style=for-the-badge)](tool-showcases/RAINBOW-GUEST.md)
-[![BLACK ICE](https://img.shields.io/badge/BLACK_ICE-TOXIC_MATRIX-39FF14?style=for-the-badge)](tool-showcases/BLACK-ICE-GUEST.md)
-[![NEMESIS](https://img.shields.io/badge/NEMESIS-COBALT_FRACTURE-347BFF?style=for-the-badge)](tool-showcases/NEMESIS-GUEST.md)
+[🌈 RAINBOW](tool-showcases/RAINBOW-GUEST.md)
+[🧊 BLACK ICE](tool-showcases/BLACK-ICE-GUEST.md)
+[💙 NEMESIS](tool-showcases/NEMESIS-GUEST.md)
 
 [Open the existing BLACKBOX arcade](https://rosieglitchbyte.pythonanywhere.com/blackbox/). Guest terminal editions and original archived editions remain distinct. These are navigation links, not new builds or installation certifications.
 
