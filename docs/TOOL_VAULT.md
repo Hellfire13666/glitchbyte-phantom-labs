@@ -548,11 +548,11 @@ Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromat
 
 **ATLAS ASCENSION · FINAL SWEET SPOT · December 2026** · Python + HTML + JavaScript · Local browser viewer
 
-[![Original STRATOSICK lightning and weather console artwork](../tools/stratosick/assets/stormwatch.png)](../tools/stratosick/README.md)
+[![Original STRATOSICK lightning and weather console artwork](https://raw.githubusercontent.com/Hellfire13666/STRATOSICK/main/assets/stormwatch.png)](https://github.com/Hellfire13666/STRATOSICK)
 
 *The sky is a living organism.*
 
-[**⚡ Open STRATOSICK & one-paste launch**](../tools/stratosick/README.md) · [**🌍 Black Atlas artwork**](../tools/stratosick/assets/atlas.webp) · [**🧬 Source & offline tests**](../tools/stratosick/)
+[**⚡ Open STRATOSICK & one-paste launch**](https://github.com/Hellfire13666/STRATOSICK) · [**🌍 Black Atlas artwork**](https://github.com/Hellfire13666/STRATOSICK/blob/main/assets/atlas.webp) · [**🧬 Source & offline tests**](https://github.com/Hellfire13666/STRATOSICK)
 
 Explore the living Earth through **Black Atlas**, world clocks, atmospheric model estimates, radar views, unrestricted-topic **World Search**, and **Underground Signal** for local reporting and US weather bulletins. Local guest launcher `stratosick`; original artwork preserved. Weather demo layers are illustrative, and safety-critical alerts should be verified through official services.
 
