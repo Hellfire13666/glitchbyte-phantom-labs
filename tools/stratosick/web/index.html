@@ -1,0 +1,87 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>STRATOSICK • GlitchByte 048</title><meta name="stratosick-session" content="">
+
+<style>@@vendor/leaflet.css@@
+@@web/style.css@@</style>
+<canvas id=storm></canvas><main>
+<header><small>GLITCHBYTE // 048</small><div id=logo role=img aria-label="Stratosick Atmospheric Observation Laboratory"></div><small>DEMO MAP OVERLAYS · LIVE MODEL PANEL</small></header>
+<div class="toggle"><button id="forecastTab">Weather</button><button id="atlasTab" class="on">Black atlas</button></div>
+<div id="atlas">
+<div class="atlasHero">
+<div class="atlasHeading"><div class="meridian">STRATOSICK &nbsp; / &nbsp; WORLD CLOCK</div>
+<h1>BLACK <em>ATLAS</em></h1>
+<div class="a20bar"><button id="tags20" aria-pressed="true">City labels</button><button id=veil21 aria-pressed=true>Day / night</button><button id=lights21 aria-pressed=true>City lights</button><button id=aurora21 aria-pressed=false>Aurora FX</button><button id="geo38" type="button" aria-pressed="true">Geography</button><time id="utc20"></time><button id="expand20" aria-pressed="false">Expand ↗</button></div></div>
+<div id="earth"><img src="data:image/webp;base64,@@assets/atlas.webp@@" alt="Neon world illustration with rainbow coastlines and glowing connections"></div>
+
+<div id=sky21>
+<div><strong>CELESTIAL VENOM</strong><small id=day21></small></div>
+<div><b id=rise21></b><small id=untilR21></small></div>
+<div><b id=set21></b><small id=untilS21></small></div>
+<div><b id=moon21></b><small id=lit21></small></div>
+</div>
+<section id="scope20" aria-label="Selected city">
+<div><strong id="name20"></strong><span id="geo20"></span></div>
+<div><b id="local20"></b><span id="date20"></span></div>
+<div><b id="sky20"></b><span id="wind20"></span></div>
+<div class="actions20"><button id="read20">Refresh readings</button><button id="headlines20">Area news ↗</button><button id="regional20">Regional maps ↓</button></div>
+</section>
+<section id="intel37" aria-label="World intelligence">
+<header class="intelHead37"><div><small>CELESTIAL VENOM / WORLD INTELLIGENCE</small><h2 id="intelName37">Selected city</h2><p id="intelFact37"></p></div><span class="intelOrb37" aria-hidden="true">✦</span></header>
+<div class="intelGrid37"><article><small>GEOGRAPHIC SIGNATURE</small><b id="intelRegion37"></b><p id="intelHem37"></p><p id="intelZone37"></p><p id="intelSeason37"></p></article><article><small>SOLAR INTELLIGENCE</small><b id="intelSun37"></b><p id="intelLength37"></p><p id="intelTwilight37"></p><p>Approximate astronomical calculations</p></article><article><small>LUNAR SIGNATURE</small><b id="intelMoon37"></b><div class="lunarTrack37"><span id="intelLight37"></span></div><p id="intelPhase37"></p><p>Approximate phase and illumination</p></article><article><small>ATMOSPHERIC SIGNAL</small><b id="intelWeather37"></b><p id="intelWind37"></p><p>Open-Meteo model readings when refreshed; not measured observations.</p></article></div>
+<details class="intelLegend37"><summary>Read the atlas · visual legend</summary><p>Rainbow coastlines and connection trails are decorative. City labels show local clocks. Day/night shading estimates solar illumination; city lights and aurora FX are artistic overlays, not live satellite observations.</p></details>
+</section>
+<div id="status20" role="status"></div>
+<div id="regions" aria-label="Select region"></div>
+<div id="atlasActions"><button id="worldExplore" type="button">Explore world geography <span aria-hidden="true">↗</span></button><button id="atlasLive" type="button">Live weather &amp; radar <span aria-hidden="true">↗</span></button><button id="spectrumOpen" type="button">Global spectrum <span aria-hidden="true">↗</span></button></div></div>
+<div id="world30" role="search" aria-label="Worldwide news">
+<form id="search30">
+<label for="topic30"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10H18M16 16L22 22M10 2Q3 10 10 18Q17 10 10 2Z"/></svg>WORLD SEARCH</label>
+<input id="topic30" type="search" placeholder="Search any topic or sentence…" required maxlength="180" autocomplete="off" aria-label="World search topic or sentence" aria-describedby="examples30">
+<button type="submit">Search worldwide ↗</button>
+</form>
+<div id="examples30">Try <button>Show me earthquake damage in Japan</button><button>Find news about space exploration</button><span>All available dates · Use quotes for exact phrases</span></div>
+<div id="reader30" hidden>
+<div class="bar30"><strong id="status30" role="status"></strong><select aria-label="Order results" id="order30"><option value="rank">Best match</option><option value="time">Newest first</option></select><button id="back30">Back to map ×</button></div>
+<div id="items30"></div><button id="more30" hidden>More headlines ↓</button>
+<details><summary>Search details</summary><p id="providers30"></p></details>
+</div></div>
+<section id="spectrumPanel" hidden>
+<div class="row spectrumHead"><h2>Atmospheric Pulse</h2><button id="spectrumRefresh" type="button">Refresh readings</button></div>
+<form id=seek21><input id=where21 type=search list=opts placeholder="State, city or ZIP code" aria-label="Search map" required><button>Find on map</button><small>Try California, TX or New York City</small></form><div id="desk018"><aside><b>LAYERS</b><div id="spectrumModes"  aria-label="Choose model variable"></div>
+<label><input type=checkbox checked id=wind018toggle> Wind simulation</label>
+<label><input type=checkbox checked id=merge018> Cluster cities</label>
+<input type=search id=filter018 placeholder="Filter 18 cities" aria-label="Filter cities">
+<label><input type=checkbox id=auto018> Refresh every 5 min</label><button id=reset018>World view</button></aside>
+<div id="spectrumMap" aria-label="World map with sampled city weather estimates"></div>
+<aside id=rail018><b>UNDERGROUND SIGNAL</b><div class="feeds23" id="atlas23" role="group" aria-label="News category"><button type="button" data-feed="weather" aria-pressed="true">Weather</button><button type="button" data-feed="local" aria-pressed="false">Local News</button></div><form id=newsForm018><input id=newsCity018 type=search aria-label="News city" placeholder="City, region or ZIP" minlength=2 maxlength=80 required><button>Find</button></form><small>All available dates · Area markers show coverage, not event sites.</small><div id=stories018 aria-live=polite></div><b id=count018>CITY FEED</b><div id=feed018>Select Refresh readings for city weather and news links.</div></aside></div><div id="spectrumLegend"></div>
+<p id="spectrumStatus" role="status">Ready.</p>
+<p class="spectrumSource">Source: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · Model estimates at 18 sample cities, not continuous coverage, measured radar or official warnings. Select a marker for all available readings.</p>
+</section><div class="row" id="atitle"><strong id="region"></strong><small>REGIONAL SIMULATIONS</small></div>
+<div id="views"></div>
+<p id="hint">Drag or pinch to explore the maps. Open a layer in the weather viewer. Simulated winds, rain, radar and snow are not live observations.</p>
+</div><div id="weatherPage" hidden><div id="spectralDoorTitle" hidden></div>
+<nav><form id=find><input id=place type=search list=opts placeholder="State, city or ZIP code" aria-label="State, city or ZIP code" autocomplete=off required><datalist id=opts></datalist><button>Find</button></form><div id=layers></div><button id=fx>Glitter on</button></nav>
+<div id="skyDesk"><div id=frame><div id=map></div><div id=key></div><div id=zoom><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button><button aria-label="Return to selection">⌖</button></div><div class=weather><small id=mode></small><div class=row><strong id=city></strong><span id="pointIcon" hidden></span><b id=temp></b></div><div id="pointCondition" hidden></div><div id=stats></div><div id="pointTime" hidden></div></div></div>
+<section id="weatherNews"><div class="row"><h2>UNDERGROUND SIGNAL</h2><div class="feeds23" id="point23" role="group" aria-label="News category"><button type="button" data-feed="weather" aria-pressed="true">Weather</button><button type="button" data-feed="local" aria-pressed="false">Local News</button></div><span>Selected location · recent coverage</span></div>
+<form id="weatherNewsForm"><input id="weatherNewsPlace" type="search" maxlength="80" placeholder="City, region or ZIP" aria-label="News location" required><button id="weatherNewsLoad" type="submit">Find news</button></form>
+<p id="weatherNewsStatus" role="status">Search for headlines across available dates.</p><div id="weatherNewsList"></div><p class="newsSource" id="doorNewsNote">Coverage varies. Check <a href="https://www.weather.gov/" target="_blank" rel="noopener noreferrer">NWS</a> for US warnings.
+</p></section></div>
+<div id=tools><button id=world>World</button><button id=street>Regional detail</button><button id=local>Chicago</button><button id=asia>Manila</button><button id=uk>London</button><button id="pointFetch" type="button">Live point</button><button id="observedRadar" type="button">Observed radar</button><button id="demoReturn" type="button" hidden>Demo layers</button></div>
+<div id="observedStatus" hidden><span id="radarMessage" role="status"></span> · <a href="https://www.rainviewer.com/" target="_blank" rel="noopener noreferrer">Weather radar by RainViewer ↗</a><small>Coverage varies. Transparent areas may mean no echoes or unavailable radar data. Not an official warning system.</small>
+<div id="radarTimeline" hidden>
+<label for="radarTime">Observed radar history</label><input id="radarTime" type="range" min="0" max="0" value="0" step="1" aria-label="Select radar frame">
+<output id="radarTimeLabel" for="radarTime"></output><button id="radarLoadFrame" type="button">Load frame</button>
+</div></div><div id=info role=status>Tap the map to select a point. Drag or pinch to explore.</div><div id="detailNote">Embedded geographic map · street-level roads are not included. <a id="streetLink" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Open selected point in OpenStreetMap ↗</a></div><article id="liveStation"><h2>ATMOSPHERIC LIVE MODEL</h2><p>Retrieve model conditions and a sourced seven-day forecast for the selected map point. Live point mode hides the simulated map and time layers.</p>
+<div id="lifeActions"><button id="liveWeather" type="button">Retrieve selected location</button><span id="liveSelected"></span></div><p id="liveLookup" role="status">Search a city or tap a point on the map.</p><div id="liveMatches"></div><div id="liveCondition" hidden></div><div id="liveValues"></div><h3 id="liveHourTitle" hidden>Next 24 hours · Model forecast</h3><div id="liveHourly" class="liveStrip"></div><h3 id="liveDayTitle" hidden>Seven-day model forecast</h3><div id="liveForecast" class="liveStrip"></div><p id="liveAttribution">Weather: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · Place data: GeoNames. Current conditions are model estimates, not measured radar or official severe-weather alerts.</p></article>
+
+<div id="sampleTimeline"><section><label id=stamp for=slider></label><input id=date type=date aria-label="Select date"><button id=play>▶ Play</button><input id=slider aria-label="Hour" type=range min=0 max=23 value=21></section>
+<article class="prismForecast"><small class="prismKicker">ATMOSPHERIC PRISM / 24 HOURS / DEMO</small><h2>Hourly demo forecast · Precipitation chance</h2><div class=strip id=hours></div></article>
+<article class="prismForecast"><small class="prismKicker">ATMOSPHERIC PRISM / 14 DAYS / DEMO</small><h2>14-day demo outlook · High / low</h2><div class=strip id=days></div></article></div>
+<footer>Natural Earth · IANA locations · Leaflet<br>Demo layers are fictional. Live point mode displays sourced model estimates, not measured radar or official warnings.<button id=topper>Back to map</button></footer></div></main><canvas id=spark></canvas>
+<script>@@vendor/leaflet.js@@
+
+</script><script>const $=id=>document.getElementById(id),places=@@data/places.json@@,land=@@data/countries.geojson@@
+,states=@@data/regions.geojson@@
+;
+
+@@web/map.js@@
+</script></html>
