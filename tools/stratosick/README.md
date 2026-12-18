@@ -26,6 +26,18 @@ The planet doesn't sit still. Neither does its news.
 
 ## 🚀 Launch // Ignite the Lab
 
+### ⚡ One Paste // No ZIP Required
+
+For Linux or macOS with Git and Python 3.10+ installed, paste this entire line into your terminal:
+
+```sh
+git clone --depth 1 https://github.com/Hellfire13666/glitchbyte-phantom-labs.git stratosick-lab && cd stratosick-lab/tools/stratosick && ./stratosick
+```
+
+This retrieves the repository into a new `stratosick-lab` folder and starts the local viewer. No manual ZIP download or extraction is needed. Open [the viewer](http://127.0.0.1:8770/) manually. To launch again from the original parent directory, run `cd stratosick-lab/tools/stratosick && ./stratosick`.
+
+### Manual launch
+
 From the extracted project folder on **Linux or macOS**, run:
 
 ```sh
