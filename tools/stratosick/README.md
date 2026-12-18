@@ -1,87 +1,121 @@
 <div align="center">
 
-# STRATOSICK
+# 🦠 S T R A T O S I C K
 
-**GLITCHBYTE LABS　 /　 ATMOSPHERIC OBSERVATION LABORATORY**
+### ⚡ GLITCHBYTE LABS // ATMOSPHERIC OBSERVATION LABORATORY ⚡
 
-[Launch](#launch)　✦　[World Search](#world-search)　✦　[Black Atlas](#black-atlas)　✦　[Underground Signal](#underground-signal)　✦　[Inside the build](#inside-the-build)
+**BLACK ATLAS · WORLD SEARCH · UNDERGROUND SIGNAL**
 
-<img src="assets/stormwatch.png" alt="STRATOSICK concept artwork with neon lightning and an illustrated weather console" width="100%">
+<img src="assets/stormwatch.png" alt="STRATOSICK original neon lightning and weather console artwork" width="100%">
 
-*The sky is a living organism.*
-<sub>Original concept artwork　·　Build 047　·　Python 3.10+　·　Local browser viewer</sub>
+### *THE SKY IS A LIVING ORGANISM.*
+
+**🌩️ FOLLOW THE STORM　✦　🌍 EXPLORE THE WORLD　✦　📡 TRACE THE SIGNAL**
+
+[🚀 Launch](#-launch--ignite-the-lab)　·　[🔎 World Search](#-world-search--follow-the-headlines)　·　[🌌 Black Atlas](#-black-atlas--the-living-earth)　·　[📡 Underground Signal](#-underground-signal--local-intelligence)　·　[🧬 Inside the Lab](#-inside-the-lab--under-the-hood)
 
 </div>
 
-Explore the night side of Earth, follow a storm on radar, then read what people in its path are reporting. STRATOSICK brings weather, world clocks and local headlines into one browser tab.
+---
 
-## Launch
+The planet doesn't sit still. Neither does its news.
 
-From the extracted project folder on Linux or macOS, run
+**STRATOSICK** is a local, browser-based atmospheric observation lab. Explore the night side of Earth, track weather and radar, check world clocks, and discover what people are reporting in the path of a storm. Maps, weather intelligence, and headlines share one electric control room.
+
+**Python 3.10+ · Local browser viewer · Standard-library server · Original GLITCHBYTE artwork**
+
+## 🚀 Launch // Ignite the Lab
+
+From the extracted project folder on **Linux or macOS**, run:
 
 ```sh
 ./stratosick
 ```
 
-If your ZIP extractor dropped the executable bit, run `sh stratosick`. On Windows use `py -3 engine.py`. The Python standard library is enough.
+If extraction removed executable permissions, use `sh stratosick`. On **Windows**, run `py -3 engine.py`. No third-party Python packages are required.
 
-Open [the local viewer](http://127.0.0.1:8770/) manually. Keep the terminal open and press **Ctrl+C** to stop. This copy runs from its own folder. Stop any other STRATOSICK viewer first because both use port 8770.
+Open **[127.0.0.1:8770](http://127.0.0.1:8770/)** in your browser. Keep the terminal open while exploring and press **Ctrl+C** to stop. Stop any other STRATOSICK viewer before launching another copy, since both use port 8770.
 
-**First flight**　Select **Black atlas**, search for **Dublin**, then choose **Local News**. Open **Read full screen** and use **A+** to enlarge a headline. Press **Esc** to return. Switch to **Weather** and search for another place. Each map keeps its own search.
+**⚡ First flight:** Open **Black Atlas** → search for **Dublin** → choose **Local News**. Select **Read full screen**, enlarge a headline with **A+**, then press **Esc** to return. Switch to **Weather** and explore a different location. Each map keeps its own search.
 
-## World Search
+## 🔎 World Search // Follow the Headlines
 
-Use the bar above the maps for any news topic. No location is required. Try **Show me earthquake damage in Japan** or **Find news about space exploration**. Both examples are clickable and editable.
+**One search box. A whole planet of stories.**
 
-Search uses keywords from your sentence across available provider dates (no local age cutoff; providers may limit coverage). Put a phrase in double quotes to look for those words together in the headline. Switch between **Best match** and **Newest first**, then select **Back to map** to close the reader without moving the map. World Search queries CheckNews, Bing News RSS, Google News RSS, Wikipedia, Library of Congress, OpenAlex and Internet Archive. Avoid entering private information.
+Search for any topic without specifying a location. The built-in editable examples include **Show me earthquake damage in Japan** and **Find news about space exploration**.
 
-## Black Atlas
+Use quoted phrases for exact headline wording. Switch between **Best match** and **Newest first**, and select **Back to map** to return without moving the map.
 
-<img src="assets/atlas.webp" alt="Black Atlas artwork showing luminous coastlines and arcs connecting cities across the night sky" width="100%">
+**Signal sources:** CheckNews · Bing News RSS · Google News RSS · Wikipedia · Library of Congress · OpenAlex · Internet Archive.
 
-**World clock**　Toggle city labels, city lights, day and night, or aurora effects. The luminous connections are artwork.
+World Search searches across available provider dates without a local age cutoff. Providers may still limit coverage. Search using public topics, not private information.
 
-**Atmospheric Pulse**　Refresh readings to compare model estimates at 18 sample cities. Switch between temperature, wind, rain, pressure, cloud cover and sky conditions. The 18-city filter only narrows that list. Use **Find on map** to search beyond it.
+## 🌌 Black Atlas // The Living Earth
 
-**Weather**　Choose a model point or open observed radar. Check the time on the frame. A blank area can mean missing coverage. The animated wind and colorful demo layers are simulations. Use [official weather warnings](https://www.weather.gov/) for US safety decisions.
+<img src="assets/atlas.webp" alt="Original Black Atlas artwork with luminous coastlines and city connections" width="100%">
 
-## Underground Signal
+**🌐 World Clock**  
+Explore cities and time zones. Toggle city labels, city lights, day/night views, and aurora effects. The luminous connections are illustrative artwork.
 
-| Choose | What comes back |
+**🧪 Atmospheric Pulse**  
+Refresh model estimates for 18 sample cities. Explore temperature, wind, rain, pressure, cloud cover, and sky conditions. Filter the sample-city list, or use **Find on map** to explore beyond it.
+
+**🌦️ Weather and Radar**  
+Choose a model point or open observed radar. Check each frame's timestamp. Blank areas can indicate missing coverage. Animated wind and colorful demo layers are simulations, not live observations.
+
+For safety-critical US weather decisions, check [official National Weather Service warnings](https://www.weather.gov/).
+
+## 📡 Underground Signal // Local Intelligence
+
+**Find the story behind the location.**
+
+| Signal | What you get |
 | --- | --- |
-| **Local News** | Recent reporting across topics for a place name or resolved US ZIP |
-| **Weather** | Weather headlines and available forecasts, with other topics labeled separately |
-| **NWS** | US bulletins grouped separately from the story count |
-| **Sources ↗** | Provider responses, matches before deduplication, unique story count and how many are shown |
+| **📰 Local News** | Reporting across topics for a place name or resolved US ZIP |
+| **🌧️ Weather** | Weather headlines and available forecasts; unrelated stories labeled separately |
+| **⚠️ NWS** | US weather bulletins displayed separately from news-story counts |
+| **🔬 Sources ↗** | Provider responses, matches before deduplication, unique results, and displayed story counts |
 
-The top location box and the sidebar share successful results for the same place and category for 60 seconds in this tab. **Refresh news** requests a new check, including US bulletins. For urgent weather decisions, check [NWS](https://www.weather.gov/) directly.
+The top location field and sidebar share successful results for the same place and category for **60 seconds** within the tab. **Refresh news** requests another check, including US bulletins.
 
-**Sources** opens a separate report grouping providers with results, providers with no matching stories and requests that failed. A timeout or temporary server error triggers one retry. A provider refusing access does not.
+**Sources ↗** separates providers returning stories, providers without matching stories, and failed requests. Temporary server errors and timeouts get one retry; access refusals do not.
 
-Search covers the past seven days. The reader keeps up to 40 distinct stories plus applicable alerts. Multiple outlets can carry the same story. A place name can match a team or another town, so check the byline and location before sharing.
+Local News covers the **past seven days** and displays up to **40 distinct stories**, plus relevant alerts. Shared stories can appear across multiple outlets, and place names can be ambiguous. Always check the reporting outlet and actual location before sharing.
 
-**A feed can fail independently.** If one source times out, read the results from the others. If Weather is quiet, try Local News. Search results depend on publication dates, indexing and coverage.
+**⚡ Signal rule:** One feed failing does not shut down the others. If Weather returns little, try Local News. For urgent situations, use [NWS](https://www.weather.gov/) directly.
 
-## Inside the build
+## 🧬 Inside the Lab // Under the Hood
 
-| Component | Source |
+| Laboratory component | Explore the source |
 | --- | --- |
-| Local server and news engine | [engine.py](engine.py) |
-| Reader, maps and animation | [web/map.js](web/map.js) |
-| Layout and neon palette | [web/index.html](web/index.html) · [web/style.css](web/style.css) |
-| Geography and artwork | [data](data) · [assets](assets) |
-| Offline checks | [tests](tests) |
+| **🧠 Signal Engine** | [Python server and news engine](engine.py) |
+| **🗺️ Atlas Circuitry** | [Reader, maps, and animation](web/map.js) |
+| **🎨 Chromatic Interface** | [Interface](web/index.html) · [Neon palette](web/style.css) |
+| **🌍 Geographic Specimens** | [Map data](data) · [Original artwork](assets) |
+| **🧪 Verification Chamber** | [Offline tests](tests) |
 
-Run `python3 -B -m unittest discover -s tests -v` to check the viewer without contacting providers. The server assembles the page at startup. Restart after editing the files.
+Run the built-in tests from the project directory:
 
-[Data sources, privacy and credits](docs/SOURCES.md)　✦　[Release notes](CHANGELOG.md)
+```sh
+python3 -B -m unittest discover -s tests -v
+```
 
-<div align="center"><sub>GLITCHBYTE LABS　 ✦　 STRATOSICK　 /　 047</sub></div>
+These checks do not contact news providers. The server assembles the viewer at startup, so restart after editing project files.
 
-## Build 046: Weather Signal Expansion
+[📚 Data sources, privacy & credits](docs/SOURCES.md)　·　[🗂️ Development history](CHANGELOG.md)
 
-Weather news adds three independent Google News RSS topic searches, retaining the existing weather relevance and location checks. No local age cutoff. Provider availability varies. Local News and World Search are unchanged. Existing artwork retained; no new artwork.
+---
 
-## Build 047: Black Atlas First
+<div align="center">
 
-The Black Atlas hero precedes World Search and regional maps. Weather view retains World Search above its controls.
+### ⚡ GLITCHBYTE LABS ⚡
+
+**STRATOSICK // ATMOSPHERIC OBSERVATION LABORATORY**
+
+*The sky is a living organism.*
+
+**Independent minds. Electric worlds. No ordinary forecast.**
+
+**CREATED BY ROSIEGLITCHBYTE 💜**
+
+</div>
