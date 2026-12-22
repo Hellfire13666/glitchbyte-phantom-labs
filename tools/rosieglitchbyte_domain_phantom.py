@@ -115,14 +115,18 @@ def search(query, names):
     return sorted(results, key=relevance, reverse=True)
 
 
+GREENS = tuple(f"\033[38;5;{code}m" for code in (154, 118, 82, 46, 48, 84, 120, 156))
+
+
 def display(rows, page):
     start = page * PAGE
     for number, (source, title, link, date, snippet) in enumerate(rows[start:start+PAGE], start+1):
-        print(f"\n{CYAN}{number}  {title}{RESET}\n  {source}  {date}")
+        green = GREENS[(number - 1) % len(GREENS)]
+        print(f"\n{green}{number}  {title}\n  {source}  {date}")
         if snippet and snippet != title:
             print(" ", snippet)
-        print(" ", link)
-    print(f"\n{PINK}{len(rows)} unique results • Page {page+1}/{(len(rows)+PAGE-1)//PAGE}{RESET}")
+        print(" ", link + RESET)
+    print(f"\n{GREENS[0]}{len(rows)} unique results • Page {page+1}/{(len(rows)+PAGE-1)//PAGE}{RESET}")
 
 
 def main():
