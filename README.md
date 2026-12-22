@@ -753,3 +753,33 @@ Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromat
 Explore the living Earth through **Black Atlas**, world clocks, atmospheric model estimates, radar views, unrestricted-topic **World Search**, and **Underground Signal** for local reporting and US weather bulletins. Local guest launcher `stratosick`; original artwork preserved. Weather demo layers are illustrative, and safety-critical alerts should be verified through official services.
 
 <!-- STRATOSICK:END -->
+
+<!-- GHOSTSTORM-SISTERS:START -->
+## 👻 GHOSTSTORM // DEAD AIR PROTOCOL
+
+**💜 ORIGINAL LINUX EDITION · GLITCHBYTE LABS · December 2026**
+
+[![Original Neon Ghost Map artwork](https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES/main/Screenshot%202026-12-22%20215431.png)](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES)
+
+*The air is dead. The ghosts are live.*
+
+Six grouped modules · Original neon Ghost Map · HEXCODEX identity.
+
+[**👻 Official DEAD AIR repository**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES)
+
+---
+
+## 🌈 GHOSTSTORM // AFTERSHOCK
+
+**💚 WINDOWS SISTER EDITION · GLITCHBYTE LABS · December 2026**
+
+[![Original AFTERSHOCK fractured Earth artwork](https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK/main/Ghoststorm%20aftershock%20over%20fractured%20Earth.png)](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK)
+
+*The world never stops transmitting.*
+
+Windows + Ubuntu WSL2 · Spectral world atlas · Nine themed stations.
+
+[**💚 Official AFTERSHOCK repository**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK)
+
+**TWO EDITIONS · ONE GHOSTSTORM UNIVERSE**
+<!-- GHOSTSTORM-SISTERS:END -->
