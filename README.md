@@ -497,7 +497,7 @@ These links point to **files present in this repository**, not merely concepts o
 
 ## 👻 Domain Phantom build recipe
 
-**RosieGlitchByte Domain Phantom:** [Copy-and-paste setup, eight modes, JSON results and troubleshooting](docs/tool-showcases/DOMAIN_PHANTOM.md).
+**RosieGlitchByte Domain Phantom:** [Search news, Wikipedia, academic publications and Internet Archive in your terminal. No saved reports](docs/tool-showcases/DOMAIN_PHANTOM.md).
 
 ## 📡 IP Specter build recipe
 

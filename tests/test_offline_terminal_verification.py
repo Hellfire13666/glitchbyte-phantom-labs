@@ -80,10 +80,9 @@ class OfflineTerminalVerification(unittest.TestCase):
         user = json.loads((self.home / "rosie_intel_phantomlabdemo.json").read_text())
         self.assertEqual(8, len(user["results"]))
 
-        self.invoke("rosieglitchbyte_domain_phantom.py", [
-            "example.org", "--mode", "7", "--no-animation"
-        ])
-        self.assertTrue(list((self.home / "RosieGlitchByte_Domain_Intel").glob("*.json")))
+        menu = self.invoke("rosieglitchbyte_domain_phantom.py", stdin="00\n")
+        self.assertIn("SEARCH EDITION", menu.stdout)
+        self.assertFalse((self.home / "RosieGlitchByte_Domain_Intel").exists())
 
         self.invoke("rosieglitchbyte_neon_rose_phantom_3.py", [
             "example.org", "--mode", "7", "--no-animation"

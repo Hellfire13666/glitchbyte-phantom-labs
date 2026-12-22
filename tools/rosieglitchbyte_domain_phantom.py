@@ -1,44 +1,16 @@
 #!/usr/bin/env python3
-"""RosieGlitchByte Domain Phantom: public, single-site domain research."""
+"""Domain Phantom search edition. Results stay in memory."""
 import argparse
-import datetime as dt
-import html.parser
-import ipaddress
+import html
 import json
 import re
-import socket
-import ssl
-import sys
-import time
-import urllib.error
-import urllib.parse
-import urllib.request
-from pathlib import Path
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from itertools import zip_longest
+from urllib.parse import quote, urlencode, urlsplit
+from urllib.request import Request, urlopen
 
-PINK='\033[95m'; CYAN='\033[96m'; BLUE='\033[94m'; RED='\033[91m'; GREEN='\033[92m'; GOLD='\033[93m'; RESET='\033[0m'; BOLD='\033[1m'
-OUT=Path.home()/'RosieGlitchByte_Domain_Intel'
-AGENT='RosieGlitchByte-DomainPhantom/2.0 (public-domain-research)'
-TIMEOUT=8
-
-class PageParser(html.parser.HTMLParser):
-    def __init__(self):
-        super().__init__(); self.title=''; self.in_title=False; self.links=[]; self.description=''; self.headings=[]; self.in_heading=False
-    def handle_starttag(self,tag,attrs):
-        attrs=dict(attrs)
-        if tag=='title': self.in_title=True
-        if tag in ('h1','h2'): self.in_heading=True
-        if tag=='a' and attrs.get('href'): self.links.append(attrs['href'])
-        if tag=='meta' and attrs.get('name','').lower()=='description': self.description=attrs.get('content','')
-    def handle_endtag(self,tag):
-        if tag=='title': self.in_title=False
-        if tag in ('h1','h2'): self.in_heading=False
-    def handle_data(self,data):
-        if self.in_title: self.title+=data
-        if self.in_heading and data.strip(): self.headings.append(data.strip())
-
-def say(msg,color=CYAN): print(color+msg+RESET)
-def intro(animate=True):
-    art=r'''
+ART = r'''
         .-~~~~~~~~~-._       .-~~~~~~~~~-.
        /   ROSIE       \_____/  GLITCHBYTE \
       |   /\_ /\      [  o  o ]     /\_/\  |
@@ -47,134 +19,153 @@ def intro(animate=True):
         '-----------  [ HACKGIRL ]  --------'
        << DOMAIN PHANTOM // NEON INTEL >>
 '''
-    print(PINK+BOLD+art+RESET)
-    for msg,color in [('[BOOT] RosieGlitchByte signal online...',CYAN),('[SYSTEM] Public domain intelligence modules ready.',GREEN),('[NOTICE] Respect robots.txt, access rules, and privacy.',GOLD)]:
-        say(msg,color)
-        if animate: time.sleep(.12)
 
-def host_from(raw):
-    raw=raw.strip()
-    if not raw: raise ValueError('Enter a domain.')
-    if '://' not in raw: raw='https://'+raw
-    p=urllib.parse.urlsplit(raw)
-    if p.username or p.password or p.port not in (None,80,443): raise ValueError('Only ordinary public domains are supported.')
-    host=(p.hostname or '').lower().rstrip('.')
-    if not host or len(host)>253 or not re.fullmatch(r'[a-z0-9.-]+',host) or '.' not in host or '..' in host: raise ValueError('Enter a valid domain, e.g. example.org')
-    return host
+PINK, CYAN, RESET = "\033[95m", "\033[96m", "\033[0m"
+PAGE = 100
 
-def public_ips(host):
-    ips=sorted({item[4][0] for item in socket.getaddrinfo(host,None,type=socket.SOCK_STREAM)})
-    if not ips or any(not ipaddress.ip_address(ip).is_global for ip in ips): raise ValueError('Target resolves to a non-public address. Scan refused.')
-    return ips
 
-def request_public(url,host,max_bytes=450000):
-    # No redirects: prevents a public site redirecting requests into internal networks.
-    class NoRedirect(urllib.request.HTTPRedirectHandler):
-        def redirect_request(self,req,fp,code,msg,headers,newurl): return None
-    opener=urllib.request.build_opener(NoRedirect)
-    req=urllib.request.Request(url,headers={'User-Agent':AGENT,'Accept':'text/html,text/plain;q=0.9,*/*;q=0.5'})
+def clean(value):
+    plain = re.sub(r"<[^>]*>", " ", html.unescape(str(value or "")))
+    return " ".join("".join(c if c.isprintable() else " " for c in plain).split())
+
+
+def fetch(base, **params):
+    req = Request(base + "?" + urlencode(params), headers={
+        "User-Agent": "DomainPhantom/3.0 (https://github.com/Hellfire13666/glitchbyte-phantom-labs)"
+    })
+    with urlopen(req, timeout=10) as response:
+        data = response.read(6_000_001)
+    if len(data) > 6_000_000:
+        raise ValueError("response too large")
+    return data
+
+
+def news(query):
+    root = ET.fromstring(fetch("https://news.google.com/rss/search",
+                               q=query, hl="en-US", gl="US", ceid="US:en"))
+    for item in root.findall(".//item"):
+        yield (item.findtext("title"), item.findtext("link"),
+               item.findtext("pubDate"), item.findtext("description"))
+
+
+def wiki(query):
+    data = json.loads(fetch("https://en.wikipedia.org/w/api.php", action="query",
+                            format="json", list="search", srsearch=query, srlimit=300))
+    for x in data["query"]["search"]:
+        yield (x["title"], "https://en.wikipedia.org/?curid=" + str(x["pageid"]),
+               x.get("timestamp", "")[:10], x.get("snippet"))
+
+
+def papers(query):
+    data = json.loads(fetch("https://api.crossref.org/works", query=query,
+                            rows=300, select="title,URL,published,container-title"))
+    for x in data["message"]["items"]:
+        date = x.get("published", {}).get("date-parts", [[]])[0]
+        yield ((x.get("title") or [""])[0], x.get("URL"), "-".join(map(str, date)),
+               (x.get("container-title") or [""])[0])
+
+
+def archive(query):
+    data = json.loads(fetch("https://archive.org/advancedsearch.php", q=query,
+                            output="json", rows=300, **{"fl[]": "identifier,title,date,creator"}))
+    for x in data["response"]["docs"]:
+        yield (x.get("title"), "https://archive.org/details/" + quote(x["identifier"], safe=""),
+               x.get("date"), x.get("creator"))
+
+
+SOURCES = {"News": news, "Wikipedia": wiki, "Crossref": papers, "Internet Archive": archive}
+
+
+def collect(name, query):
     try:
-        with opener.open(req,timeout=TIMEOUT) as response:
-            body=response.read(max_bytes+1)
-            return {'status':response.status,'url':response.url,'headers':dict(response.headers.items()),'body':body[:max_bytes].decode('utf-8','replace'),'truncated':len(body)>max_bytes}
-    except urllib.error.HTTPError as exc:
-        return {'status':exc.code,'url':url,'headers':dict(exc.headers.items()),'body':'','truncated':False,'note':'HTTP error or redirect; redirect not followed'}
+        rows = []
+        for title, link, date, snippet in SOURCES[name](query):
+            title, link = clean(title), clean(link)
+            parsed = urlsplit(link)
+            if title and parsed.scheme in ("https", "http") and parsed.hostname:
+                rows.append((name, title, link, clean(date), clean(snippet)[:260]))
+        return rows, ""
+    except Exception as exc:
+        return [], clean(exc) or type(exc).__name__
 
-def dns(host):
-    try: return {'hostname':host,'ip_addresses':public_ips(host)}
-    except Exception as exc: return {'error':str(exc)}
 
-def website(host):
-    public_ips(host)
-    result=request_public('https://'+host+'/',host)
-    parser=PageParser()
-    if result['body']:
-        parser.feed(result['body'])
-    headers={k.lower():v for k,v in result['headers'].items()}
-    return {'status':result['status'],'url':result['url'],'title':parser.title.strip()[:250], 'description':parser.description[:400], 'headings':parser.headings[:15], 'server':headers.get('server'), 'content_type':headers.get('content-type'), 'location':headers.get('location'), 'truncated':result['truncated']}
+def search(query, names):
+    groups = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        jobs = [(name, pool.submit(collect, name, query)) for name in names]
+        for name, job in jobs:
+            rows, error = job.result()
+            print(name, "—", error or str(len(rows)) + " results")
+            groups.append(rows)
+    results, seen, titles = [], set(), set()
+    for batch in zip_longest(*groups):
+        for row in batch:
+            if not row:
+                continue
+            key = row[2].split("#")[0]
+            title = row[1].casefold()
+            if key not in seen and title not in titles:
+                seen.add(key)
+                titles.add(title)
+                results.append(row)
+    terms = set(re.findall(r"\w+", query.casefold()))
+    def relevance(row):
+        words = set(re.findall(r"\w+", row[1].casefold()))
+        return (len(words & terms), int("news" in terms and row[0] == "News"))
+    return sorted(results, key=relevance, reverse=True)
 
-def links(host):
-    public_ips(host)
-    result=request_public('https://'+host+'/',host)
-    parser=PageParser(); parser.feed(result['body'])
-    urls=[]
-    for link in parser.links:
-        absolute=urllib.parse.urljoin('https://'+host+'/',link)
-        parsed=urllib.parse.urlsplit(absolute)
-        if parsed.scheme in ('http','https') and parsed.hostname:
-            clean=urllib.parse.urlunsplit((parsed.scheme,parsed.netloc,parsed.path,'',''))
-            if clean not in urls: urls.append(clean)
-    return {'total_found':len(urls),'links':urls[:100], 'external_domains':sorted({urllib.parse.urlsplit(u).hostname for u in urls if urllib.parse.urlsplit(u).hostname!=host})[:100], 'limited_to':100}
 
-def security(host):
-    public_ips(host)
-    result=request_public('https://'+host+'/',host)
-    h={k.lower():v for k,v in result['headers'].items()}
-    names=['strict-transport-security','content-security-policy','x-content-type-options','referrer-policy','permissions-policy','x-frame-options']
-    return {'http_status':result['status'],'security_headers':{n:h.get(n,'Not observed') for n in names},'note':'Missing headers do not alone establish a vulnerability.'}
+def display(rows, page):
+    start = page * PAGE
+    for number, (source, title, link, date, snippet) in enumerate(rows[start:start+PAGE], start+1):
+        print(f"\n{CYAN}{number}  {title}{RESET}\n  {source}  {date}")
+        if snippet and snippet != title:
+            print(" ", snippet)
+        print(" ", link)
+    print(f"\n{PINK}{len(rows)} unique results • Page {page+1}/{(len(rows)+PAGE-1)//PAGE}{RESET}")
 
-def tls(host):
-    public_ips(host)
-    ctx=ssl.create_default_context()
-    with socket.create_connection((host,443),timeout=TIMEOUT) as sock:
-        with ctx.wrap_socket(sock,server_hostname=host) as conn:
-            cert=conn.getpeercert()
-            return {'tls_version':conn.version(),'cipher':conn.cipher()[0],'subject':str(cert.get('subject')),'issuer':str(cert.get('issuer')),'not_before':cert.get('notBefore'),'not_after':cert.get('notAfter'),'subject_alt_names':[v for k,v in cert.get('subjectAltName',[]) if k=='DNS'][:30]}
-
-def robots(host):
-    public_ips(host)
-    result=request_public('https://'+host+'/robots.txt',host,max_bytes=25000)
-    return {'status':result['status'],'preview':result['body'][:8000], 'note':'For information only; this tool does not crawl blocked paths.'}
-
-def rdap(host):
-    # IANA RDAP bootstrap via rdap.org redirect is intentionally not followed;
-    # provide a browser-accessible research link instead of claiming parsed records.
-    return {'public_rdap_lookup':'https://rdap.org/domain/'+urllib.parse.quote(host), 'note':'Open the link to review registration records; availability varies.'}
-
-MODES={'1':('DNS / IP lookup',dns),'2':('Website metadata',website),'3':('Public page links',links),'4':('Security headers',security),'5':('TLS certificate',tls),'6':('robots.txt',robots),'7':('RDAP research link',rdap)}
-
-def run(host,choice):
-    report={'brand':'RosieGlitchByte // Domain Phantom 2.0','domain':host,'created_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'modules':{}}
-    selections=list(MODES) if choice=='8' else [choice]
-    for key in selections:
-        name,fn=MODES[key]
-        say(f'\n[{key}] {name}...',PINK)
-        try: data=fn(host)
-        except Exception as exc: data={'error':str(exc)}
-        report['modules'][name]=data
-        print(json.dumps(data,indent=2,ensure_ascii=False)[:13000])
-    OUT.mkdir(parents=True,exist_ok=True)
-    stamp=dt.datetime.now().strftime('%Y%m%d_%H%M%S')
-    dest=OUT/f'{host.replace(".","_")}_{stamp}.json'
-    dest.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf-8')
-    say('\n[ARCHIVED] '+str(dest),GREEN)
 
 def main():
-    ap=argparse.ArgumentParser(description='RosieGlitchByte themed public domain research (no API key)')
-    ap.add_argument('domain',nargs='?',help='Domain to research, e.g. example.org')
-    ap.add_argument('--mode',choices=[*MODES,'8'],default=None,help='1-7 single module, 8 all')
-    ap.add_argument('--no-animation',action='store_true')
-    args=ap.parse_args(); intro(not args.no_animation)
-    host=args.domain
+    argparse.ArgumentParser(description=__doc__).parse_args()
+    print(PINK + ART + RESET)
+    print("SEARCH EDITION  •  Terminal only  •  No saved reports")
     while True:
-        if not host:
-            host=input(PINK+'\n[ROSIE] Enter a public domain (or q to quit): '+RESET).strip()
-        if host.lower() in ('q','quit','exit'): break
-        try: host=host_from(host)
-        except ValueError as exc: say('[ERROR] '+str(exc),RED); host=None; continue
-        say('\n'+'='*54,PINK)
-        for key,(name,_) in MODES.items(): say(f'  [{key}] {name}',CYAN if int(key)%2 else PINK)
-        say('  [8] FULL GLITCHBYTE DOMAIN REPORT',GREEN)
-        say('  [9] Change domain    [0] Exit',GOLD)
-        choice=args.mode or input(PINK+'\n[HACKGIRL] Select module: '+RESET).strip()
-        if choice=='0': break
-        if choice=='9': host=None; continue
-        if choice not in (*MODES,'8'): say('[ERROR] Choose 0-9.',RED); continue
-        run(host,choice)
-        if args.mode: break
-        host=None
-    say('[ROSIE] Signal closed. Stay curious. <3',PINK)
+        print("\n[1] All sources   [2] News   [3] Wikipedia   [4] Crossref   [5] Internet Archive   [00] Exit")
+        choice = input("PHANTOM ❯ ").strip().lower()
+        if choice in ("0", "00", "q", "exit"):
+            return
+        if choice.lstrip("0") not in ("1", "2", "3", "4", "5"):
+            continue
+        index = int(choice)
+        names = list(SOURCES) if index == 1 else [list(SOURCES)[index-2]]
+        query = input("SEARCH ❯ ").strip()
+        if not query:
+            continue
+        print("Searching", ", ".join(names), flush=True)
+        rows = search(query, names)
+        if not rows:
+            print("No results returned. Check source messages above.")
+            continue
+        page = 0
+        display(rows, page)
+        while True:
+            cmd = input("[N] Next  [P] Previous  [Enter] New search  [00] Exit ❯ ").strip().lower()
+            if cmd in ("q", "00", "exit"):
+                return
+            if not cmd:
+                break
+            if cmd == "n" and (page+1)*PAGE < len(rows):
+                page += 1
+            elif cmd == "p" and page:
+                page -= 1
+            else:
+                print("Page unavailable")
+                continue
+            display(rows, page)
 
-if __name__=='__main__':
-    try: main()
-    except (KeyboardInterrupt,EOFError): print('\n[ROSIE] Session ended.')
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (EOFError, KeyboardInterrupt):
+        print()
