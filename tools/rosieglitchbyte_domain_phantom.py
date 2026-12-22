@@ -12,44 +12,6 @@ from itertools import zip_longest
 from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-ROSE = r"""
-         .-~~~-.   _
-      .-'  .-.  '-(_)
-    .'  .-'   '-.    '.
-   /   /  .---.  \  .  \
-  ;   ;  / .-. \  ;  \  ;
-  |   \  \ '-' /  /  /  |
-   \   '-.~~~.-'  .-'  /
-    '.    '---'     _.'
-      '-._______.-'
-    __      \|/    __
-   /  '---.  |  .-'  /
-   '---.__ \ | / _.-'
-          '\\|//'
-             |/
-            /|
-           / '
-""".strip("\n").splitlines()
-
-SKULL = r"""
-        .-========-.
-      .'   _    _   '.
-    .'   .' '──' '.   '.
-   /    /          \    \
-  /    |   ╲    ╱   |    \
- ;     | ▓██▌  ▐██▓ |     ;
- |     | ▀▀▀ /\ ▀▀▀ |     |
- |      \   /██\   /      |
- ;       '┐      ┌'       ;
-  \       │┬┬┬┬┬┬│       /
-   '.     └┴┴┴┴┴┴┘     .'
-     '─.            .─'
-     _.─'─.      .─'─._
-  .─'      '────'      '─.
- /     ╱╱          ╲╲     \
-'─────'              '─────'
-""".strip("\n").splitlines()
-
 PINK, CYAN, RESET = "\033[95m", "\033[96m", "\033[0m"
 PAGE = 100
 
@@ -160,37 +122,14 @@ def display(rows, page):
 
 
 def banner():
-    width = min(115, shutil.get_terminal_size().columns - 1)
-    if (width < 89 or
-            (sys.stdout.encoding or "").lower() not in ("utf-8", "utf8")):
-        if width >= 33 and (sys.stdout.encoding or "").lower() in ("utf-8", "utf8"):
-            for line in SKULL:
-                print(line.ljust(28).center(width))
-        print("GLITCHBYTE LABS // DOMAIN PHANTOM")
-        print("NEON INTEL // SEARCH EDITION")
-        return
-    pink, blue = "\033[38;2;255;56;166m", "\033[38;2;63;203;255m"
-    background = "\033[48;2;8;8;19m"
-    if not sys.stdout.isatty():
-        pink = blue = background = ""
-    reset = RESET if pink else ""
-    panel = (width - 33) // 2
-    mid = width - 2 * panel
-    labels = [
-        (blue, "───  GLITCHBYTE LABS  ───"),
-        (pink, ""), (pink, "R O S I E G L I T C H B Y T E"),
-        (pink, ""), (pink, "╱╱  D O M A I N  ╱╱"),
-        (blue, "P  H  A  N  T  O  M"), (blue, ""),
-        (blue, "─────╮  ╱╲    ╱╲  ╭─────"),
-        (pink, "     ╰─╯  ╲╱╲╱  ╰─╯     "),
-        (blue, ""), (blue, "N E O N   I N T E L"),
-        (pink, "SEARCH EDITION"), (pink, ""),
-        (blue, "TERMINAL ONLY"),
-        (blue, "NO SAVED REPORTS"), (pink, "━━━━━━━━━━━━━━━━━━━━━━━━━"),
-    ]
-    for left, (ink, label), right in zip(ROSE, labels, SKULL):
-        print(background + pink + left.ljust(28).center(panel) + ink + label.center(mid)
-              + blue + right.ljust(28).center(panel) + reset)
+    width = shutil.get_terminal_size().columns
+    color = sys.stdout.isatty()
+    name = "DOMAIN PHANTOM"
+    label = "  /  SEARCH EDITION" if width >= 34 else ""
+    if color:
+        print(f"{PINK}\033[1m{name}{RESET}{CYAN}{label}{RESET}")
+    else:
+        print(name + label)
 
 
 def main():
