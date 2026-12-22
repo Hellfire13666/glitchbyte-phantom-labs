@@ -44,3 +44,7 @@ Use **N** and **P** to page through 100 results at a time, **Enter** for a new s
 ## Troubleshooting
 
 If a source times out, other sources can still return results. Select News alone for current events. If you see a domain prompt or export menu, check whether you are running an older copy.
+
+## Project notes
+
+**December 21, 2026 · AI screw-up again** — The first Search Edition printed search links and included an unwanted export option. [The fix](https://github.com/Hellfire13666/glitchbyte-phantom-labs/commit/2475fef4cfb7eb728be3a80d52e29fd7efc2c9c3) displays results directly in the terminal, 100 per page, without saving or exporting them. The “Missouri weather news” test returned 723 unique results across eight pages. Live counts vary.
