@@ -783,3 +783,28 @@ Windows + Ubuntu WSL2 · Spectral world atlas · Nine themed stations.
 
 **TWO EDITIONS · ONE GHOSTSTORM UNIVERSE**
 <!-- GHOSTSTORM-SISTERS:END -->
+
+
+<!-- BLACK-HIVE-QUEEN:START -->
+## 🐝 BLACK HIVE // OBSIDIAN QUEEN
+
+**👑 SISTER SEARCH · RAINBOW PRISM · WINDOWS SISTER TOOL #2 · December 2026**
+
+[![Obsidian Queen in Molten Honey](https://raw.githubusercontent.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN/main/queen-banner.jpg)](https://github.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN)
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN/main/queen-icon.png" width="120" alt="Crowned amethyst honeybee">
+
+![Sister Search](https://img.shields.io/badge/Sister_Search-ECB53C?style=for-the-badge) ![Rainbow Prism](https://img.shields.io/badge/Rainbow_Prism-9B5DE5?style=for-the-badge)
+
+🌈 🟡 🟢 🔵 🟣 🩷
+
+*Curiosity has a queen.*
+</div>
+
+Nine public research collections · Inline article reader · Up to 50 unique source URLs · Single-file HTML · No installer or API key required.
+
+[**🍯 Official Sister Search repository**](https://github.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN) · [**🌈 Search recipes and Windows guide**](https://github.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN#-search-recipes) · [**👑 Queen artwork**](https://github.com/Hellfire13666/BLACK-HIVE-OBSIDIAN-QUEEN/blob/main/queen-banner.jpg)
+
+Independent public-knowledge research edition. Original projects remain unchanged.
+<!-- BLACK-HIVE-QUEEN:END -->
