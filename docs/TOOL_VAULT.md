@@ -631,3 +631,21 @@ Linux educational science discovery and reading laboratory · C terminal interfa
 
 **CULTIVATE • DISCOVER • COLLECT**
 <!-- PARASITICA-SCIENCE:END -->
+
+
+<!-- NIGHT-INDEX:START -->
+## ☾ NIGHT INDEX // THE LIVING ARCHIVE
+
+**💚 VERSION 1.2.0 · GLITCHBYTE PHANTOM LABS · December 29, 2026**
+
+[![Original NIGHT INDEX artwork](https://raw.githubusercontent.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/main/release.png)](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX)
+
+*The internet forgets. The archive remembers.*
+
+**100 historical study topics · 8 directories · 14 guided studies**
+
+Green CRT historical reading dashboard, personal notes, saved articles and text exports.
+
+[**Official repository and documentation**](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX) · [**Published Linux release**](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/releases/tag/v1.2.0) · [**Original artwork**](https://github.com/Hellfire13666/Hellfire13666-NIGHT-INDEX/blob/main/wallpaper.png)
+
+<!-- NIGHT-INDEX:END -->
