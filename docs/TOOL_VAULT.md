@@ -612,3 +612,22 @@ Nine public research collections · Inline article reader · Up to 50 unique sou
 
 Independent public-knowledge research edition. Original projects remain unchanged.
 <!-- BLACK-HIVE-QUEEN:END -->
+
+
+<!-- PARASITICA-SCIENCE:START -->
+## 🦠 PARASITICA // BIOHAZARD CULTURE
+
+**🧬 FINAL BUILD · GLITCHBYTE PHANTOM LABS · SCIENCE DIVISION · December 28, 2026**
+
+[![Original PARASITICA neon culture artwork](https://raw.githubusercontent.com/Hellfire13666/PARASITICA-BIOHAZARD-CULTURE/main/assets/culture.png)](https://github.com/Hellfire13666/PARASITICA-BIOHAZARD-CULTURE)
+
+*Every specimen tells a story.*
+
+**20 modules · 49 topics · 78 beginner activities**
+
+Linux educational science discovery and reading laboratory · C terminal interface · Python engine · Illustrated HTML cockpit. Explore biodiversity, fungi, astronomy, fossils, ecology and neuroscience, collect public reading sources and create offline HTML books. The biohazard aesthetic is decorative.
+
+[**🧬 Official source and documentation**](https://github.com/Hellfire13666/PARASITICA-BIOHAZARD-CULTURE) · [**📖 Illustrated Field Guide**](https://github.com/Hellfire13666/PARASITICA-BIOHAZARD-CULTURE/blob/main/PARASITICA-FIELD-GUIDE.html) · [**🎨 Original artwork**](https://github.com/Hellfire13666/PARASITICA-BIOHAZARD-CULTURE/blob/main/assets/culture.png)
+
+**CULTIVATE • DISCOVER • COLLECT**
+<!-- PARASITICA-SCIENCE:END -->
